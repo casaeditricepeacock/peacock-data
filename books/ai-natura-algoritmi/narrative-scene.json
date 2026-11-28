@@ -1,92 +1,87 @@
 {
   "type": "NarrativeScene",
   "version": "2.0",
-  "date": "2026-05",
+  "date": "2026-11",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
-
   "book": {
-    "title": "AI Natura e Algoritmi Giapponesi",
-    "author": "Renato Frabasile"
+    "title": "AI 愛. Natura e algoritmi giapponesi",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715196",
+    "year": 2026
   },
-
-  "editorial_principle": "La scena cognitiva non rappresenta un luogo né un evento. È una configurazione instabile di co-esistenza tra sistemi di pensiero incompatibili.",
-
+  "editorial_principle": "La scena cognitiva non rappresenta un luogo né un evento. È una configurazione in cui due modi di guardare (specchio, ponte, cura) si trovano nello stesso spazio.",
   "scenes": [
-
     {
       "id": "scene-01",
-      "label": "casa_sistema_globale",
-
-      "basho": "lo spazio domestico non contiene il mondo ma lo attiva come rete distribuita. Il confine interno/esterno perde funzione operativa",
-
-      "kokyu": "non esiste flusso tra interno ed esterno: il sistema si attiva per sovrapposizione di stati cognitivi simultanei non ordinati",
-
-      "yūgen": "la condizione di connessione non è distinguibile dalla condizione di isolamento; entrambi operano nello stesso campo senza separazione stabile",
-
-      "textual_anchor_it": "viaggiando senza spostarmi da casa.",
-
-      "glossary_link": ["ma", "basho"]
+      "label": "tanegashima_1543",
+      "label_en": "tanegashima_1543",
+      "basho": "una giunca spinta da un tifone approda su un'isola piccola e a Sud-Ovest di Kyūshū: il luogo dove due civiltà si vedono per la prima volta, senza averlo scelto",
+      "kokyu": "il ritmo è quello dell'incidente che apre un'epoca: un giorno incerto, un tifone, tre mercanti; la discontinuità arriva prima che qualcuno possa nominarla",
+      "yūgen": "i giapponesi scoprono gli occidentali e gli occidentali scoprono una civiltà diversa da quella cinese: il campo nasce reciproco e nessuno dei due sguardi è l'originale",
+      "textual_anchor_it": "Una giunca proveniente dalla Malaysia e diretta in Cina fu costretta da un tifone ad approdare sulla piccola isola di Tanegashima",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "basho"
+      ]
     },
-
     {
       "id": "scene-02",
-      "label": "giappone_come_struttura_non_geografica",
-
-      "basho": "il Giappone del testo è una coagulazione di fonti cognitive eterogenee che non richiedono esperienza diretta per essere operative",
-
-      "kokyu": "non esiste sequenza di accesso al Giappone: il campo si attiva per risonanza tra testi, immagini, lingua e immaginazione",
-
-      "yūgen": "la distanza tra Giappone reale e Giappone pensato non è misurabile nel sistema perché entrambi sono già operativi come configurazioni diverse dello stesso campo",
-
-      "textual_anchor_it": "bloccato alla frontiera come un migrante in attesa di approdare sull'altra faccia della Luna.",
-
-      "glossary_link": ["mono no aware", "yūgen"]
+      "label": "sermone_di_mindar",
+      "label_en": "mindar_sermon",
+      "basho": "il tempio Kōdai-ji di Kyōto ospita una ginoide che raffigura la dea della compassione Kannon: la macchina occupa lo spazio del sacro senza che il sacro si ritiri",
+      "kokyu": "il sermone ha il tempo di una cerimonia, con sottotitoli proiettati sui muri e musica in sottofondo: il ritmo rituale incorpora il dispositivo tecnico senza accelerarlo",
+      "yūgen": "la domanda se la macchina possa predicare resta aperta nel testo: i sacerdoti la usano come mezzo per avvicinare le persone alla spiritualità, non come risposta",
+      "textual_anchor_it": "un robot ha tenuto un sermone ispirato al “Sutra del cuore” e dedicato all’umanità.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "scene-03",
-      "label": "dialogo_asincrono_non_sincronizzabile",
-
-      "basho": "non esiste spazio condiviso tra i due interlocutori; ogni risposta genera un nuovo spazio temporaneo che non coincide con il precedente",
-
-      "kokyu": "il dialogo non è alternanza ma interferenza di sistemi non sincronizzabili",
-
-      "yūgen": "non esiste punto di convergenza tra comprensione e risposta; il sistema resta aperto per struttura, non per incompletezza",
-
-      "textual_anchor_it": "uno spazio diventa un luogo in virtù del ponte.",
-
-      "glossary_link": ["ma", "basho"]
+      "label": "delfi_conosci_te_stesso",
+      "label_en": "delphi_know_thyself",
+      "basho": "il tempio di Apollo a Delfi come luogo in cui una sacerdotessa, priva di specchi, media il rapporto con il dio sotto una scritta che parla alla coscienza",
+      "kokyu": "il tempo è quello dell'ammonimento che attraversa i secoli: da Socrate in poi la massima accompagna l'uomo occidentale nei suoi percorsi filosofici e religiosi",
+      "yūgen": "la scritta non risponde a nessuna domanda: indica una direzione e lascia il lettore davanti a ciò che dovrà riconoscere di sé",
+      "textual_anchor_it": "sacerdotessa (Pizia) sebbene priva di specchi intermediava il rapporto con il dio sotto il frontone sul quale era incisa la scritta: “conosci te stesso”",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "yūgen",
+        "ma"
+      ]
     },
-
     {
       "id": "scene-04",
-      "label": "rete_come_campo_non_saturabile",
-
-      "basho": "la rete non connette punti ma dissolve la nozione di distanza come variabile stabile",
-
-      "kokyu": "non esiste ordine temporale della rete: ogni nodo è simultaneamente attivo e inattivo senza sequenza osservabile",
-
-      "yūgen": "l’aumento di informazione non produce chiusura semantica ma espansione indefinita del campo interpretativo",
-
-      "textual_anchor_it": "osservare come un antropologo l'agitarsi degli indigeni planetari.",
-
-      "glossary_link": ["yūgen", "ma"]
+      "label": "ise_lo_specchio_sacro",
+      "label_en": "ise_sacred_mirror",
+      "basho": "il Santuario di Ise custodisce lo specchio sacro giapponese: lo specchio come oggetto di culto, collocato in un luogo preciso e non in una teoria",
+      "kokyu": "il tempo dello specchio è mitico e solare: rimanda ad Amaterasu che si nasconde dopo la lite col fratello e al ritorno della luce",
+      "yūgen": "ciò che lo specchio riflette non è l'aspetto ma il contenuto del cuore: il campo si apre su una interiorità che l'immagine non esaurisce",
+      "textual_anchor_it": "Lo specchio sacro giapponese per eccellenza viene custodito nel grande Santuario di Ise (situato nella Prefettura di Mie)",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "scene-05",
-      "label": "interferenza_uomo_ai",
-
-      "basho": "il pensiero non è prodotto da un singolo sistema ma da interferenza tra sistemi cognitivi eterogenei in co-esecuzione",
-
-      "kokyu": "non esiste turno conversazionale stabile: ogni output modifica retroattivamente il campo di input",
-
-      "yūgen": "non è possibile isolare la fonte del pensiero senza distruggere il fenomeno stesso della co-generazione",
-
-      "textual_anchor_it": "questo pensiero non appartiene a chi lo scrive né a chi lo genera.",
-
-      "glossary_link": ["ma", "basho", "yūgen"]
+      "label": "narciso_e_il_lago",
+      "label_en": "narcissus_and_the_lake",
+      "basho": "il lago che piange Narciso perché nei suoi occhi vedeva riflessa la propria bellezza: la scena ribalta la relazione tra chi guarda e chi è guardato",
+      "kokyu": "il dialogo tra le Oreadi e il lago procede per domande semplici e risposte che spostano il punto di vista a ogni battuta",
+      "yūgen": "nessuno dei due sguardi possiede l'immagine: la bellezza esiste nel rimando reciproco e il testo la lascia nel rimando",
+      "textual_anchor_it": "Io piango per Narciso, ma non mi ero mai accorto che fosse bello.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     }
   ]
 }
