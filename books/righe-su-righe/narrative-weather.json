@@ -38,7 +38,8 @@
       "affects": {
         "weather-02": "il temporale produce il clima del mondo a righe: dal campo perturbato al campo isolato"
       },
-      "textual_anchor_it": "Ma all'improvviso un gran temporale fa saltare tutto.",
+      "textual_anchor_it": "Sto guardando la tv con papà, ma all'improvviso un gran temporale fa saltare tutto.",
+      "anchor_type": "direct_quote",
       "glossary_link": ["basho", "ma", "ichigo ichie"]
     },
     {
@@ -54,7 +55,8 @@
       "affects": {
         "weather-03": "il freddo dell'isolamento contrasta con il calore di Osvalda: i due campi atmosferici si incontrano senza risolversi finché la festa non li trasforma"
       },
-      "textual_anchor_it": "Non capisco. Avrò fatto qualcosa di male? Perché tutti spariscono e mi lasciano sola?",
+      "textual_anchor_it": "Non capisco. Avrò fatto qualcosa di male? […] Ma perchè tutti spariscono e mi lasciano sola?",
+      "anchor_type": "elided_quote",
       "glossary_link": ["ma", "mono no aware", "yūgen"]
     },
     {
@@ -70,7 +72,8 @@
       "affects": {
         "weather-04": "il calore di Osvalda produce il clima della festa: solo un campo caldo può sovvertire il freddo dell'isolamento"
       },
-      "textual_anchor_it": "Ehi, voi: vi va di farmi compagnia? Non so dove sono, non so dove andare.",
+      "textual_anchor_it": "Ehi, voi: vi va di farmi compagnia? Non so dove sono, non so dove andare...",
+      "anchor_type": "direct_quote",
       "glossary_link": ["omotenashi", "kokyu", "basho"]
     },
     {
@@ -90,7 +93,8 @@
       "affects": {
         "weather-05": "il clima della festa produce il clima del ritorno: Osvalda porta il calore cromatico nel mondo ordinario"
       },
-      "textual_anchor_it": "Se mettete insieme le vostre righe sarà una gran festa di colori!",
+      "textual_anchor_it": "Anzi, se mettete insieme le vostre righe sarà una gran festa di colori!",
+      "anchor_type": "direct_quote",
       "glossary_link": ["yūgen", "ichigo ichie", "omotenashi"]
     },
     {
@@ -107,6 +111,7 @@
         "weather-01": "il clima del ritorno chiude il campo aperto dal temporale: dal freddo perturbato al calore trasformato; il ciclo atmosferico si completa"
       },
       "textual_anchor_it": "Si, papà. Anzi, i colori ora sono ancora più belli!",
+      "anchor_type": "direct_quote",
       "glossary_link": ["mono no aware", "basho", "wabi-sabi"]
     }
   ],
