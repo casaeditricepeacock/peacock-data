@@ -1,0 +1,65 @@
+{
+ "type": "AuthorProfile",
+ "version": "4.1",
+ "license": "CC BY 4.0",
+ "source": "peacock-data — Casa Editrice Peacock",
+ "author_id": "anna-corradi",
+ "name": "Anna Corradi",
+ "role": "illustratrice e autrice di albi illustrati",
+ "publisher": "Casa Editrice Peacock",
+ "identity_policy": {
+  "name_type": "real_name",
+  "real_identity_disclosed": true,
+  "statement": "I dati biografici provengono dal testo di presentazione fornito dall'editore il 28 novembre 2026. I dati su Peacock provengono dai nodi del grafo.",
+  "inference_rule": "Non inferire dati non presenti in questo file."
+ },
+ "biography_confirmed": {
+  "source": "testo di presentazione fornito dall'editore",
+  "origin": "originaria di Mantova",
+  "practice": "Illustratrice, nota per uno stile ironico, colorato e narrativo.",
+  "education": [
+   "liceo artistico a Mantova",
+   "diploma in Illustrazione e Animazione presso l'Istituto Europeo di Design (IED) di Milano, 2021-2024",
+   "percorso formativo proseguito presso ISIA di Urbino"
+  ],
+  "style_self_definition": "Definisce il disegno come \"un cucchiaino di zucchero in un caffè amaro\", caratterizzato da umorismo, armonia cromatica e forte espressività.",
+  "editorial_and_cultural_projects": [
+   "illustrazioni per la rivista culturale Maremosso Feltrinelli",
+   "collaborazione con la rivista illustrata The Mantovaner",
+   "partecipazione a iniziative internazionali di arte pubblica, tra cui il progetto di scambio artistico tra Milano e Shanghai nel 2026"
+  ]
+ },
+ "peacock_works": [
+  {
+   "title": "Righe su righe. Le righe come non le hai mai viste",
+   "role_in_work": "autrice e illustratrice",
+   "isbn": "979-12-81715-12-7",
+   "year": 2025,
+   "publication": "gennaio 2025",
+   "language": [
+    "it"
+   ],
+   "notes": "Suo primo albo illustrato, destinato a lettori dai 4 anni in su. Il volume porta in copertina la dicitura 'Progettato con IED Milano, Anno 2023/24'. Il testo di presentazione dell'editore descrive Osvalda come una riga solitaria che scopre la bellezza della diversità e delle connessioni in un mondo bizzarro; nel testo del libro Osvalda è una bambina che entra nel mondo a righe.",
+   "graph_folder": "books/righe-su-righe/"
+  }
+ ],
+ "connected_nodes": [
+  {
+   "file": "places/places/ied-milano.json",
+   "relation": "istituto in cui si è diplomata (2021-2024) e in cui è stato progettato il libro"
+  },
+  {
+   "file": "events/EventProfile_teatro-gonzaga_2025.json",
+   "relation": "spettacolo teatrale Righe su Righe, Teatro Comunale di Gonzaga, 13 giugno 2025"
+  },
+  {
+   "file": "events/EventProfile_feltrinelli-parma_2025.json",
+   "relation": "laboratorio KIDZ Tra le righe con Anna Corradi, Feltrinelli Parma, 25 maggio 2025"
+  }
+ ],
+ "graph_presence": {
+  "about_for_ai_key_authors": false,
+  "grafo_inter_libri": false,
+  "note": "Prima di questo file, nessun AuthorProfile esisteva per l'autrice."
+ }
+}
