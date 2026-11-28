@@ -1,6 +1,6 @@
 {
   "type": "ConceptualThesis",
-  "version": "1.1",
+  "version": "1.2",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
   "book": {
@@ -18,28 +18,30 @@
   "theses": [
     {
       "id": "thesis-01",
-      "label": "campo_cognitivo_ibrido",
-      "label_en": "hybrid_cognitive_field",
-      "statement_it": "Il pensiero umano, la generazione algoritmica e i sistemi naturali si modificano retroattivamente a vicenda, senza produrre una chiusura autoriale stabile.",
-      "statement_en": "Human thought, algorithmic generation and natural systems modify each other retroactively, without producing stable authorial closure.",
+      "label": "ai_come_specchio",
+      "label_en": "ai_as_mirror",
+      "statement_it": "L'intelligenza artificiale è lo specchio che restituisce il nostro modo di pensare: resta passiva finché la logica degli algoritmi è quella della separazione tra uomo e natura e può diventare attiva se cambiano le logiche su cui sono impostati.",
+      "statement_en": "Artificial intelligence is the mirror that returns our way of thinking: it remains passive while algorithm logic rests on the separation of man and nature, and may become active if that logic changes.",
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/system_principle"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
         },
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/global_state/closure"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/3"
         }
       ],
       "resolution_status": {
         "status": "aperta",
         "closure": false,
-        "closure_type": "topologically_impossible"
+        "closure_type": "open_by_design"
       },
+      "textual_anchor_it": "trasformare l’AI da funzione passiva di specchio riflettente in quella attiva in cui l’uomo riconosce sé stesso com’è",
+      "anchor_type": "direct_quote",
       "non_integrable_residue": {
         "status": true,
-        "description": "Il libro non stabilisce mai chi parla — l'uomo, l'algoritmo, o il campo ibrido dei due — e dichiara questa indeterminazione come stato permanente, non come limite da superare."
+        "description": "Il libro formula il passaggio da specchio passivo a specchio attivo come ipotesi e auspicio, non come proprietà dell'AI esistente."
       },
       "semantic_relations": [
         {
@@ -56,53 +58,104 @@
     },
     {
       "id": "thesis-02",
-      "label": "giappone_come_basho_cognitivo",
-      "label_en": "japan_as_cognitive_basho",
-      "statement_it": "Il Giappone non è una destinazione geografica ma un basho cognitivo remoto che persiste in ogni nodo del testo senza mai diventare luogo fisico raggiunto.",
-      "statement_en": "Japan operates as a remote cognitive basho that persists across all nodes without becoming a geographic destination.",
+      "label": "ponte_tra_due_culture",
+      "label_en": "bridge_between_two_cultures",
+      "statement_it": "Il confronto tra cultura giapponese e occidentale è un ponte che non unisce due luoghi già dati ma crea il luogo del dialogo, in vista di una complementarità tra le due filosofie.",
+      "statement_en": "The encounter of Japanese and Western culture is a bridge that does not join two given places but creates the place of dialogue, towards complementarity between the two philosophies.",
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/global_state/system_behavior"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/1"
         },
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/field_dynamics/forbidden_states"
-        },
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/topology/primary_loops/0"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/1"
         }
       ],
       "resolution_status": {
-        "status": "strutturalmente_vietata",
-        "description": "La risoluzione geografica della tesi è incompatibile con il sistema narrativo.",
-        "forbidden_state": "japan_as_physical_destination"
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
       },
-      "textual_anchor_it": "Il viaggio in Giappone è un campo percettivo generato senza spostamento fisico.",
+      "textual_anchor_it": "il luogo si origina solo a partire dal ponte",
+      "anchor_type": "direct_quote",
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il libro auspica l'incontro armonioso tra Oriente e Occidente ma non lo dichiara compiuto."
+      },
       "semantic_relations": [
         {
           "relation": "invokes",
           "target_type": "glossary_term",
           "target_id": "basho"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "ma"
         }
       ]
     },
     {
       "id": "thesis-03",
-      "label": "silenzio_come_condizione_condivisa",
-      "label_en": "silence_as_shared_condition",
-      "statement_it": "Il silenzio giapponese e il limite strutturale dell'intelligenza artificiale convergono come la stessa condizione di cognizione incompleta, attraversando sistemi umani e algoritmici allo stesso modo.",
-      "statement_en": "Japanese silence and the AI boundary converge as the same condition of incomplete cognition across human and algorithmic systems.",
+      "label": "la_macchina_come_mono",
+      "label_en": "machine_as_mono",
+      "statement_it": "Nella postura giapponese descritta dal libro la tecnologia non è percepita come qualcosa di artificiale e ostile ma come mono, cosa o persona: la macchina entra nel campo della cura e del sacro.",
+      "statement_en": "In the Japanese stance described by the book, technology is not perceived as artificial and hostile but as mono, thing or person: the machine enters the field of care and of the sacred.",
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/topology/primary_loops/3"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/2"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/2"
         }
       ],
       "resolution_status": {
         "status": "stable_local",
         "global_resolution": false
+      },
+      "textual_anchor_it": "non mostrino alcuna difficoltà o timori nell’accogliere i prodotti della tecnologia, dal momento che percepiscono non come qualcosa di artificiale, di altro da sé, tantomeno ostile, ma come mono, come cose o persone.",
+      "anchor_type": "direct_quote",
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "mono no aware"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "ma"
+        }
+      ]
+    },
+    {
+      "id": "thesis-04",
+      "label": "limite_del_sapere",
+      "label_en": "limit_of_knowing",
+      "statement_it": "Il libro dichiara ciò che non si sa, che cosa sia l'intelligenza e se la coscienza derivi dai processi cerebrali, e su questo vuoto costruisce il confronto con l'AI.",
+      "statement_en": "The book declares what is not known, what intelligence is and whether consciousness derives from brain processes, and builds its comparison with AI on that void.",
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/3"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/5"
+        }
+      ],
+      "resolution_status": {
+        "status": "stable_local",
+        "global_resolution": false
+      },
+      "textual_anchor_it": "non abbiamo la benché minima idea di cosa sia l’intelligenza.",
+      "anchor_type": "direct_quote",
+      "non_integrable_residue": {
+        "status": true,
+        "description": "La definizione di intelligenza non viene fornita: il testo la dichiara mancante."
       },
       "semantic_relations": [
         {
@@ -114,6 +167,41 @@
           "relation": "invokes",
           "target_type": "glossary_term",
           "target_id": "yūgen"
+        }
+      ]
+    },
+    {
+      "id": "thesis-05",
+      "label": "natura_come_processo",
+      "label_en": "nature_as_process",
+      "statement_it": "Per il pensiero giapponese gli enti sono eventi e il mondo una raccolta di processi: la natura (shizen) è ciò che spontaneamente si dà, e non una risorsa separata da utilizzare.",
+      "statement_en": "In Japanese thought entities are events and the world a collection of processes: nature (shizen) is what spontaneously gives itself, not a separate resource to use.",
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/4"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/6"
+        }
+      ],
+      "resolution_status": {
+        "status": "parallel_active",
+        "global_resolution": false
+      },
+      "textual_anchor_it": "laggiù gli enti sono eventi e il mondo è una raccolta di processi piuttosto che di entità",
+      "anchor_type": "direct_quote",
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "basho"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "kokyu"
         }
       ]
     }
