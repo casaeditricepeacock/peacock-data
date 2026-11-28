@@ -1,89 +1,77 @@
 {
   "type": "NarrativeRitual",
   "version": "2.0-refined",
-  "date": "2026-05",
+  "date": "2026-11",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
-
   "book": {
-    "title": "AI Natura e Algoritmi Giapponesi",
-    "author": "Renato Frabasile"
+    "title": "AI 愛. Natura e algoritmi giapponesi",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715196",
+    "year": 2026
   },
-
-  "editorial_principle": "Il rituale cognitivo non descrive una pratica. Introduce una variazione stabile o instabile nel campo del pensiero, che modifica la forma dell'osservazione stessa.",
-
+  "editorial_principle": "Il rituale cognitivo non descrive una pratica da imitare. Introduce una variazione stabile nel campo del pensiero, che modifica la forma dell'osservazione.",
   "rituals": [
-
     {
       "id": "ritual-01",
-      "label": "navigare_come_pratica_filosofica",
-      "label_en": "browsing_as_philosophical_practice",
-
-      "basho": "la navigazione non è movimento ma redistribuzione dell'attenzione tra nodi cognitivi senza centro stabile",
-
-      "kokyu": "il ritmo non è periodico: alterna attivazione e dispersione senza regolarità misurabile",
-
-      "yūgen": "ogni risposta genera un campo più ampio della domanda senza possibilità di chiusura del sistema",
-
-      "operational_boundary": "questo ritual opera solo sul piano della descrizione del comportamento attentivo nel testo; non distingue tra umano e macchina nel processo osservato",
-
-      "textual_anchor_it": "è mia abitudine navigare sul web a tutte le ore del giorno o della notte.",
-
-      "glossary_link": ["ma", "basho"]
+      "label": "ripetere_una_parola",
+      "label_en": "repeating_a_word",
+      "basho": "il passatempo solitario dell'autore bambino: scegliere una parola e ripeterla a voce alta ad occhi chiusi, ascoltando il suono e non l'immagine",
+      "kokyu": "il ritmo è la ripetizione stessa: a un certo punto il suono si stacca e dare voce alla parola è come perdere il suo significato",
+      "yūgen": "la momentanea inquietudine non viene spiegata: il rito mostra che il significato è una relazione e può dissolversi senza che nulla sia cambiato",
+      "operational_boundary": "questo rituale non spiega il linguaggio: registra solo il momento in cui la parola si separa dal significato",
+      "textual_anchor_it": "Si trattava di scegliere una parola, quindi, ad occhi chiusi, ripeterla a voce alta scandendola più volte, concentrandosi non sull’immagine che evocava, ma sul suono emesso e il suo ascolto:",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "ritual-02",
-      "label": "scrivere_lettere_allassente",
-      "label_en": "writing_letters_to_the_absent",
-
-      "basho": "la lettera costruisce il destinatario nel momento stesso in cui viene scritta",
-
-      "kokyu": "il tempo epistolare non attende risposta: si genera indipendentemente dalla ricezione",
-
-      "yūgen": "il destinatario resta strutturalmente incompleto e non stabilizzabile",
-
-      "operational_boundary": "questo ritual non può distinguere tra destinatario reale, immaginato o computato; li tratta come equivalenti funzionali nel campo della scrittura",
-
-      "textual_anchor_it": "mi rivolgo a lei come ricercatore dello spirito che aspira a risalire l'idea.",
-
-      "glossary_link": ["ma", "yūgen"]
+      "label": "lasciare_andare_il_respiro",
+      "label_en": "letting_the_breath_go",
+      "basho": "il respiro come pratica che il testo propone per comprendere il vuoto: lasciar andare il respiro della vita per farla ritornare",
+      "kokyu": "il ciclo è inspirazione ed espirazione: trattenere significa soffocare, quindi il tempo giusto è quello dell'abbandono",
+      "yūgen": "il vuoto (sūnyatā, in giapponese ku) non è assenza ma ciò che contiene tutto; non c'è appoggio a cui appendere il cielo",
+      "operational_boundary": "questo rituale non è una tecnica di meditazione prescritta: descrive il gesto di non aggrapparsi come condizione della conoscenza",
+      "textual_anchor_it": "Lasciare andare il respiro della vita per farla ritornare, altrimenti trattenerla significa soffocare.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "kokyu",
+        "ma"
+      ]
     },
-
     {
       "id": "ritual-03",
-      "label": "congedarsi_attraverso_il_torii",
-      "label_en": "departing_through_the_torii",
-
-      "basho": "il Torii non separa spazi ma condizioni percettive incompatibili",
-
-      "kokyu": "il tempo del passaggio non è localizzabile: si distribuisce tra preparazione e trasformazione",
-
-      "yūgen": "il passaggio implica uno spazio che non esiste prima dell'atto e non si stabilizza dopo",
-
-      "operational_boundary": "questo ritual non distingue tra gesto reale e immaginato: la soglia è valida anche in assenza di attraversamento fisico",
-
-      "textual_anchor_it": "attraverserò tutti i Torii del mondo per sentirmi libero.",
-
-      "glossary_link": ["basho", "kokyu", "mono no aware"]
+      "label": "la_mente_del_principiante",
+      "label_en": "beginners_mind",
+      "basho": "la postura zen di chi guarda il mondo come per la prima volta, liberandosi dei filtri razionali della propria cultura",
+      "kokyu": "il tempo del principiante è il presente: osservare senza anticipare il giudizio dell'esperto",
+      "yūgen": "le possibilità si moltiplicano finché non si sa già: l'esperto ne vede poche e il principiante molte",
+      "operational_boundary": "questo rituale non propone la rinuncia al sapere: indica che il sapere si apre quando non si chiude",
+      "textual_anchor_it": "nella mente del principiante ci sono molte possibilità, nella mente dell’esperto ce ne sono poche",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ichigo ichie",
+        "yūgen"
+      ]
     },
-
     {
       "id": "ritual-04",
-      "label": "pensare_come_attraversamento",
-      "label_en": "thinking_as_traversal",
-
-      "basho": "il pensiero emerge nello spazio tra sistemi eterogenei senza appartenere a nessuno di essi",
-
-      "kokyu": "il ritmo del pensiero è interferenza tra flussi asincroni",
-
-      "yūgen": "ogni atto di pensiero produce una traccia parziale e non ricostruibile integralmente",
-
-      "operational_boundary": "questo ritual non può distinguere tra pensiero generato, ricevuto o simulato; tratta ogni forma come evento equivalente nel campo",
-
-      "textual_anchor_it": "non siamo noi a pensare, sono i pensieri che passano attraverso di noi.",
-
-      "glossary_link": ["ma", "yūgen", "kokyu"]
+      "label": "la_cura_come_rapporto_col_mondo",
+      "label_en": "care_as_relation",
+      "basho": "il soggetto si relaziona con le parti del mondo attraverso la cura: non esistono enti indipendenti, solo relazioni che si instaurano prendendosene cura",
+      "kokyu": "la cura ripetuta ogni giorno è il tempo dell'animismo: nel bambino fondamento dell'affettività, nell'adulto fondamento di empatia e compassione",
+      "yūgen": "la cura non è l'effetto dell'amore ma la sua causa prima: il testo la indica come il punto in cui conoscenza e amore diventano una cosa sola",
+      "operational_boundary": "questo rituale non descrive un sentimento: descrive la relazione come atto ripetuto che genera il sentimento",
+      "textual_anchor_it": "Il soggetto si relaziona con le parti del mondo attraverso la cura",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     }
   ]
 }
