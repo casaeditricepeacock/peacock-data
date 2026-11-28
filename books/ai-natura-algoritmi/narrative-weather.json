@@ -1,89 +1,77 @@
 {
   "type": "NarrativeWeather",
   "version": "2.0-refined",
-  "date": "2026-05",
+  "date": "2026-11",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
-
   "book": {
-    "title": "AI Natura e Algoritmi Giapponesi",
-    "author": "Renato Frabasile"
+    "title": "AI 愛. Natura e algoritmi giapponesi",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715196",
+    "year": 2026
   },
-
-  "editorial_principle": "Il clima cognitivo non descrive stati del mondo, ma registra condizioni ricorrenti che modificano la configurazione del pensiero all'interno del testo.",
-
+  "editorial_principle": "Il clima cognitivo non descrive stati del mondo, ma registra condizioni ricorrenti che modificano la configurazione del pensiero nel testo.",
   "weather_fields": [
-
     {
       "id": "weather-01",
-      "label": "pandemia_come_clima_cognitivo",
-      "label_en": "pandemic_as_cognitive_climate",
-
-      "basho": "la pandemia emerge nel testo come condizione che riconfigura simultaneamente spazio domestico, attenzione e linguaggio senza distinzione stabile tra interno ed esterno",
-
-      "kokyu": "il ritmo del pensiero osservato durante la pandemia tende alla desincronizzazione rispetto al ritmo sociale, generando accelerazioni cognitive locali e stasi globali",
-
-      "yūgen": "la relazione tra evento biologico e sua elaborazione narrativa non è completamente separabile nel campo del libro; resta una zona di sovrapposizione non risolta",
-
-      "operational_boundary": "questo field osserva la pandemia solo come variazione del regime percettivo nel testo; non pretende di descrivere il fenomeno esterno in sé",
-
-      "textual_anchor_it": "poi una mattina mi sono alzato e ho trovato il lockdown.",
-
-      "glossary_link": ["basho", "ma"]
+      "label": "il_crollo_del_19_luglio_2024",
+      "label_en": "the_2024_outage",
+      "basho": "l'aggiornamento di un antivirus che il 19 luglio 2024 fa crollare telecomunicazioni, pagamenti, traffico aereo e ferroviario, supermercati, ospedali e banche: l'interruzione come clima della prefazione",
+      "kokyu": "il ritmo è quello del guasto che si propaga: un orologio interno che segna una data errata e blocca sistemi critici in tutto il mondo",
+      "yūgen": "il libro lo accosta alle paure precedenti: millennium bug e Epochalypse sono lo stesso clima di attesa del crollo, non eventi separati",
+      "operational_boundary": "questo campo registra l'episodio come clima della prefazione: non analizza le cause tecniche",
+      "textual_anchor_it": "il 19 luglio 2024 l’aggiornamento di un antivirus ha causato il crollo di sistemi delle telecomunicazioni, dei pagamenti, del traffico aereo e ferroviario, dei supermercati, ospedali, banche, servizi di emergenza e altre infrastrutture critiche",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "mono no aware"
+      ]
     },
-
     {
       "id": "weather-02",
-      "label": "guerra_come_interruzione_del_campo",
-      "label_en": "war_as_field_interruption",
-
-      "basho": "la guerra nel testo funziona come evento che interrompe la continuità delle configurazioni cognitive precedenti senza garantire una nuova stabilità",
-
-      "kokyu": "il tempo del pensiero si sospende: non procede né regredisce, ma perde continuità interna per durata non determinabile",
-
-      "yūgen": "l’accesso alla comprensione del campo viene temporaneamente compromesso; ciò che resta è una percezione frammentata e non ricomponibile completamente",
-
-      "operational_boundary": "questo field non analizza cause o strutture della guerra; registra solo la sua funzione di discontinuità nel campo narrativo",
-
-      "textual_anchor_it": "poi una mattina mi sono alzato e ho trovato una guerra in Europa.",
-
-      "glossary_link": ["ma", "mono no aware"]
+      "label": "la_paura_che_si_aggiunge",
+      "label_en": "fear_that_adds_up",
+      "basho": "la paura per l'AI non ha soppiantato le inquietudini precedenti (guerre, pandemie, clima): vi si è aggiunta, rivelandosi più insidiosa",
+      "kokyu": "il clima non cambia stagione: si accumula, ogni minaccia resta e si somma alla successiva",
+      "yūgen": "la guerra e il terrorismo si possono contenere con legge e politica, mentre la paura dell'AI sfugge alle categorie che servirebbero a contenerla",
+      "operational_boundary": "questo campo non misura la paura: registra la sua forma cumulativa nel testo",
+      "textual_anchor_it": "la paura per l’intelligenza artificiale non ha soppiantato le inquietudini precedenti, bensì ad esse si è aggiunta",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "weather-03",
-      "label": "natura_come_sistema_atmosferico_del_pensiero",
-      "label_en": "nature_as_atmospheric_system_of_thought",
-
-      "basho": "la natura opera nel testo come condizione relazionale che influenza la configurazione del pensiero più che come oggetto rappresentato",
-
-      "kokyu": "i ritmi naturali e tecnologici vengono percepiti come sistemi non sincronizzabili che coesistono senza integrazione stabile",
-
-      "yūgen": "ogni descrizione della natura nel testo produce una riduzione inevitabile del campo che tenta di descrivere",
-
-      "operational_boundary": "questo field osserva la natura solo come variabile del sistema cognitivo del testo; non implica una teoria della natura esterna",
-
-      "textual_anchor_it": "la relazione fondamentale che l'essere umano instaura con la natura denota e connota ogni civiltà.",
-
-      "glossary_link": ["mono no aware", "wabi-sabi", "basho"]
+      "label": "godzilla_la_vendetta_della_natura",
+      "label_en": "godzilla_natures_revenge",
+      "basho": "Godzilla come dinosauro marino risvegliato dalle radiazioni atomiche: la natura che si vendica dell'umanità colpevole di aver creato la bomba",
+      "kokyu": "il tempo è quello del lutto nazionale giapponese dopo Hiroshima, Nagasaki e l'incidente del peschereccio del 1954",
+      "yūgen": "il mostro è emozione e non personaggio: il regista dichiara che Godzilla non ha emozioni, è un'emozione",
+      "operational_boundary": "questo campo legge il mostro come clima emotivo del Giappone postbellico, non come cronaca",
+      "textual_anchor_it": "rappresentare la vendetta della natura sull'umanità colpevole di aver creato e usato contro gli uomini la bomba atomica",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "mono no aware",
+        "ma"
+      ]
     },
-
     {
       "id": "weather-04",
-      "label": "risveglio_come_soglia_atmosferica",
-      "label_en": "awakening_as_atmospheric_threshold",
-
-      "basho": "il risveglio nel testo funziona come riorganizzazione quotidiana del campo cognitivo",
-
-      "kokyu": "ogni ciclo di risveglio produce una discontinuità rispetto alla sequenza precedente senza garanzia di continuità narrativa",
-
-      "yūgen": "ciò che emerge al risveglio eccede sempre la capacità di integrazione del sistema percettivo che lo osserva",
-
-      "operational_boundary": "questo field descrive il risveglio solo come struttura narrativa del passaggio tra stati cognitivi nel testo",
-
-      "textual_anchor_it": "poi una mattina mi sono alzato e ho trovato il lockdown. Poi una mattina mi sono alzato e ho trovato una guerra.",
-
-      "glossary_link": ["ma", "kokyu", "mono no aware"]
+      "label": "clima_e_storia",
+      "label_en": "climate_and_history",
+      "basho": "il clima (fūdo) come modo in cui l'essere umano comprende sé stesso: vento e terra, struttura dell'esistenza sociale inscindibile dalla storia",
+      "kokyu": "storia e clima si fondono: la storia è una storia climatica e il clima è un clima storico",
+      "yūgen": "la dicotomia occidentale tra spirito e realtà fisica non regge: il clima è corporeità attiva della storia",
+      "operational_boundary": "questo campo riporta la tesi di Watsuji come lettura del clima nel libro, non come teoria meteorologica",
+      "textual_anchor_it": "il clima è storico fin dal principio e la storia è climaticamente connotata",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     }
   ]
 }
