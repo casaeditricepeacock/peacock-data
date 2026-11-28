@@ -1,18 +1,17 @@
 {
   "type": "NarrativeSystemGraph",
   "version": "4.1",
-  "date": "2026-05",
+  "date": "2026-11",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
-
   "book": {
-    "title": "AI. Natura e Algoritmi",
+    "title": "AI 愛. Natura e algoritmi giapponesi",
     "author": "Renato Frabasile",
-    "publisher": "Casa Editrice Peacock"
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715196",
+    "year": 2026
   },
-
-  "system_principle": "The system does not represent a philosophical essay. It operates as a hybrid cognitive field in which human thought, algorithmic generation and natural systems modify each other retroactively without producing stable authorial closure.",
-
+  "system_principle": "The system does not represent a technical treatise on artificial intelligence. It operates as a field in which two ways of knowing, the Western separation of mind and nature and the Japanese relation of care and continuity, look at each other through mirrors, bridges and machines without merging.",
   "node_classes": {
     "scene": "stable_cognitive_anchor",
     "object": "localized_field_activator",
@@ -22,156 +21,247 @@
     "weather": "environmental_field_modulator",
     "meta_state": "system_wide_non_local_operator"
   },
-
   "layers": {
-    "scenes": ["scene-01","scene-02","scene-03","scene-04","scene-05"],
-    "objects": ["object-01","object-02","object-03","object-04","object-05"],
-    "silences": ["silence-01","silence-02","silence-03","silence-04"],
-    "transitions": ["transition-01","transition-02","transition-03","transition-04"],
-    "rituals": ["ritual-01","ritual-02","ritual-03","ritual-04"],
-    "weather_fields": ["weather-01","weather-02","weather-03","weather-04"]
+    "scenes": [
+      "scene-01",
+      "scene-02",
+      "scene-03",
+      "scene-04",
+      "scene-05"
+    ],
+    "objects": [
+      "object-01",
+      "object-02",
+      "object-03",
+      "object-04",
+      "object-05"
+    ],
+    "rituals": [
+      "ritual-01",
+      "ritual-02",
+      "ritual-03",
+      "ritual-04"
+    ],
+    "silences": [
+      "silence-01",
+      "silence-02",
+      "silence-03",
+      "silence-04"
+    ],
+    "transitions": [
+      "transition-01",
+      "transition-02",
+      "transition-03",
+      "transition-04"
+    ],
+    "weather_fields": [
+      "weather-01",
+      "weather-02",
+      "weather-03",
+      "weather-04"
+    ],
+    "perceptual_fields": [
+      "field-01",
+      "field-02",
+      "field-03",
+      "field-04",
+      "field-05"
+    ]
   },
-
   "topology": {
-    "core_field": "scene-01",
+    "core_field": "object-03",
     "primary_loops": [
       {
         "id": "loop-01",
-        "label": "viaggio_immaginato_campo_reale",
-        "nodes": ["scene-01","scene-02","transition-04"],
-        "type": "displaced_field_loop",
+        "label": "specchio_greco_giapponese_tecnologico",
+        "nodes": [
+          "scene-03",
+          "scene-04",
+          "object-03",
+          "transition-03"
+        ],
+        "type": "mirror_loop",
         "stability": "metastable",
-        "propagation_logic": "origin_field_displacement_without_replacement",
-        "description": "the imagined journey to Japan generates a real perceptual field without physical displacement"
+        "propagation_logic": "reflection_without_possession",
+        "description": "lo specchio greco (conosci te stesso), lo specchio sacro di Ise e l'AI come specchio tecnologico si guardano: l'AI può passare da funzione passiva ad attiva solo se cambia la logica degli algoritmi"
       },
       {
         "id": "loop-02",
-        "label": "umano_algoritmo_interferenza",
-        "nodes": ["scene-05","object-04","transition-03"],
-        "type": "hybrid_cognitive_loop",
-        "stability": "unstable_persistent",
-        "propagation_logic": "authorial_voice_dissolution",
-        "description": "human thought and AI generation become indistinguishable; authorship cannot be stabilized at any moment"
+        "label": "ponte_tra_due_culture",
+        "nodes": [
+          "object-02",
+          "scene-01",
+          "transition-01",
+          "object-04"
+        ],
+        "type": "bridge_loop",
+        "stability": "stable_local",
+        "propagation_logic": "place_originates_from_bridge",
+        "description": "dal 1543 di Tanegashima all'archibugio e al ponte di Heidegger: il luogo nasce dall'incontro e non lo precede"
       },
       {
         "id": "loop-03",
-        "label": "interruzione_climatica_cognitiva",
-        "nodes": ["weather-01","weather-02","weather-04","scene-01"],
-        "type": "external_irruption_loop",
-        "stability": "suppressed_active",
-        "propagation_logic": "cognitive_field_interruption_without_resolution",
-        "description": "pandemic and war operate as climatic interruptions of cognition rather than historical events"
+        "label": "la_macchina_come_mono",
+        "nodes": [
+          "scene-02",
+          "transition-02",
+          "object-05",
+          "ritual-04"
+        ],
+        "type": "care_loop",
+        "stability": "stable_local",
+        "propagation_logic": "technology_received_as_creature",
+        "description": "Mindar, Tamagotchi e la cura: il Giappone accoglie la macchina come cosa o persona, secondo la postura animista che il libro descrive"
       },
       {
         "id": "loop-04",
-        "label": "silenzio_giapponese_limite_ai",
-        "nodes": ["silence-01","silence-02","object-05"],
+        "label": "limite_del_sapere",
+        "nodes": [
+          "silence-01",
+          "silence-02",
+          "field-01",
+          "ritual-01"
+        ],
         "type": "recursive_compression_loop",
         "stability": "stable_local",
-        "propagation_logic": "shared_condition_of_incomplete_cognition",
-        "description": "Japanese silence and AI boundary converge as the same condition of incomplete cognition across human and algorithmic systems"
+        "propagation_logic": "declared_ignorance_as_method",
+        "description": "senza prova sulla coscienza e senza definizione di intelligenza, il libro parte dal dichiarare ciò che non si sa"
       },
       {
         "id": "loop-05",
-        "label": "natura_algoritmo_sistema",
-        "nodes": ["weather-03","object-04","transition-02"],
+        "label": "natura_e_clima",
+        "nodes": [
+          "weather-03",
+          "weather-04",
+          "field-02",
+          "field-03"
+        ],
         "type": "adaptive_parallel_loop",
         "stability": "parallel_active",
-        "propagation_logic": "natural_system_as_contaminating_operating_layer",
-        "description": "nature operates as an implicit operating layer that modifies both thought and algorithmic structures"
+        "propagation_logic": "nature_as_operating_layer",
+        "description": "Godzilla, fūdo, shizen e la ontologia dei processi: la natura come condizione di pensiero e non come risorsa"
+      },
+      {
+        "id": "loop-06",
+        "label": "paura_che_si_accumula",
+        "nodes": [
+          "weather-01",
+          "weather-02",
+          "transition-04"
+        ],
+        "type": "external_irruption_loop",
+        "stability": "suppressed_active",
+        "propagation_logic": "fear_accumulation_without_resolution",
+        "description": "dal crollo del 19 luglio 2024 alla società di lavoratori senza lavoro: la paura dell'AI si somma alle precedenti"
       }
     ]
   },
-
   "cross_layer_effects": [
     {
-      "from": "scene-01", "to": "scene-02",
-      "effect": "cognitive_field_projection",
-      "propagation_mode": "recursive", "intensity": 0.95,
-      "stability_impact": "displacement_reinforcement"
+      "from": "scene-01",
+      "to": "object-04",
+      "effect": "technology_import",
+      "propagation_mode": "recursive",
+      "intensity": 0.9,
+      "stability_impact": "discontinuity_reinforcement"
     },
     {
-      "from": "scene-05", "to": "all",
-      "effect": "authorial_dissolution",
-      "propagation_mode": "non_local", "intensity": 1.0,
-      "stability_impact": "closure_prevention"
+      "from": "object-02",
+      "to": "scene-01",
+      "effect": "bridge_creates_place",
+      "propagation_mode": "non_local",
+      "intensity": 0.95,
+      "stability_impact": "two_cultures_contact"
     },
     {
-      "from": "weather-01", "to": "scene-01",
-      "effect": "field_interruption",
-      "propagation_mode": "external_irruption", "intensity": 0.92,
-      "stability_impact": "origin_field_compression"
+      "from": "scene-02",
+      "to": "transition-02",
+      "effect": "machine_received_as_creature",
+      "propagation_mode": "recursive",
+      "intensity": 0.92,
+      "stability_impact": "human_machine_boundary_softening"
     },
     {
-      "from": "weather-02", "to": "transition-01",
-      "effect": "transition_blockage",
-      "propagation_mode": "delayed", "intensity": 0.9,
+      "from": "object-03",
+      "to": "transition-03",
+      "effect": "mirror_becomes_active",
+      "propagation_mode": "recursive",
+      "intensity": 0.94,
+      "stability_impact": "ai_function_shift_hypothesis"
+    },
+    {
+      "from": "weather-02",
+      "to": "transition-04",
+      "effect": "fear_to_labour",
+      "propagation_mode": "delayed",
+      "intensity": 0.85,
       "stability_impact": "displacement_amplification"
     },
     {
-      "from": "silence-03", "to": "scene-02",
-      "effect": "absence_field_stabilization",
-      "propagation_mode": "residual", "intensity": 0.88,
-      "stability_impact": "non_arrival_as_permanent_condition"
-    },
-    {
-      "from": "object-04", "to": "transition-03",
-      "effect": "cognitive_system_hybridization",
-      "propagation_mode": "recursive", "intensity": 0.96,
-      "stability_impact": "human_ai_boundary_dissolution"
-    },
-    {
-      "from": "weather-03", "to": "object-04",
-      "effect": "natural_pattern_override",
-      "propagation_mode": "non_linear", "intensity": 0.91,
-      "stability_impact": "algorithmic_behavior_destabilization"
-    },
-    {
-      "from": "silence-04", "to": "all",
-      "effect": "inexpressible_field_activation",
-      "propagation_mode": "persistent_residual", "intensity": 0.9,
+      "from": "silence-01",
+      "to": "field-01",
+      "effect": "undefined_consciousness_limits_ai_claims",
+      "propagation_mode": "persistent_residual",
+      "intensity": 0.9,
       "stability_impact": "closure_prevention"
+    },
+    {
+      "from": "weather-04",
+      "to": "field-02",
+      "effect": "climate_shapes_nature_concept",
+      "propagation_mode": "non_linear",
+      "intensity": 0.9,
+      "stability_impact": "nature_not_object"
+    },
+    {
+      "from": "ritual-02",
+      "to": "silence-04",
+      "effect": "breath_to_void",
+      "propagation_mode": "residual",
+      "intensity": 0.88,
+      "stability_impact": "knowledge_without_support"
     }
   ],
-
   "field_dynamics": {
     "default_state": "metastable",
     "allowed_mutations": [
-      "cognitive_displacement",
-      "authorial_dissolution",
-      "field_interruption",
-      "recursive_return",
-      "hybrid_stabilization",
+      "mirror_reversal",
+      "bridge_formation",
+      "technology_reception",
+      "declared_ignorance",
+      "fear_accumulation",
       "residual_persistence"
     ],
     "forbidden_states": [
       "complete_resolution",
-      "stable_authorial_voice",
-      "japan_as_physical_destination",
-      "ai_as_mere_tool"
+      "ai_as_mere_tool",
+      "japan_as_technical_model",
+      "west_east_synthesis_achieved"
     ]
   },
-
   "cold_zones": {
     "present": true,
-    "zones": ["pandemic_interruption","war_field","unreachable_japan"],
+    "zones": [
+      "coscienza_senza_prova",
+      "intelligenza_senza_definizione",
+      "lavoro_che_scompare"
+    ],
     "effect": "global readability reduction without system collapse"
   },
-
   "system_tension": {
-    "human_vs_algorithm": 1.0,
-    "presence_vs_displacement": 0.96,
-    "nature_vs_artificial_system": 0.94,
-    "silence_vs_expression": 0.9,
-    "travel_vs_stasis": 0.88
+    "separation_vs_continuity_of_nature": 1.0,
+    "mind_vs_heart": 0.95,
+    "calculation_vs_care": 0.92,
+    "west_vs_japan": 0.9,
+    "fear_vs_wonder": 0.88
   },
-
   "global_state": {
-    "dominant_field": "scene-01",
+    "dominant_field": "object-03",
     "stability": "metastable",
     "closure": false,
-    "closure_type": "topologically_impossible",
-    "system_behavior": "AI. Natura e Algoritmi operates as a hybrid cognitive field in which human authorship, algorithmic generation and natural systems remain simultaneously active without resolution; Japan operates as a remote cognitive basho that persists across all nodes without becoming geographic destination.",
-    "readability": "high_local_low_global"
-  }
+    "closure_type": "open_by_design",
+    "system_behavior": "AI 愛 operates as a field in which the Western and the Japanese ways of relating to nature and technology are held in the same text; the book closes on a hope, an AI built with Japanese algorithms that inscribes the human heart, and not on a demonstration.",
+    "readability": "high_local_medium_global"
+  },
+  "system_note": "Struttura costruita sul testo di AI 愛 (Casa Editrice Peacock, gennaio 2026). Il libro nasce come talea de La singolarità Giappone (2023), che ha un proprio sistema di nodi."
 }
