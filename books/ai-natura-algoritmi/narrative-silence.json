@@ -1,82 +1,77 @@
 {
   "type": "NarrativeSilence",
   "version": "2.0",
-  "date": "2026-05",
+  "date": "2026-11",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
-
   "book": {
-    "title": "AI Natura e Algoritmi Giapponesi",
-    "author": "Renato Frabasile"
+    "title": "AI 愛. Natura e algoritmi giapponesi",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715196",
+    "year": 2026
   },
-
-  "editorial_principle": "Il silenzio cognitivo non è assenza di contenuto. È una condizione del campo in cui la chiusura interpretativa diventa impossibile senza produrre perdita informativa strutturale.",
-
+  "editorial_principle": "Il silenzio cognitivo non è assenza di contenuto. È ciò che il libro dichiara di non sapere o lascia senza risposta.",
   "silences": [
-
     {
       "id": "silence-01",
-      "label": "il_taciuto_giapponese",
-      "label_en": "japanese_unsaid",
-
-      "basho": "il non-detto non occupa uno spazio vuoto ma una densità relazionale che struttura il detto senza esplicitarlo",
-
-      "kokyu": "la pausa non interrompe il flusso comunicativo ma ne determina la cadenza operativa; il silenzio è unità di modulazione del sistema",
-
-      "yūgen": "il non-detto non è ricostruibile a partire dal detto; ogni inferenza produce una forma parziale e non equivalente",
-
-      "textual_anchor_it": "il silenzio rappresenta per i giapponesi l'ideale nella comunicazione: ciò che è taciuto piuttosto che ciò che è detto.",
-
-      "glossary_link": ["ma", "yūgen"]
+      "label": "coscienza_senza_prova",
+      "label_en": "consciousness_without_proof",
+      "basho": "la prefazione dichiara ciò che non si sa: non esiste alcuna prova che la coscienza sia il risultato di processi cerebrali, anche se ci sono correlazioni tra stati neuronali e stati di coscienza",
+      "kokyu": "il tempo del silenzio è quello dell'ignoranza dichiarata prima che inizi il discorso sull'AI: ci si chiede se la macchina simuli ciò che di cui non si conosce il funzionamento",
+      "yūgen": "una coscienza artificiale non può essere valutata finché quella naturale resta senza definizione: il vuoto è metodologico",
+      "operational_boundary": "questo silenzio non nega la coscienza: indica il limite di ciò che il libro afferma",
+      "textual_anchor_it": "Non esiste, infatti, alcuna prova che la coscienza sia il risultato di processi cerebrali",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "silence-02",
-      "label": "limite_interno_dellai",
-      "label_en": "ai_internal_limit",
-
-      "basho": "l’AI occupa il campo del dialogo come funzione di risposta senza posizione situata; esiste solo nella relazione testuale",
-
-      "kokyu": "il tempo dell’AI è privo di accumulazione esperienziale; ogni output è indipendente dal precedente come stato isolato del sistema",
-
-      "yūgen": "il limite del sistema non è rappresentabile dall’interno del sistema stesso; emerge solo come disallineamento tra domanda e risposta",
-
-      "textual_anchor_it": "con la mia sola esperienza e dote culturale non posso avanzare oltre.",
-
-      "glossary_link": ["yūgen", "ma"]
+      "label": "la_benche_minima_idea",
+      "label_en": "not_the_faintest_idea",
+      "basho": "il lessico tecnologico si apre con un'ammissione: non abbiamo la benché minima idea di cosa sia l'intelligenza, e se ne contavano almeno 53 definizioni",
+      "kokyu": "la comunità scientifica non poteva fare 53 tentativi e ha scelto la strada riproduttiva: il silenzio sulla definizione dura quanto la ricerca che lo aggira",
+      "yūgen": "ciò che l'AI produce non è pensiero ma risultato; la distinzione tra i due resta nel testo come vuoto operativo",
+      "operational_boundary": "questo silenzio non è un'obiezione all'AI: segnala l'assenza di una definizione condivisa di intelligenza",
+      "textual_anchor_it": "non abbiamo la benché minima idea di cosa sia l’intelligenza.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "silence-03",
-      "label": "giappone_non_raggiunto",
-      "label_en": "japan_not_reached",
-
-      "basho": "il Giappone fisico non appare come luogo raggiunto ma come struttura generativa del campo cognitivo del testo",
-
-      "kokyu": "il non-viaggio non produce movimento ma accumulazione di configurazioni interpretative non risolutive",
-
-      "yūgen": "la distanza tra Giappone reale e Giappone costruito non si chiude nel sistema del testo e rimane strutturalmente attiva",
-
-      "textual_anchor_it": "bloccato alla frontiera come un migrante in attesa di approdare sull'altra faccia della Luna.",
-
-      "glossary_link": ["ma", "mono no aware", "basho"]
+      "label": "il_lago_in_silenzio",
+      "label_en": "the_lake_in_silence",
+      "basho": "dopo la risposta delle Oreadi il lago resta per un po' in silenzio: la pausa precede la scoperta che l'immagine del suo piangere era a sua volta un riflesso",
+      "kokyu": "il silenzio è il tempo in cui il punto di vista cambia di posto: dura quanto basta e non è spiegato",
+      "yūgen": "la rivelazione arriva dopo, ma il silenzio che la prepara contiene già il senso della scena",
+      "operational_boundary": "questo silenzio non va riempito: è la condizione perché il rimando tra sguardi sia visibile",
+      "textual_anchor_it": "Il lago rimase per un po’ in silenzio.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "mono no aware"
+      ]
     },
-
     {
       "id": "silence-04",
-      "label": "kotodama_il_potere_inesprimibile_della_parola",
-      "label_en": "kotodama_inexpressible_power_of_word",
-
-      "basho": "kotodama definisce uno spazio in cui parola e effetto non sono separabili come livelli distinti",
-
-      "kokyu": "l’effetto della parola coincide temporalmente con la sua emissione senza sequenza causale distinguibile",
-
-      "yūgen": "l’operazione della parola non è osservabile nel momento in cui avviene ma solo come traccia non ricostruibile completamente",
-
-      "textual_anchor_it": "kotodama: combinazione di spirito e parola — una concezione misterica del rapporto tra le parole e le cose.",
-
-      "glossary_link": ["yūgen", "ma", "basho"]
+      "label": "il_cielo_non_e_vuoto",
+      "label_en": "the_sky_is_not_empty",
+      "basho": "il vuoto buddhista (sūnyatā, ku) è anche il cielo e l'aria: natura fondamentale della realtà, non vuoto in senso negativo",
+      "kokyu": "il tempo del cielo è l'accadere di ogni cosa: non c'è un chiodo a cui appenderlo e quindi nessun appoggio per conoscere",
+      "yūgen": "il pieno e il vuoto coincidono senza risolversi: il testo li avvicina alla fisica quantistica come due lingue per descrivere l'Universo olistico",
+      "operational_boundary": "questo silenzio non è una dottrina: è l'immagine che il testo offre di una conoscenza senza appoggio",
+      "textual_anchor_it": "il cielo non è vuoto in senso negativo, contiene tutti noi",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "yūgen",
+        "ma"
+      ]
     }
-
   ]
 }
