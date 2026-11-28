@@ -43,7 +43,7 @@
   },
   "@id": "pp:dialectical-conflict-ai-amore",
   "@type": "pp:DialecticalConflict",
-  "version": "1.1",
+  "version": "1.2",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
   "book": {
@@ -54,7 +54,7 @@
     "publisher": "Casa Editrice Peacock",
     "isbn": "9791281715196"
   },
-  "editorial_principle": "Il conflitto dialettico è l'equivalente, per un saggio, della tensione irrisolta che in un romanzo porta un nome (un personaggio, un evento). Qui il grafo lo misura direttamente: il file system_tension del libro assegna un punteggio a ciascun polo.",
+  "editorial_principle": "Il conflitto dialettico è l'equivalente, per un saggio, della tensione irrisolta che in un romanzo porta un nome. Qui il grafo lo misura direttamente: il blocco system_tension del libro assegna un punteggio a ciascuna coppia di poli.",
   "protocol_rule": {
     "@id": "pp:dialectical-conflict-rule",
     "@type": "pp:ProtocolRule",
@@ -65,117 +65,32 @@
     {
       "@id": "pp:conflict-01",
       "@type": "pp:Conflict",
-      "conflict_type": "authorial_cognitive",
-      "label": "umano_vs_algoritmo",
-      "label_en": "human_vs_algorithm",
+      "conflict_type": "ontological",
+      "label": "separazione_vs_continuita_della_natura",
+      "label_en": "separation_vs_continuity_of_nature",
       "pole_a": {
-        "it": "Il pensiero umano come origine e autorità del testo."
+        "it": "La natura come altro da sé, risorsa da utilizzare, oggetto delle scienze naturali (cultura occidentale)."
       },
       "pole_b": {
-        "it": "La generazione algoritmica come agente cognitivo autonomo."
+        "it": "La natura come processo spontaneo e continuo (shizen), nella quale l'essere umano è inscritto (cultura giapponese)."
       },
       "tension_score": 1.0,
       "resolution_status": {
         "status": "unresolved",
         "description": "È la tensione più alta misurata nel sistema.",
-        "source_property": "system_tension.human_vs_algorithm"
+        "source_property": "system_tension.separation_vs_continuity_of_nature"
       },
       "non_integrable_residue": {
         "status": true,
-        "description": "Il libro non stabilisce un vincitore tra le due voci; la loro indistinguibilità è dichiarata come condizione strutturale, non come problema da risolvere in una sintesi finale."
+        "description": "Il libro non dichiara chi abbia ragione: auspica un incontro tra le due concezioni."
       },
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/system_tension/human_vs_algorithm"
-        }
-      ],
-      "semantic_relations": [
-        {
-          "relation": "invokes",
-          "target_type": "glossary_term",
-          "target_id": "pp:yūgen"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/system_tension/separation_vs_continuity_of_nature"
         },
         {
-          "relation": "supports",
-          "target_type": "conceptual_thesis",
-          "target_id": "pp:thesis-01"
-        }
-      ]
-    },
-    {
-      "@id": "pp:conflict-02",
-      "@type": "pp:Conflict",
-      "conflict_type": "spatial_perceptual",
-      "label": "presenza_vs_spostamento",
-      "label_en": "presence_vs_displacement",
-      "pole_a": {
-        "it": "L'esperienza diretta e fisica di un luogo."
-      },
-      "pole_b": {
-        "it": "Il campo percettivo generato senza spostamento fisico."
-      },
-      "tension_score": 0.96,
-      "resolution_status": {
-        "status": "open",
-        "description": "Il Giappone resta un basho cognitivo e non diventa una destinazione fisicamente raggiunta.",
-        "forbidden_state": "japan_as_physical_destination"
-      },
-      "non_integrable_residue": {
-        "status": true,
-        "description": "La tensione tra presenza fisica e campo percettivo remoto non viene ricomposta in una destinazione geografica."
-      },
-      "grounded_in": [
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/system_tension/presence_vs_displacement"
-        },
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/field_dynamics/forbidden_states"
-        }
-      ],
-      "semantic_relations": [
-        {
-          "relation": "invokes",
-          "target_type": "glossary_term",
-          "target_id": "pp:basho"
-        },
-        {
-          "relation": "supports",
-          "target_type": "conceptual_thesis",
-          "target_id": "pp:thesis-02"
-        }
-      ]
-    },
-    {
-      "@id": "pp:conflict-03",
-      "@type": "pp:Conflict",
-      "conflict_type": "ontological_cross_layer",
-      "label": "natura_vs_sistema_artificiale",
-      "label_en": "nature_vs_artificial_system",
-      "pole_a": {
-        "it": "I sistemi naturali con la loro logica biologica e cumulativa."
-      },
-      "pole_b": {
-        "it": "L'algoritmo, sistema non biografico e non cumulativo che simula la natura senza coincidere con essa."
-      },
-      "tension_score": 0.94,
-      "resolution_status": {
-        "status": "parallel_active",
-        "description": "I due sistemi si contaminano senza fondersi."
-      },
-      "non_integrable_residue": {
-        "status": true,
-        "description": "Natura e sistema artificiale possono interagire e contaminarsi senza essere ridotti a un'unica ontologia."
-      },
-      "grounded_in": [
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/system_tension/nature_vs_artificial_system"
-        },
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
           "json_pointer": "/topology/primary_loops/4"
         }
       ],
@@ -193,39 +108,90 @@
         {
           "relation": "supports",
           "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-05"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-02",
+      "@type": "pp:Conflict",
+      "conflict_type": "epistemic",
+      "label": "ragione_vs_cuore",
+      "label_en": "mind_vs_heart",
+      "pole_a": {
+        "it": "La ragione e il calcolo come forma di conoscenza."
+      },
+      "pole_b": {
+        "it": "Il sentimento come forma di conoscenza per via empatica, complementare alla ragione (kokoro: cuore, mente e spirito)."
+      },
+      "tension_score": 0.95,
+      "resolution_status": {
+        "status": "open",
+        "description": "Il libro auspica la sintesi tra ragione e sentimento, non la dichiara realizzata.",
+        "source_property": "system_tension.mind_vs_heart"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "La sintesi resta un auspicio e il testo non la dimostra."
+      },
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/system_tension/mind_vs_heart"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
           "target_id": "pp:thesis-01"
         }
       ]
     },
     {
-      "@id": "pp:conflict-04",
+      "@id": "pp:conflict-03",
       "@type": "pp:Conflict",
-      "conflict_type": "communicative",
-      "label": "silenzio_vs_espressione",
-      "label_en": "silence_vs_expression",
+      "conflict_type": "operational",
+      "label": "calcolo_vs_cura",
+      "label_en": "calculation_vs_care",
       "pole_a": {
-        "it": "Il silenzio come componente attiva del campo comunicativo."
+        "it": "L'AI che ripete un programma di calcolo e produce un risultato senza intendere."
       },
       "pole_b": {
-        "it": "L'espressione linguistica esplicita."
+        "it": "La cura come rapporto con il mondo, causa prima dell'amore e unità di conoscenza e amore."
       },
-      "tension_score": 0.9,
+      "tension_score": 0.92,
       "resolution_status": {
-        "status": "stable_local",
-        "description": "Il silenzio non interrompe la comunicazione ma ne regola la granularità."
+        "status": "open",
+        "description": "Le due logiche non si convertono: il libro propone di orientare nuovi algoritmi verso la seconda.",
+        "source_property": "system_tension.calculation_vs_care"
       },
       "non_integrable_residue": {
         "status": true,
-        "description": "Il silenzio non viene assorbito nell'espressione linguistica né la sostituisce: permane come componente autonoma del campo comunicativo."
+        "description": "Non è stabilito che un algoritmo possa incorporare la cura."
       },
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/system_tension/silence_vs_expression"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/system_tension/calculation_vs_care"
         },
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-object.json",
-          "json_pointer": "/objects/4"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/2"
         }
       ],
       "semantic_relations": [
@@ -243,6 +209,106 @@
           "relation": "supports",
           "target_type": "conceptual_thesis",
           "target_id": "pp:thesis-03"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-04",
+      "@type": "pp:Conflict",
+      "conflict_type": "cultural",
+      "label": "occidente_vs_giappone",
+      "label_en": "west_vs_japan",
+      "pole_a": {
+        "it": "Il pensiero occidentale razionale e dualista, erede della separazione tra res cogitans e res extensa."
+      },
+      "pole_b": {
+        "it": "Il pensiero giapponese animista e relazionale, nel quale gli enti sono eventi."
+      },
+      "tension_score": 0.9,
+      "resolution_status": {
+        "status": "parallel_active",
+        "description": "Le due culture sono messe in dialogo con la metafora del ponte, senza fondersi.",
+        "source_property": "system_tension.west_vs_japan"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il ponte crea un luogo nuovo ma non elimina le differenze."
+      },
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/system_tension/west_vs_japan"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/1"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-02"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-05",
+      "@type": "pp:Conflict",
+      "conflict_type": "affective",
+      "label": "paura_vs_meraviglia",
+      "label_en": "fear_vs_wonder",
+      "pole_a": {
+        "it": "La paura per l'AI che si aggiunge alle paure precedenti."
+      },
+      "pole_b": {
+        "it": "La meraviglia per la natura ritrovata come mondo riunificato."
+      },
+      "tension_score": 0.88,
+      "resolution_status": {
+        "status": "open",
+        "description": "La paura non soppianta le inquietudini precedenti e il libro chiude su un auspicio di meraviglia.",
+        "source_property": "system_tension.fear_vs_wonder"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "La meraviglia è indicata come orizzonte e non come stato raggiunto."
+      },
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/system_tension/fear_vs_wonder"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/5"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:mono no aware"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-04"
         }
       ]
     }
