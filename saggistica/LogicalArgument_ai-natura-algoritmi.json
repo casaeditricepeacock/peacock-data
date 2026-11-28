@@ -43,7 +43,7 @@
   },
   "@id": "pp:logical-argument-ai-amore",
   "@type": "pp:LogicalArgument",
-  "version": "1.1",
+  "version": "1.2",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
   "book": {
@@ -66,34 +66,134 @@
       "@id": "pp:argument-01",
       "@type": "pp:Argument",
       "argument_type": "propagative",
-      "label": "dissoluzione_voce_autoriale",
-      "label_en": "authorial_voice_dissolution",
+      "label": "il_ponte_crea_il_luogo",
+      "label_en": "bridge_creates_place",
       "premise": {
-        "it": "Il pensiero umano e la generazione algoritmica diventano indistinguibili nel campo del testo."
+        "it": "Il ponte non si pone in un luogo che c'è già: il luogo si origina a partire dal ponte."
       },
       "propagation": {
-        "from": "scene-05",
-        "to": "all",
-        "scope": "global",
+        "from": "object-02",
+        "to": "scene-01",
+        "scope": "cross_layer",
         "locality": "non_local",
-        "intensity": 1.0,
-        "effect": "closure_prevention"
+        "intensity": 0.95,
+        "effect": "two_cultures_contact"
       },
       "observed_effect": {
-        "it": "L'effetto di scene-05 si propaga a tutti i nodi del sistema con intensità 1.0 e produce un impatto di stabilità classificato come closure_prevention."
+        "it": "object-02 si propaga su scene-01 con intensità 0.95: il contatto del 1543 a Tanegashima è letto come luogo nato dall'incontro."
       },
       "interpretive_consequence": {
-        "it": "L'autorialità non può stabilizzarsi in nessun momento del testo: non è un difetto compositivo ma l'effetto dichiarato con la massima intensità misurata nel sistema.",
-        "en": "Authorship cannot be stabilized at any moment; this is the highest-intensity effect in the system."
+        "it": "Il dialogo tra le due culture precede ciascuna delle due come luogo comune di pensiero.",
+        "en": "The dialogue between the two cultures creates the shared place of thought before either culture occupies it."
       },
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
           "json_pointer": "/cross_layer_effects/1"
         },
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/layers/scenes/4"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/1"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-02"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-02",
+      "@type": "pp:Argument",
+      "argument_type": "state_transition",
+      "label": "la_macchina_accolta_come_creatura",
+      "label_en": "machine_received_as_creature",
+      "premise": {
+        "it": "I giapponesi percepiscono i prodotti della tecnologia come cose o persone e non come qualcosa di artificiale e ostile."
+      },
+      "propagation": {
+        "from": "scene-02",
+        "to": "transition-02",
+        "scope": "cross_layer",
+        "locality": "recursive",
+        "intensity": 0.92,
+        "effect": "human_machine_boundary_softening"
+      },
+      "observed_effect": {
+        "it": "scene-02 (il sermone di Mindar) alimenta transition-02 con intensità 0.92."
+      },
+      "interpretive_consequence": {
+        "it": "Nel libro l'accettazione della macchina deriva da una concezione della natura, non da una scelta tecnica.",
+        "en": "In the book, accepting the machine derives from a conception of nature, not from a technical choice."
+      },
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/2"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/2"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-03"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-03",
+      "@type": "pp:Argument",
+      "argument_type": "cross_layer",
+      "label": "lo_specchio_diventa_attivo",
+      "label_en": "mirror_becomes_active",
+      "premise": {
+        "it": "L'AI può passare da specchio passivo a specchio attivo in cui l'uomo riconosce sé stesso."
+      },
+      "propagation": {
+        "from": "object-03",
+        "to": "transition-03",
+        "scope": "cross_layer",
+        "locality": "recursive",
+        "intensity": 0.94,
+        "effect": "ai_function_shift_hypothesis"
+      },
+      "observed_effect": {
+        "it": "object-03 (lo specchio kagami) agisce su transition-03 con intensità 0.94."
+      },
+      "interpretive_consequence": {
+        "it": "Il cambio di funzione dell'AI dipende dalla logica con cui sono impostati i nuovi algoritmi e non dalla potenza di calcolo.",
+        "en": "The change of function depends on the logic of new algorithms, not on computing power."
+      },
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/3"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
         }
       ],
       "supports_thesis": [
@@ -104,47 +204,7 @@
           "relation": "invokes",
           "target_type": "glossary_term",
           "target_id": "pp:yūgen"
-        }
-      ]
-    },
-    {
-      "@id": "pp:argument-02",
-      "@type": "pp:Argument",
-      "argument_type": "state_transition",
-      "label": "interruzione_climatica_non_risolutiva",
-      "label_en": "unresolved_climatic_interruption",
-      "premise": {
-        "it": "La pandemia e la guerra non agiscono come eventi storici da narrare, ma come interruzioni climatiche della cognizione."
-      },
-      "propagation": {
-        "from": "weather-01",
-        "to": "scene-01",
-        "scope": "local",
-        "locality": "direct",
-        "intensity": 0.92,
-        "effect": "compression_of_origin_field"
-      },
-      "observed_effect": {
-        "it": "weather-01 produce su scene-01 una compressione del campo d'origine con intensità 0.92."
-      },
-      "interpretive_consequence": {
-        "it": "Il campo cognitivo del libro viene interrotto ma non risolto: la sospensione resta attiva (suppressed_active) invece di chiudersi in una sintesi.",
-        "en": "The book's cognitive field is interrupted but not resolved: suspension remains active (suppressed_active) rather than closing into a synthesis."
-      },
-      "grounded_in": [
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/topology/primary_loops/2"
         },
-        {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/cross_layer_effects/2"
-        }
-      ],
-      "supports_thesis": [
-        "pp:thesis-01"
-      ],
-      "semantic_relations": [
         {
           "relation": "invokes",
           "target_type": "glossary_term",
@@ -153,41 +213,91 @@
       ]
     },
     {
-      "@id": "pp:argument-03",
+      "@id": "pp:argument-04",
       "@type": "pp:Argument",
-      "argument_type": "cross_layer",
-      "label": "natura_come_strato_operativo",
-      "label_en": "nature_as_operating_layer",
+      "argument_type": "propagative",
+      "label": "la_coscienza_senza_prova",
+      "label_en": "consciousness_without_proof",
       "premise": {
-        "it": "L'algoritmo è un sistema di trasformazione di stati che simula alcune proprietà ricombinatorie dei sistemi naturali senza coincidere con essi."
+        "it": "Non esiste alcuna prova che la coscienza sia il risultato di processi cerebrali."
       },
       "propagation": {
-        "from": "weather-03",
-        "to": "object-04",
+        "from": "silence-01",
+        "to": "field-01",
         "scope": "cross_layer",
-        "locality": "non_linear",
-        "intensity": 0.91,
-        "effect": "algorithmic_behavior_destabilization"
+        "locality": "persistent_residual",
+        "intensity": 0.9,
+        "effect": "closure_prevention"
       },
       "observed_effect": {
-        "it": "weather-03 modifica il comportamento di object-04 con una propagazione non lineare di intensità 0.91."
+        "it": "silence-01 si propaga su field-01 con intensità 0.9: l'ignoranza dichiarata sulla coscienza limita ciò che si può affermare sull'AI."
       },
       "interpretive_consequence": {
-        "it": "La natura non è sfondo tematico ma strato operativo che modifica attivamente sia il pensiero sia le strutture algoritmiche del testo.",
-        "en": "Nature is not a thematic background but an operating layer that actively modifies both thought and the algorithmic structures of the text."
+        "it": "Il libro non afferma che l'AI sia o non sia cosciente: dichiara che manca il termine di confronto.",
+        "en": "The book does not claim AI is or is not conscious: it states that the term of comparison is missing."
       },
       "grounded_in": [
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/topology/primary_loops/4"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/5"
         },
         {
-          "file": "books/ai-natura-algoritmi/ai-natura-algoritmi-narrative-system-graph.json",
-          "json_pointer": "/cross_layer_effects/6"
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/3"
         }
       ],
       "supports_thesis": [
-        "pp:thesis-01"
+        "pp:thesis-04"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-05",
+      "@type": "pp:Argument",
+      "argument_type": "cross_layer",
+      "label": "il_clima_forma_il_concetto_di_natura",
+      "label_en": "climate_shapes_nature_concept",
+      "premise": {
+        "it": "Il clima è storico fin dal principio e la storia è climaticamente connotata."
+      },
+      "propagation": {
+        "from": "weather-04",
+        "to": "field-02",
+        "scope": "cross_layer",
+        "locality": "non_linear",
+        "intensity": 0.9,
+        "effect": "nature_not_object"
+      },
+      "observed_effect": {
+        "it": "weather-04 (clima e storia) modifica field-02 con intensità 0.9."
+      },
+      "interpretive_consequence": {
+        "it": "La natura nel pensiero giapponese è condizione relazionale (vento e terra) e non oggetto.",
+        "en": "In Japanese thought nature is a relational condition (wind and earth), not an object."
+      },
+      "grounded_in": [
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/6"
+        },
+        {
+          "file": "books/ai-natura-algoritmi/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/4"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-05"
       ],
       "semantic_relations": [
         {
