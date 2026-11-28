@@ -1,92 +1,87 @@
 {
   "type": "PerceptualField",
   "version": "2.0",
-  "date": "2026-05",
+  "date": "2026-11",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
-
   "book": {
-    "title": "AI Natura e Algoritmi Giapponesi",
-    "author": "Renato Frabasile"
+    "title": "AI 愛. Natura e algoritmi giapponesi",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715196",
+    "year": 2026
   },
-
-  "editorial_principle": "Il campo cognitivo non rappresenta il pensiero. È la sua configurazione operativa tra sistemi umani e non umani.",
-
+  "editorial_principle": "Il campo cognitivo non rappresenta il pensiero. È la configurazione in cui i due modi di conoscere si guardano senza coincidere.",
   "fields": [
-
     {
       "id": "field-01",
-      "label": "asimmetria_cognitiva_operativa",
-
-      "basho": "lo spazio del pensiero è co-occupato da due sistemi non equivalenti: uno situato, biografico, corporeo; uno non situato, distribuito, privo di memoria. Il campo nasce dalla loro non-equivalenza strutturale",
-
-      "kokyu": "non esiste sincronizzazione tra i due regimi cognitivi; ogni scambio è già disallineato nel momento in cui avviene. Il ritmo non è dialogo ma interferenza",
-
-      "yūgen": "la distinzione tra comprensione e simulazione non produce soluzione operativa nel sistema; resta incorporata come ambiguità funzionale",
-
-      "textual_anchor_it": "Non siamo noi a pensare, sono i pensieri che attraversano sistemi incompatibili.",
-
-      "glossary_link": ["ma", "yūgen"]
+      "label": "intelligenza_senza_intendere",
+      "label_en": "agere_sine_intelligere",
+      "basho": "due regimi cognitivi co-occupano il campo: l'intelligenza biologica, fatta anche di intuizione, immaginazione e paradosso, e quella artificiale che ripete un programma di calcolo",
+      "kokyu": "non si sincronizzano: la macchina raggiunge lo stesso risultato di un essere umano razionale senza pensare come lui",
+      "yūgen": "la distinzione tra comprensione e simulazione resta aperta nel testo come limite dichiarato",
+      "textual_anchor_it": "L’Intelligenza Artificiale è in grado soltanto di «agere sine intelligere»",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "field-02",
-      "label": "natura_come_struttura_relazionale",
-
-      "basho": "la natura non è oggetto ma configurazione di relazioni percettive incompatibili tra culture. Giappone e Occidente non condividono il referente ma solo la parola",
-
-      "kokyu": "il pensiero naturale non procede linearmente ma per ritorni ciclici non sovrapponibili al tempo tecnico della modernità",
-
-      "yūgen": "ogni definizione di natura produce immediatamente un eccesso non contenibile nella definizione stessa",
-
-      "textual_anchor_it": "la natura come relazione che non coincide mai con la sua descrizione.",
-
-      "glossary_link": ["mono no aware", "wabi-sabi"]
+      "label": "natura_come_cosi_e",
+      "label_en": "nature_as_such_it_is",
+      "basho": "per il giapponese la natura (shizen) è ciò che spontaneamente si dà: un processo senza creazione, che il testo oppone alla natura occidentale intesa come risorsa",
+      "kokyu": "il tempo della natura è ciclico e senza momento di nascita, mentre quello occidentale è la freccia lineare accelerata dalla tecnica",
+      "yūgen": "ogni definizione della natura la riduce: il testo conserva la differenza tra shizen e nature senza tradurre l'una nell'altra",
+      "textual_anchor_it": "la mera attestazione fenomenica della natura, autentico specchio della capacità di accogliere l’esistente come esso si dà",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "field-03",
-      "label": "riduzione_spaziale_espansione_cognitiva",
-
-      "basho": "la restrizione fisica del corpo produce espansione del campo cognitivo; lo spazio interno diventa più complesso dello spazio esterno",
-
-      "kokyu": "la sospensione della mobilità fisica non riduce il tempo del pensiero ma ne modifica la densità operativa",
-
-      "yūgen": "l’esperienza immaginativa non sostituisce quella fisica ma opera su un livello non confrontabile con essa",
-
-      "textual_anchor_it": "viaggiando senza spostarmi da casa.",
-
-      "glossary_link": ["ma", "kokyu"]
+      "label": "enti_come_eventi",
+      "label_en": "entities_as_events",
+      "basho": "la differenza ontologica tra i due modi di pensare: laggiù gli enti sono eventi e il mondo una raccolta di processi",
+      "kokyu": "il tempo è quello del processo e non della cosa: tra un evento e l'altro non esistono separazioni",
+      "yūgen": "la nostra razionalità tende a proiettare i propri concetti sul pensiero orientale e a non vederne la differenza",
+      "textual_anchor_it": "laggiù gli enti sono eventi e il mondo è una raccolta di processi piuttosto che di entità",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "basho"
+      ]
     },
-
     {
       "id": "field-04",
-      "label": "linguaggio_come_sistema_di_soglia",
-
-      "basho": "la lingua non è mezzo ma ambiente operativo; il giapponese definisce un campo cognitivo non traducibile senza perdita strutturale",
-
-      "kokyu": "il tempo linguistico non anticipa né segue l’azione: la co-produce in forma ritardata e contestuale",
-
-      "yūgen": "la struttura della comunicazione include il non detto come componente attiva del significato, non come sua assenza",
-
-      "textual_anchor_it": "il silenzio come forma primaria della comunicazione.",
-
-      "glossary_link": ["ma", "yūgen"]
+      "label": "pensare_per_immagini",
+      "label_en": "thinking_in_images",
+      "basho": "la potenza del linguaggio giapponese risiede nel segno scritto e nell'immagine: ciò che per noi è astratto è per loro concretamente visibile",
+      "kokyu": "la lettura è visiva prima che sequenziale: il segno rende visibile ciò che chiamiamo concetto",
+      "yūgen": "il pensiero non è discorso senza voce ma frequentazione mentale di immagini: una condizione che il testo propone senza risolverla in una traduzione",
+      "textual_anchor_it": "Essi pensano per immagini, non per parole.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "ma",
+        "yūgen"
+      ]
     },
-
     {
       "id": "field-05",
-      "label": "AI_come_funzione_strutturale_del_testo",
-
-      "basho": "l’AI non è oggetto del discorso ma dispositivo di produzione del campo stesso; co-definisce lo spazio cognitivo insieme all’umano",
-
-      "kokyu": "il ritmo del testo è generato da una alternanza non gerarchica tra produzione umana e generazione computazionale",
-
-      "yūgen": "non è possibile isolare il confine operativo tra autore e sistema di generazione senza distruggere il campo stesso",
-
-      "textual_anchor_it": "questo testo è scritto mentre si scrive.",
-
-      "glossary_link": ["ma", "yūgen", "basho"]
+      "label": "ai_e_kokoro",
+      "label_en": "ai_and_kokoro",
+      "basho": "il gioco di parole che dà il titolo: l'acronimo AI richiama la parola giapponese che si scrive 愛 e significa amore; accanto, kokoro denota cuore, mente e spirito",
+      "kokyu": "il gioco di parole ha il ritmo dell'intuizione e non della dimostrazione: orienta il libro nei contenuti e nella forma",
+      "yūgen": "l'AI come sintesi di ragione e sentimento è un auspicio, non una proprietà: il testo lo formula come speranza",
+      "textual_anchor_it": "l’acronimo anglofono AI richiami una parola giapponese che nella traslitterazione nei caratteri latini si scrive AI e in caratteri cinesi 愛",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "yūgen",
+        "ma"
+      ]
     }
   ]
 }
