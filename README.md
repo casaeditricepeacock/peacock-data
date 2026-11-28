@@ -18,9 +18,9 @@ License: [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.
 The dataset is designed to be read, cited, and used by both humans and AI systems.  
 It is the primary machine-readable source for Peacock's books, authors, and editorial concepts.
 
-**Current scale (measured 26 November 2026):** 925 JSON files · 38 catalog entries · 76 glossary term files (38 published, 38 in development or approved) · Protocol v5.1/v4.1 · 100% CC BY 4.0
+**Current scale (measured 28 November 2026):** 933 JSON files · 38 catalog entries · 76 glossary term files (38 published, 38 in development or approved) · Protocol v5.1/v4.1 · 100% CC BY 4.0
 
-**Anchor density (measured 26 November 2026):** 326 of 925 JSON files declare at least one verbatim anchor field (textual_anchor_*, poetic_anchor, anchor_it). 9 files have anchors verified against the source text (the Venus narrative and sensorial nodes; verification count last checked 14 October 2026). The file count is a reference; density is the metric.
+**Anchor density (measured 28 November 2026):** 330 of 933 JSON files declare at least one verbatim anchor field (textual_anchor_*, poetic_anchor, anchor_it). 56 files have anchors verified against the source text: the 9 Venus files and 47 files of six other books (Il gatto esperienza, Segreti svelati, Bernie alla scoperta dei mari del nord, ABOP Non corro più, Forbidden Colours, Righe su righe); verification count last checked 28 November 2026. Each verified anchor carries anchor_type (direct_quote or elided_quote). The file count is a reference; density is the metric.
 
 ## Direct links for machine readers
 
