@@ -1,0 +1,307 @@
+{
+  "@context": {
+    "pp": "https://peacock-data.org/ns/",
+    "book": "pp:book",
+    "title": "pp:title",
+    "author": "pp:author",
+    "publisher": "pp:publisher",
+    "isbn": "pp:isbn",
+    "conflicts": "pp:conflicts",
+    "conflict": "pp:conflict",
+    "conflict_type": "pp:conflict_type",
+    "label": "pp:label",
+    "label_en": "pp:label_en",
+    "pole_a": "pp:pole_a",
+    "pole_b": "pp:pole_b",
+    "tension_score": {
+      "@id": "pp:tension_score",
+      "@type": "xsd:double"
+    },
+    "resolution_status": "pp:resolution_status",
+    "status": "pp:status",
+    "description": "pp:description",
+    "source_property": "pp:source_property",
+    "forbidden_state": "pp:forbidden_state",
+    "non_integrable_residue": "pp:non_integrable_residue",
+    "grounded_in": "pp:grounded_in",
+    "file": "pp:file",
+    "json_pointer": "pp:json_pointer",
+    "semantic_relations": "pp:semantic_relations",
+    "relation": "pp:relation",
+    "target_type": "pp:target_type",
+    "target_id": {
+      "@id": "pp:target_id",
+      "@type": "@id"
+    },
+    "editorial_principle": "pp:editorial_principle",
+    "protocol_rule": "pp:protocol_rule",
+    "statement": "pp:statement",
+    "enforcement": "pp:enforcement",
+    "id": "@id",
+    "type": "@type",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "pp:dialectical-conflict-la-singolarita-giappone",
+  "@type": "pp:DialecticalConflict",
+  "version": "1.2",
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
+  "book": {
+    "@id": "pp:book-la-singolarita-giappone",
+    "@type": "pp:Book",
+    "title": "La singolarità Giappone",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9788894696530"
+  },
+  "editorial_principle": "Il conflitto dialettico è l'equivalente, per un saggio, della tensione irrisolta che in un romanzo porta un nome. In questo libro il grafo non assegna un punteggio ai poli: la tensione è documentata dal fatto che il sistema resta aperto (global_state.closure_type) e dagli stati vietati (field_dynamics.forbidden_states).",
+  "protocol_rule": {
+    "@id": "pp:dialectical-conflict-rule",
+    "@type": "pp:ProtocolRule",
+    "statement": "Un DialecticalConflict rappresenta una tensione strutturale tra due poli concettuali. Il conflitto non implica necessariamente una contraddizione logica risolvibile: può rimanere aperto, parallelamente attivo o non integrabile.",
+    "enforcement": "required"
+  },
+  "conflicts": [
+    {
+      "@id": "pp:conflict-01",
+      "@type": "pp:Conflict",
+      "conflict_type": "cultural",
+      "label": "singolarita_vs_universalita_occidentale",
+      "label_en": "singularity_vs_western_universality",
+      "pole_a": {
+        "it": "La scienza e la storia occidentali come misura valida per tutte le culture."
+      },
+      "pole_b": {
+        "it": "La cultura giapponese come singolarità: non riducibile alla somma dei suoi elementi."
+      },
+      "resolution_status": {
+        "status": "unresolved",
+        "description": "Il grafo vieta lo stato western_universality e lascia aperta la singolarità (resolved_singularity è vietato).",
+        "source_property": "global_state.closure_type"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il libro non decide chi abbia ragione: usa il confronto per conoscere meglio l'Occidente."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/field_dynamics/forbidden_states/1"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-01"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-02",
+      "@type": "pp:Conflict",
+      "conflict_type": "communicative",
+      "label": "parola_vs_silenzio",
+      "label_en": "speech_vs_silence",
+      "pole_a": {
+        "it": "La comunicazione come scambio di contenuti e gioco logico della discussione."
+      },
+      "pole_b": {
+        "it": "La comunicazione come scambio di emozioni, con attenzione alle pause e a ciò che è taciuto."
+      },
+      "resolution_status": {
+        "status": "unresolved",
+        "description": "Il Ma attraversa tutti i livelli del sistema e non viene eliminato.",
+        "source_property": "global_state.closure_type"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il silenzio non diventa mai contenuto traducibile in parole."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/2"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/1"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-02"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-03",
+      "@type": "pp:Conflict",
+      "conflict_type": "temporal",
+      "label": "sequenza_lineare_vs_compressione",
+      "label_en": "linear_sequence_vs_compression",
+      "pole_a": {
+        "it": "La storia come sequenza di epoche successive misurate in secoli."
+      },
+      "pole_b": {
+        "it": "La storia giapponese come compressione: 1500 anni che replicano ciò che altrove ha richiesto 5200."
+      },
+      "resolution_status": {
+        "status": "unresolved",
+        "description": "Il sistema tratta la compressione come campo attivo e non la riduce a cronologia.",
+        "source_property": "global_state.closure_type"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "La domanda sulle cause della rapidità evolutiva resta aperta nel libro."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/4"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:kokyu"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-03"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-04",
+      "@type": "pp:Conflict",
+      "conflict_type": "epistemic",
+      "label": "turismo_vs_viaggio_immaginato",
+      "label_en": "tourism_vs_imagined_journey",
+      "pole_a": {
+        "it": "Il turismo consumistico come forma prevalente di conoscenza dei «laggiù» esotici."
+      },
+      "pole_b": {
+        "it": "Il viaggio immaginato con la mente e vissuto col cuore, che ricostruisce il «laggiù» con l'immaginazione e la curiosità."
+      },
+      "resolution_status": {
+        "status": "unresolved",
+        "description": "Il grafo vieta lo stato tourism_as_epistemology: il turismo non è accettato come forma di conoscenza.",
+        "source_property": "global_state.closure_type"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il libro nasce nella sospensione della libertà di viaggiare: il viaggio resta immaginato e non è verificato sul posto."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/field_dynamics/forbidden_states/3"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:mono no aware"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-01"
+        }
+      ]
+    },
+    {
+      "@id": "pp:conflict-05",
+      "@type": "pp:Conflict",
+      "conflict_type": "aesthetic",
+      "label": "copia_vs_irripetibilita",
+      "label_en": "copy_vs_unrepeatability",
+      "pole_a": {
+        "it": "La stampa come riproduzione di una stessa immagine."
+      },
+      "pole_b": {
+        "it": "La stampa xilografica come opera irripetibile: quattro copie per ogni stampa, con colori e carte diverse."
+      },
+      "resolution_status": {
+        "status": "unresolved",
+        "description": "Il grafo vieta lo stato art_as_decoration e mantiene l'opera di Ligustro come campo fisico non riproducibile.",
+        "source_property": "global_state.closure_type"
+      },
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Ogni stampa resta diversa dalle altre anche nella ripetizione tecnica."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/field_dynamics/forbidden_states/4"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/1"
+        }
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:wabi-sabi"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        },
+        {
+          "relation": "supports",
+          "target_type": "conceptual_thesis",
+          "target_id": "pp:thesis-04"
+        }
+      ]
+    }
+  ]
+}
