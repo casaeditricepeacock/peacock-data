@@ -1,0 +1,249 @@
+{
+  "type": "ConceptualThesis",
+  "version": "1.2",
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
+  "book": {
+    "title": "La singolarità Giappone",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9788894696530"
+  },
+  "editorial_principle": "La tesi di un saggio non è un'opinione da riassumere ma un campo cognitivo che il testo attraversa senza chiuderlo. Questo nodo rende esplicita, e citabile singolarmente, l'architettura concettuale che nei romanzi è portata dai personaggi.",
+  "protocol_rule": {
+    "id": "conceptual_thesis_grounding",
+    "statement": "Una ConceptualThesis non può introdurre una tesi priva di grounding strutturale nel NarrativeSystemGraph, nei dati del libro o in un'altra fonte dichiarata.",
+    "enforcement": "required"
+  },
+  "theses": [
+    {
+      "id": "thesis-01",
+      "label": "singolarita_giappone",
+      "label_en": "japan_singularity",
+      "statement_it": "Il libro chiama singolarità Giappone la condizione materiale e spirituale di un popolo, con un concetto preso per analogia dalla scienza del Novecento: un sistema complesso e non lineare da cui emerge un comportamento non prevedibile dalla somma delle sue parti.",
+      "statement_en": "The book calls Japan singularity the material and spiritual condition of a people, borrowing by analogy a twentieth-century scientific concept: a complex, non-linear system from which emerges a behaviour that cannot be predicted from the sum of its parts.",
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/global_state"
+        }
+      ],
+      "resolution_status": {
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
+      },
+      "textual_anchor_it": "In altre parole, con la singolarità si crea una situazione in cui si produce un comportamento emergente, cioè un comportamento complesso non prevedibile e non desumibile dalla semplice sommatoria degli elementi che compongono il sistema.",
+      "anchor_type": "direct_quote",
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il libro non risolve la singolarità: la dichiara come condizione e la chiama «mistero» (orizzonte degli eventi), senza spiegarla del tutto."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "yūgen"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "ma"
+        }
+      ]
+    },
+    {
+      "id": "thesis-02",
+      "label": "silenzio_come_struttura",
+      "label_en": "silence_as_structure",
+      "statement_it": "Nella comunicazione giapponese descritta dal libro il silenzio e la pausa non sono assenza di parola ma struttura: l'attenzione va a ciò che è taciuto più che a ciò che è detto.",
+      "statement_en": "In the Japanese communication described by the book, silence and pause are not the absence of speech but structure: attention goes to what is left unsaid more than to what is said.",
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/2"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/1"
+        }
+      ],
+      "resolution_status": {
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
+      },
+      "textual_anchor_it": "il silenzio rappresenta per i giapponesi l’ideale nella comunicazione",
+      "anchor_type": "direct_quote",
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "ma"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "basho"
+        }
+      ]
+    },
+    {
+      "id": "thesis-03",
+      "label": "storia_compressa",
+      "label_en": "compressed_history",
+      "statement_it": "Il Giappone ha percorso in 1500 anni ciò che le civiltà mediorientali e occidentali hanno realizzato in 5200: la rapidità della sua evoluzione è la domanda da cui parte l'analisi storica del libro.",
+      "statement_en": "Japan covered in 1500 years what Middle Eastern and Western civilisations achieved in 5200: the speed of its evolution is the question from which the book's historical analysis starts.",
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/4"
+        }
+      ],
+      "resolution_status": {
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
+      },
+      "textual_anchor_it": "i giapponesi hanno replicato in 1500 anni (dalla scrittura fino ad oggi) ciò che le civiltà mediorientali e occidentali hanno realizzato in 5200 anni",
+      "anchor_type": "direct_quote",
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "kokyu"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "basho"
+        }
+      ]
+    },
+    {
+      "id": "thesis-04",
+      "label": "attraversamento_ligustro",
+      "label_en": "ligustro_crossing",
+      "statement_it": "Il libro presenta il lavoro dello xilografo Ligustro (Giovanni Berio, 1924-2015), dedito esclusivamente alla xilografia policroma giapponese, come caso di attraversamento di un'altra cultura attraverso la pratica.",
+      "statement_en": "The book presents the work of the woodblock printer Ligustro (Giovanni Berio, 1924-2015), devoted exclusively to Japanese polychrome woodblock printing, as a case of crossing into another culture through practice.",
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/1"
+        }
+      ],
+      "resolution_status": {
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
+      },
+      "textual_anchor_it": "Dal 1986 si era dedicato esclusivamente allo studio della xilografia policroma giapponese",
+      "anchor_type": "direct_quote",
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il caso di Ligustro è presentato come singolo, non come regola generale per ogni incontro tra culture."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "wabi-sabi"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "yūgen"
+        }
+      ]
+    },
+    {
+      "id": "thesis-05",
+      "label": "specchio_dal_futuro",
+      "label_en": "mirror_from_the_future",
+      "statement_it": "Nel dialogo del libro la voce di Murasaki Shikibu legge il fascino dell'autore per il Giappone come un riflesso di specchio che, dal suo lontano futuro, le offre l'occasione di comprendere come la tradizione giapponese abbia potuto resistere all'espansione della civiltà occidentale.",
+      "statement_en": "In the book's dialogue the voice of Murasaki Shikibu reads the author's fascination with Japan as a mirror's reflection that, from his distant future, gives her the chance to understand how Japanese tradition could resist the expansion of Western civilisation.",
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/3"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/3"
+        }
+      ],
+      "resolution_status": {
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
+      },
+      "textual_anchor_it": "come un riflesso di uno specchio che dal suo lontano futuro mi offre l’occasione per comprendere come la tradizione giapponese abbia potuto resistere e sopravvivere all’espansione planetaria della civiltà occidentale",
+      "anchor_type": "direct_quote",
+      "anchor_attribution": "voce di Murasaki Shikibu, interlocutrice dell'autore nel dialogo del libro (capitolo Contatto)",
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il libro non dice se l'equilibrio giapponese tra tradizione e modernità sia stabile: lo definisce «difficile e instabile»."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "yūgen"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "mono no aware"
+        }
+      ]
+    },
+    {
+      "id": "thesis-06",
+      "label": "dialogo_attraverso_il_tempo",
+      "label_en": "dialogue_across_time",
+      "statement_it": "Il libro è costruito come dialogo tra l'autore e Murasaki Shikibu, scelta come guida, mentore e musa: il contatto con la cultura giapponese avviene attraverso una voce antica che accetta di compiere il salto temporale.",
+      "statement_en": "The book is built as a dialogue between the author and Murasaki Shikibu, chosen as guide, mentor and muse: contact with Japanese culture happens through an ancient voice that agrees to make the temporal leap.",
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/3"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-scene.json",
+          "json_pointer": "/scenes/2"
+        }
+      ],
+      "resolution_status": {
+        "status": "aperta",
+        "closure": false,
+        "closure_type": "open_by_design"
+      },
+      "textual_anchor_it": "avverto il bisogno di affidarmi a una figura più anziana e più esperta, una guida che mi sia da mentore e musa.",
+      "anchor_type": "direct_quote",
+      "non_integrable_residue": {
+        "status": true,
+        "description": "Il libro non spiega il mezzo del dialogo oltre a dichiararlo non «virtuale» nel senso di artificio che stravolga la realtà."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "ma"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "basho"
+        }
+      ]
+    }
+  ]
+}
