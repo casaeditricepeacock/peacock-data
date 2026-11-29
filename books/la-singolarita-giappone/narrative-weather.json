@@ -5,14 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
-    "year": 2022
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "weather_field_types": {
     "philosophical_atmosphere": "campo generato da tensioni tra sistemi di pensiero incompatibili",
@@ -39,12 +38,13 @@
       "affects": {
         "weather-02": "la pressione cognitiva rende percepibile la storia come campo simultaneo"
       },
-      "textual_anchor_it": "un largo sguardo sulla storia e cultura dell'enigmatico Giappone che mi ha aiutato a dipanare una piccola parte del mistero che lo avvolge.",
+      "textual_anchor_it": "un largo sguardo sulla storia e cultura dell’«enigmatico Giappone» che mi ha aiutato a dipanare una piccola parte del mistero che lo avvolge.",
       "glossary_link": [
         "yūgen",
         "basho",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "weather-02",
@@ -59,12 +59,13 @@
       "affects": {
         "weather-03": "la compressione storica rende possibile l'emergere dell'oggetto estetico come campo materiale"
       },
-      "textual_anchor_it": "bloccato alla frontiera come un migrante in attesa di approdare su l'altra faccia della Luna.",
+      "textual_anchor_it": "bloccato alla frontiera come un migrante in attesa di approdare su «l’altra faccia della Luna»",
       "glossary_link": [
         "basho",
         "kokyu",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "weather-03",
@@ -88,7 +89,8 @@
         "wabi-sabi",
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "weather-04",
@@ -100,12 +102,13 @@
       "basho": "il Giappone non visitato diventa campo cognitivo attivo nella costruzione del pensiero",
       "kokyu": "la conoscenza procede per ricostruzione immaginativa continua",
       "yūgen": "l'immaginazione produce realtà operative più stabili dell'esperienza turistica",
-      "textual_anchor_it": "ho cercato nell'attesa di ricostruire quel laggiù con l'immaginazione e la curiosità.",
+      "textual_anchor_it": "ho cercato nell’attesa di ricostruire quel «laggiù» con l’immaginazione e la curiosità.",
       "glossary_link": [
         "basho",
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     }
   ],
   "system_note": {
