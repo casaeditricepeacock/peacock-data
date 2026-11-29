@@ -16,11 +16,11 @@ import os, json, re, glob, subprocess, datetime, collections
 ROOT = "."
 ANCHOR = re.compile(r"textual_anchor_|poetic_anchor|anchor_it")
 VERIFIED_ANCHOR_FILES = {
-    "count": 63,
-    "anchors_in_six_books": 268,
+    "count": 64,
+    "anchors_in_six_books": 273,
     "last_checked": "2026-11-28",
     "books": ["venus", "il-gatto-esperienza", "segreti-svelati", "bernie-alla-scoperta-dei-mari-del-nord", "ai-robot-abop-non-corro-piu", "forbidden-colours", "righe-su-righe", "ai-natura-algoritmi"],
-    "note": "Controllo manuale contro il testo del libro; non calcolato dallo script. 9 file di Venus (controllo del 14 ottobre 2026) e 54 file di sette libri controllati il 26 e 28 novembre 2026; ogni ancora ha anchor_type (direct_quote o elided_quote)."
+    "note": "Controllo manuale contro il testo del libro; non calcolato dallo script. 9 file di Venus (controllo del 14 ottobre 2026) e 55 file di sette libri controllati il 26 e 28 novembre 2026; ogni ancora ha anchor_type (direct_quote o elided_quote)."
 }
 
 def jsons():
