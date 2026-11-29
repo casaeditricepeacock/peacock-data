@@ -5,14 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
-    "year": 2022
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "system_axis": {
     "primary_tension": "singolarità_vs_autocomprensione",
@@ -46,12 +45,13 @@
         "scene-02": "lo shock del contatto produce la necessità di comprendere la storia compressa",
         "scene-05": "il risveglio iniziale viene retroattivamente riscritto dal ritorno trasformato"
       },
-      "textual_anchor_it": "nessun turista, per quanto sprovveduto, che al ritorno dal suo viaggio in Giappone non abbia riportato la meraviglia provata per ciò che ha visto.",
+      "textual_anchor_it": "non v’è turista, per quanto sprovveduto, che al ritorno dal suo viaggio in Giappone non abbia riportato la meraviglia provata per ciò che ha visto",
       "glossary_link": [
         "basho",
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "scene-02",
@@ -64,12 +64,13 @@
         "scene-03": "la compressione storica produce il campo filosofico della singolarità",
         "scene-01": "la storia retroagisce sul contatto iniziale riscrivendolo come effetto strutturale"
       },
-      "textual_anchor_it": "i giapponesi hanno replicato in 1500 anni quello che i popoli occidentali hanno realizzato in 5200 anni.",
+      "textual_anchor_it": "i giapponesi hanno replicato in 1500 anni (dalla scrittura fino ad oggi) ciò che le civiltà mediorientali e occidentali hanno realizzato in 5200 anni",
       "glossary_link": [
         "kokyu",
         "basho",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "scene-03",
@@ -83,12 +84,13 @@
         "scene-04": "la singolarità filosofica si manifesta nel campo artistico di Ligustro come proof of concept",
         "scene-02": "la singolarità retroagisce sulla storia compressa riscrivendola come causa strutturale"
       },
-      "textual_anchor_it": "un pellegrino orientato dall'intuizione alla ricerca della via che in una prospettiva interculturale superi i limiti del pensiero occidentale.",
+      "textual_anchor_it": "Un pellegrino orientato dall’intuizione alla ricerca della via in una prospettiva interculturale che superi i limiti del pensiero occidentale ormai esausto.",
       "glossary_link": [
         "yūgen",
         "basho",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "scene-04",
@@ -111,7 +113,8 @@
         "wabi-sabi",
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "scene-05",
@@ -129,7 +132,9 @@
         "yūgen",
         "basho",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote",
+      "anchor_attribution": "citazione di terzi riportata nel libro: H. Coward, in epigrafe alla Prefazione"
     }
   ],
   "system_note": {
