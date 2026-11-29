@@ -5,14 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
-    "year": 2022
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "ritual_types": {
     "relational_codified": "sequenza rituale che regola i rapporti tra persone attraverso linguaggio, gesto e postura simultaneamente",
@@ -28,15 +27,20 @@
       "label_en": "codified_bow",
       "type": "relational_codified",
       "intensity": 0.92,
-      "perceptual_weight": 0.90,
+      "perceptual_weight": 0.9,
       "basho": "l'inchino non è un gesto: è un sistema di comunicazione corporea che codifica gerarchia, contesto e relazione in ogni millimetro di curvatura",
       "kokyu": "il ritmo è quello della gerarchia visuale: la profondità dell'inchino è inversamente proporzionale al proprio status e direttamente proporzionale al rispetto",
       "yūgen": "la cortesia giapponese non pone distanze: produce minuzia dei codici — ogni gesto è già tutto il sistema culturale",
       "affects": {
         "ritual-02": "il rituale corporeo dell'inchino prepara il campo per il rituale linguistico del registro formale"
       },
-      "textual_anchor_it": "salutare, ringraziare o porgere scuse hanno differenti forme espressive verbali a secondo della situazione e che si accompagnano a diverse modalità dell'inchino secondo una gerarchia di profondità sottilmente codificata.",
-      "glossary_link": ["basho", "kokyu", "ma"]
+      "textual_anchor_it": "salutare, ringraziare o porgere scuse hanno differenti forme espressive verbali a secondo della situazione che si accompagnano a diverse modalità dell’inchino secondo una gerarchia di profondità sottilmente codificata.",
+      "glossary_link": [
+        "basho",
+        "kokyu",
+        "ma"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "ritual-02",
@@ -51,8 +55,13 @@
       "affects": {
         "ritual-03": "il registro linguistico è il campo in cui la singolarità culturale giapponese si manifesta quotidianamente"
       },
-      "textual_anchor_it": "non si comunica solo con la voce, ma con tutto il corpo, inclusi gli occhi, sorriso, capelli, gestualità e abbigliamento.",
-      "glossary_link": ["basho", "kokyu", "ma"]
+      "textual_anchor_it": "Non si comunica solo con la voce, ma con tutto il corpo, inclusi gli occhi, sorriso, capelli, gestualità e abbigliamento",
+      "glossary_link": [
+        "basho",
+        "kokyu",
+        "ma"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "ritual-03",
@@ -69,7 +78,12 @@
         "description": "ogni stampa di Ligustro è irripetibile: il rituale non produce serie ma singolarità"
       },
       "textual_anchor_it": "per ogni stampa possono essere necessari anche oltre 100 legni incisi specifici per ogni particolare e per ogni colore.",
-      "glossary_link": ["wabi-sabi", "mono no aware", "kokyu"]
+      "glossary_link": [
+        "wabi-sabi",
+        "mono no aware",
+        "kokyu"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "ritual-04",
@@ -84,8 +98,13 @@
       "affects": {
         "ritual-05": "il viaggio immaginato produce la prospettiva filosofica che il turismo consumistico non può generare"
       },
-      "textual_anchor_it": "un viaggio immaginato con la mente e vissuto col cuore, disturbato dai luoghi comuni e pregiudizi.",
-      "glossary_link": ["basho", "mono no aware", "yūgen"]
+      "textual_anchor_it": "Un viaggio immaginato con la mente e vissuto col cuore, disturbato dai luoghi comuni e pregiudizi",
+      "glossary_link": [
+        "basho",
+        "mono no aware",
+        "yūgen"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "ritual-05",
@@ -97,8 +116,14 @@
       "basho": "il dialogo tra Oriente e Occidente non avviene in uno spazio neutro: è sempre già il campo in cui entrambi si modificano reciprocamente",
       "kokyu": "il ritmo è quello della comparazione: un sistema culturale letto attraverso l'altro produce conoscenza che nessuno dei due potrebbe generare da solo",
       "yūgen": "attraverso gli altri riusciamo a conoscere noi stessi: il Giappone come specchio che rivela l'Occidente a sé stesso",
-      "textual_anchor_it": "l'importanza del dialogo tra Oriente e Occidente si fonda non tanto sul tentativo di costruire un ponte tra le due tradizioni, quanto sul vantaggio rappresentato da una più profonda conoscenza di sé.",
-      "glossary_link": ["basho", "yūgen", "mono no aware"]
+      "textual_anchor_it": "L’importanza del dialogo tra Oriente e Occidente si fonda non tanto sul tentativo di costruire un ponte tra le due tradizioni, che è valido in sé stesso, quanto sul vantaggio rappresentato da una più profonda conoscenza di sé, raggiunta valutando il proprio pensiero in rapporto al pensiero di un altro. Più semplicemente: qualche volta è proprio attraverso gli altri che riusciamo a conoscere noi stessi.",
+      "glossary_link": [
+        "basho",
+        "yūgen",
+        "mono no aware"
+      ],
+      "anchor_type": "direct_quote",
+      "anchor_attribution": "citazione di terzi riportata nel libro: H. Coward, in epigrafe alla Prefazione"
     }
   ],
   "system_note": {
