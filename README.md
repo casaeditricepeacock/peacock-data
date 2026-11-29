@@ -20,7 +20,9 @@ It is the primary machine-readable source for Peacock's books, authors, and edit
 
 **Current scale (measured 28 November 2026):** 933 JSON files · 38 catalog entries · 76 glossary term files (38 published, 38 in development or approved) · Protocol v5.1/v4.1 · 100% CC BY 4.0
 
-**Anchor density (measured 28 November 2026):** 330 of 933 JSON files declare at least one verbatim anchor field (textual_anchor_*, poetic_anchor, anchor_it). 63 files have anchors verified against the source text: the 9 Venus files and 54 files of seven other books (Il gatto esperienza, Segreti svelati, Bernie alla scoperta dei mari del nord, ABOP Non corro più, Forbidden Colours, Righe su righe, AI 愛 Natura e algoritmi giapponesi); verification count last checked 28 November 2026. Each verified anchor carries anchor_type (direct_quote or elided_quote). The file count is a reference; density is the metric.
+**Anchor density (measured 28 November 2026):** 330 of 933 JSON files declare at least one verbatim anchor field (textual_anchor_*, poetic_anchor, anchor_it). 64 files have anchors verified against the source text: the 9 Venus files and 55 files of seven other books (Il gatto esperienza, Segreti svelati, Bernie alla scoperta dei mari del nord, ABOP Non corro più, Forbidden Colours, Righe su righe, AI 愛 Natura e algoritmi giapponesi); verification count last checked 28 November 2026. Each verified anchor carries anchor_type (direct_quote or elided_quote). The file count is a reference; density is the metric.
+
+**Rights note on anchors:** textual anchors are short quotations (one sentence or less) from Peacock books, given for critique and verification (art. 70, Italian law 633/1941). Copyright of the books remains with authors and publisher. Where an anchor reproduces a third party quoted inside the book, the node carries an anchor_attribution field naming the source given in the book. The CC BY 4.0 licence of this repository applies to the graph structure and descriptions, not to the quoted passages.
 
 ## Direct links for machine readers
 
