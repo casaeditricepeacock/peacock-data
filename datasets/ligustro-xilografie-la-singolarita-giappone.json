@@ -1,0 +1,328 @@
+{
+  "type": "WoodblockPrintCatalog",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "dataset_id": "ligustro-xilografie-la-singolarita-giappone",
+  "artist": {
+    "author_id": "ligustro",
+    "name": "Giovanni Berio",
+    "art_name": "Ligustro",
+    "graph_node": "authors/AuthorProfile_ligustro.json"
+  },
+  "book": {
+    "title": "La singolarità Giappone",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "seconda edizione, ottobre 2023 (colophon)"
+  },
+  "scope_it": "Le otto stampe di Ligustro con scheda tecnica riprodotte nel libro. Ogni dato proviene dalla didascalia stampata: nessuna informazione è stata aggiunta o dedotta. I campi con suffisso _it riportano il testo del libro; gli altri sono dati strutturati ricavati da quel testo.",
+  "layout_it": "Ogni stampa e la sua scheda occupano le due pagine che precedono l'apertura di un capitolo del libro (campo opens_chapter).",
+  "common_to_all_prints": {
+    "technique_family_it": "Tecniche impiegate in uso nel periodo EDO in Giappone",
+    "wood": "ciliegio (Sakura)",
+    "seals": "in cinabro cinese"
+  },
+  "prints": [
+    {
+      "id": "print-01",
+      "title": "Bijinga (Donna bella)",
+      "form": "Stampa",
+      "opens_chapter": "Risveglio",
+      "colors": 180,
+      "year": 1995,
+      "edition_run_it": "Tirature: 6 con colori e carte diverse",
+      "copies_in_run": 6,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Karazuri",
+        "Kinpaku",
+        "Kirazuri",
+        "Sabi-Bori",
+        "Gofun"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carta pregiata Giapponese",
+      "size_it": "cm 36 x cm 59",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "Omaggio a Kaigetsudo Bijin",
+      "signature_it": "Firma: Sigillo in alto a sinistra RI-GU (Ligustro), sigillo in basso a sinistra Kaigetsudo-Ando",
+      "note_it": "Approfondendo l’ampia cultura giapponese, sono stato colpito da come la donna del tempo (periodo Kamakura, 1200 circa) fosse indirizzata. verso un’elevata istruzione. La loro educazione consisteva nello studiare musica, poesia, fiori, danza, essere una nobile conversatrice, nonché conoscere tutte le regole sociali ma rimanere nell’ombra quanto necessario. Venivano istruite nelle diverse arti marziali, e ciò che le distingueva era il senso estetico.",
+      "textual_anchor_it": "Xilografia policroma a 180 colori, anno 1995",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-02",
+      "title": "Huit - San imperatore grande calligrafo",
+      "form": "Stampa",
+      "opens_chapter": "Contatto",
+      "colors": 8,
+      "year": 1993,
+      "edition_run_it": "Tirature: 1",
+      "copies_in_run": 1,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Sabi-Bori",
+        "Suminagashi"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carta pregiata Giapponese",
+      "size_it": "cm 31 x cm 40,5",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "Alcuni possono lasciare in eredità ai figli forzieri pieni d’oro. Io insegno a voi fanciulli solamente questo libro.",
+      "signature_it": "Firma : Sigillo in basso a sinistra QI MING calligrafo, autore delle tavole dei caratteri in inchiostro di china su carta di paglia di riso, sigillo in basso al centro Mu-En Il futuro dei sogni Ligustro, sigillo in basso Ligustro Berio",
+      "contributors": [
+        "QI MING (calligrafo, autore delle tavole dei caratteri)"
+      ],
+      "note_it": "NOTA IMPORTANTE: Famosa penultima rima del pregiatissimo libro San Zi Jing – Classico dei tre caratteri. Ligustro ha inciso, su 90 tavole di legno (1068 caratteri distribuiti in 356 rime di 3 caratteri ciascuna), Questo immenso, duro, ma piacevole lavoro ebbe termine negli ultimi giorni di Giugno 2004, portando a termine anche quattordici stampe e due copertine in pelle, ricavate dall'impiego di 284 tavole e dai 1832 clichées incisi.",
+      "related_work": "Il classico dei tre caratteri (San Zi Jing), 1068 caratteri incisi da Ligustro",
+      "textual_anchor_it": "Xilografia policroma a 8 colori, anno 1993",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-03",
+      "title": "Corvi nella neve",
+      "form": "Stampa",
+      "opens_chapter": "Parasite e Apocalypse now",
+      "colors": 20,
+      "year": 1988,
+      "year_note_it": "anno del drago",
+      "edition_run_it": "Tirature: 4 con colori e carte diverse",
+      "copies_in_run": 4,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Gindei",
+        "Gin-Sunago",
+        "Karazuri",
+        "Kimekomi",
+        "Kirazuri",
+        "Sabi-Bori"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carta pregiata Giapponese",
+      "size_it": "cm 16 x cm 35",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "Sulla montagna la neve un canto di uccelli solo si espande",
+      "signature_it": "Firma: Sigillo in basso a destra RI-GU Ligustro, sigillo in basso a sinistra Anno del drago.",
+      "contributors": [
+        "Norio (haiku, insegnante giapponese abitante a Genova)"
+      ],
+      "note_it": "Nella mitologia giapponese il corvo, è considerato un messaggero della dea del Sole Amaterasu, compare in antichi documenti giapponesi come il Kojiki.",
+      "verses_romaji_as_printed": "Yukiyamani tada tori nocoe shi mi water",
+      "textual_anchor_it": "Xilografia policroma a 20 colori, anno del drago 1988",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-04",
+      "title": "Amaterasu La danza della grande dea del sole variante 1",
+      "form": "Stampa",
+      "opens_chapter": "Orizzonte degli eventi",
+      "colors": 156,
+      "year": 1999,
+      "edition_run_it": "Tirature: 4 con colori e carte diverse, su carta pregiata giapponese",
+      "copies_in_run": 4,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Gindei",
+        "Karazuri",
+        "Kinpaku",
+        "Kirazuri",
+        "Sabi-Bori",
+        "Ginpaku"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "carta pregiata giapponese",
+      "size_it": "Dai Oban Tate-E (cm 80 x cm 48,5)",
+      "seals_it": "Sigilli in cinabro cinese",
+      "signature_it": "Firma: Sigillo in basso a sinistra ZE-CO RICERCATORE DI ARCOBALENI LIGUSTRO, e in basso a sinistra più in alto LIGUSTRO",
+      "contributors": [
+        "Jimbo Keiko (calligrafa, traduzione in metrica giapponese della poesia di Ligustro)"
+      ],
+      "note_it": "Amaterasu-ō-mi-kami (letteralmente \"Grande dea che splende nei cieli\"), generalmente abbreviato in Amaterasu, è la dea del Sole (divinità da cui discendono tutte le cose) nella religione shintoista. È considerata la mitica antenata diretta della famiglia imperiale giapponese. Nella stampa sono presenti molte farfalle. In particolare, come la farfalla ci insegna a plasmare e a trasformare la nostra vita in modo intelligente, così noi dovremmo cambiare il nostro approccio per affrontare le sfide alimentari dei prossimi anni. Ho vestito la figura nella stampa circondata da molte foglie, che rappresenta Ichiyo e la dea Amaterasu con un bellissimo kimono colore azzurro/viola con disegnati fiori di iris. Il viola usato è il murasaki (viola in giapponese). Ho ritenuto valido usare questo colore in modo da valorizzare anche l’importantissima figura della scrittrice e poetessa giapponese Murasaki Shikibu. Le farfalle che uso spesso rappresentano il cammino di un uomo; infatti la farfalla non vola in linea retta, le foglie, come detto, rappresentano Ichiyo.",
+      "mentions_murasaki_shikibu": true,
+      "poem_note_it": "La poesia di Ligustro è stata tradotta, in metrica Giapponese, dalla calligrafa Jimbo Keiko",
+      "textual_anchor_it": "Xilografia policroma a 156 colori, anno 1999",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-05",
+      "title": "L’Ape",
+      "form": "Surimono",
+      "opens_chapter": "Così è la natura",
+      "colors": 9,
+      "year": 1991,
+      "edition_run_it": "Tirature: 2 con colori diversi e carte diverse",
+      "copies_in_run": 2,
+      "techniques": [
+        "Nishiki-E",
+        "Karazuri",
+        "Kin-Sunago",
+        "Kirazuri",
+        "Sabi-Bori",
+        "Kira-E"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carte Pregiate Giapponesi",
+      "size_it": "cm 25,5 x cm 36,5",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "Con tutto il cuore opera l’ape. Breve è la vita.",
+      "signature_it": "Firma: Sigillo a destra LIGUSTRO; in alto Ligustro, in alto a sinistra Ligustro MON Monaco Zen in Meditazione",
+      "contributors": [
+        "Jimbo Keiko (calligrafia e traduzione in metrica giapponese)",
+        "Ligustro (poesia in forma di haiku)"
+      ],
+      "note_it": "Poesia di Ligustro, stampata sempre con tecnica Nishiki-e, secondo la metrica Giapponese ”Haiku”",
+      "woodblocks": 9,
+      "textual_anchor_it": "Tirature: 2 con colori diversi e carte diverse",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-06",
+      "title": "Magnolia in fiore variante 2",
+      "form": "Surimono",
+      "opens_chapter": "Anima mundi",
+      "colors": 15,
+      "year": 1988,
+      "year_note_it": "anno del dragone",
+      "edition_run_it": "Tirature: 4 con colori e carte diverse",
+      "copies_in_run": 4,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Gindei",
+        "Karazuri",
+        "Kindei",
+        "Kimekomi",
+        "Kirazuri",
+        "Sabi-Bori"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carta pregiata Giapponese Hosho (Kaji)",
+      "size_it": "cm 22 x cm 30",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "Magnolia in boccio son già tinte di viola tutte le punte",
+      "signature_it": "Firma : Sigillo in alto a sinistra RI-GU LIGUSTRO RI IL SIGNORE DEI FERRI GU IL FERRO UTILE LIGUSTRO, sigillo in basso a sinistra MON AUGURALE MOLTI COLORI MOLTITUDINE DI COLORI MI CIRCONDA, sigillo in alto a destra ANNO DEL DRAGONE",
+      "contributors": [
+        "Sono Uchida (poeta e scrittore, Ambasciatore Giapponese presso Santa Sede di Roma)",
+        "Jimbo Keyko (calligrafa)"
+      ],
+      "verses_romaji_as_printed": "Mokurenno tsubomi haya shuo sa shinikeri",
+      "textual_anchor_it": "Xilografia policroma a 15 colori, anno 1988, anno del dragone",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-07",
+      "title": "Omaggio agli attori Danjūrō del Kabuki variante 1",
+      "form": "Stampa",
+      "opens_chapter": "Oltre la siepe senza scarpe",
+      "colors": 48,
+      "year": 1992,
+      "edition_run_it": "Tirature: 8 con colori e carte diverse",
+      "copies_in_run": 8,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Gindei",
+        "Karazuri",
+        "Kindei",
+        "Kinpaku",
+        "Kirazuri",
+        "Sabi-Bori"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carta pregiata Giapponese",
+      "size_it": "cm 36 x cm 47",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "Omaggio all’illustre discendenza Danjūrō del teatro Kabuki",
+      "signature_it": "Firma : Sigillo in alto a sinistra LIGUSTRO, altri sigilli Hirosada, Mei Lakudo",
+      "note_it": "NOTA: Ho copiato la mano da una stampa di Sharaku perché vale la pena approfondire la conoscenza di questo importante personaggio. Ligustro.",
+      "textual_anchor_it": "Xilografia policroma a 48 colori, anno 1992",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "id": "print-08",
+      "title": "Geisha alla finestra di Oneglia di notte",
+      "form": "Stampa",
+      "opens_chapter": "Commiato",
+      "colors": 180,
+      "year": 1999,
+      "edition_run_it": "Tirature: 4 con colori e carte diverse",
+      "copies_in_run": 4,
+      "techniques": [
+        "Nishiki-E",
+        "Bokashi",
+        "Karazuri",
+        "Kinpaku",
+        "Kirazuri",
+        "Sabi-Bori"
+      ],
+      "wood_it": "Legno: Le incisioni per i contorni e per i cliché sono state eseguite su legno di ciliegio (Sakura)",
+      "paper_it": "Carta pregiata Giapponese Torinoko-kozu",
+      "size_it": "Dai Oban Tate-e (cm 68 x cm 42,5)",
+      "seals_it": "Sigilli in cinabro cinese",
+      "verses_it": "“Con gli azzurri, i viola, I rossi, i gialli, La dolce luce, la gioia”",
+      "signature_it": "Firma : Sigillo in basso a destra LIGUSTRO, in basso a sinistra CHO-RAKU INCIDE LA GIOIA LIGUSTRO",
+      "note_it": "La stampa rappresenta il rapporto tra il mondo occidentale (Oneglia) e il Giappone. “È il Giappone che guarda Oneglia o Oneglia che guarda il Giappone?” Dalla finestra della casa di Ligustro si vede il porto di Oneglia (oggi Imperia). Si noti il bellissimo fascino della geisha anche nella impareggiabile arte di pettinarsi che, in una variegata accezione dell’”iki”, è come far percepire la “fragranza” di una intera civiltà. E’ sempre presente nei suoi lavori il sole, tanto amato da Ligustro, fonte di illuminazione e di vita. Il vaso non è nuovo e leggermente scheggiato per valorizzare le cose di un tempo passato, mentre il fiore rappresenta la caducità della vita. Nella parte sottostante è rappresentato il mondo animale. La stampa è un omaggio all’artista Ito Shinsui (Tokyo, 4 Febbraio1898 – Tokyo, 8 Maggio 1972)",
+      "dedication_it": "omaggio all'artista Ito Shinsui",
+      "textual_anchor_it": "Xilografia policroma a 180 colori, anno 1999",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "summary": {
+    "print_count": 8,
+    "colors_min": 8,
+    "colors_max": 180,
+    "years": [
+      1988,
+      1991,
+      1992,
+      1993,
+      1995,
+      1999
+    ],
+    "total_copies_in_runs": 33
+  },
+  "connections": [
+    {
+      "relation": "illustrates",
+      "target": "books/la-singolarita-giappone/narrative-object.json",
+      "note": "object-03 xilografia_ligustro"
+    },
+    {
+      "relation": "illustrates",
+      "target": "books/la-singolarita-giappone/narrative-ritual.json",
+      "note": "ritual-03 stampa_xilografica"
+    },
+    {
+      "relation": "illustrates",
+      "target": "books/la-singolarita-giappone/narrative-scene.json",
+      "note": "scene-04 ligustro_campo_artistico"
+    },
+    {
+      "relation": "matrici_conservate_a",
+      "target": "places/biblioteca-lagorio-imperia.json"
+    },
+    {
+      "relation": "presentate_a",
+      "target": "events/EventProfile_museo-chiossone-genova_2023.json"
+    },
+    {
+      "relation": "presentate_a",
+      "target": "events/EventProfile_libreria-bocca-milano_2022.json"
+    },
+    {
+      "relation": "autore_della_scheda",
+      "target": "authors/AuthorProfile_ligustro.json"
+    }
+  ],
+  "glossary_terms": [
+    "ukiyo-e",
+    "haiku"
+  ]
+}
