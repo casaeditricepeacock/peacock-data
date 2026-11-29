@@ -5,15 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
+    "isbn": "9788894696530",
     "year": 2022,
-    "cover_note": "foto applicata a mano in copertina"
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "editorial_principle": "Ogni oggetto in La Singolarità Giappone è simultaneamente un campo culturale e un operatore di pensiero. La lingua giapponese non è un sistema di comunicazione: è un'architettura relazionale. Le xilografie di Ligustro non illustrano il testo: attestano che l'Occidente può produrre il Giappone dall'interno. Il Torii in copertina non è un simbolo: è una soglia tra sistemi di realtà incompatibili.",
   "object_types": {
@@ -43,7 +41,12 @@
         "object-05": "la lingua è il campo in cui la singolarità culturale del Giappone resiste alla globalizzazione"
       },
       "textual_anchor_it": "la lingua rimane l'ultimo baluardo a difesa della propria cultura.",
-      "glossary_link": ["ma", "basho", "kokyu"]
+      "glossary_link": [
+        "ma",
+        "basho",
+        "kokyu"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "object-02",
@@ -63,7 +66,13 @@
         "object-03": "il Ma struttura anche la xilografia: lo spazio vuoto come campo percettivo attivo"
       },
       "textual_anchor_it": "curiamo le pause, così importanti nelle nostre canzoni.",
-      "glossary_link": ["ma", "yūgen", "kokyu"]
+      "glossary_link": [
+        "ma",
+        "yūgen",
+        "kokyu"
+      ],
+      "anchor_type": "direct_quote",
+      "anchor_attribution": "citazione di terzi riportata nel libro: Tanizaki Jun'ichirō (nel testo, cap. Risveglio)"
     },
     {
       "id": "object-03",
@@ -83,7 +92,12 @@
         "object-04": "Ligustro incarna la singolarità del libro: un occidentale che ha attraversato il Giappone fino a dissolversi in esso"
       },
       "textual_anchor_it": "Un Geniale stampatore di Ukiyo-e di Genova è la reincarnazione di Hokusai.",
-      "glossary_link": ["wabi-sabi", "yūgen", "mono no aware"]
+      "glossary_link": [
+        "wabi-sabi",
+        "yūgen",
+        "mono no aware"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "object-04",
@@ -98,8 +112,13 @@
       "affects": {
         "object-01": "il Torii è la soglia che il libro attraversa: dalla lingua occidentale al campo giapponese"
       },
-      "textual_anchor_it": "Un Torii, portale di accesso ai Santuari Shintoisti, proietta l'ombra dell'ideogramma 間 (aida, intervallo di tempo o di spazio). Una gru japonensis (tsuru) spicca il volo.",
-      "glossary_link": ["basho", "ma", "yūgen"]
+      "textual_anchor_it": "Un Torii, portale di accesso ai Santuari Shintoisti, proietta l’ombra dell’ideogramma 間 (aida, intervallo di tempo o di spazio, che mette in relazione attraverso una separazione)",
+      "glossary_link": [
+        "basho",
+        "ma",
+        "yūgen"
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "object-05",
@@ -119,8 +138,13 @@
         "object-01": "la singolarità si manifesta prima di tutto nella lingua",
         "object-03": "la singolarità si manifesta anche nell'arte: Ligustro come caso occidentale della singolarità giapponese"
       },
-      "textual_anchor_it": "elementi della storia e cultura del Giappone che hanno portato a considerare la cultura giapponese una singolarità.",
-      "glossary_link": ["yūgen", "basho", "mono no aware"]
+      "textual_anchor_it": "gli argomenti che lo hanno portato a considerare la cultura giapponese una singolarità, come lei ama definirla",
+      "glossary_link": [
+        "yūgen",
+        "basho",
+        "mono no aware"
+      ],
+      "anchor_type": "direct_quote"
     }
   ],
   "system_note": {
