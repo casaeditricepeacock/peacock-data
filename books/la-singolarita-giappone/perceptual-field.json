@@ -5,14 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
-    "year": 2022
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "protocol_axes": {
     "basho": "spatial_configuration",
@@ -32,7 +31,8 @@
       "persistence_rule": "il campo non si chiude perché coincide con la struttura stessa della comparazione",
       "dissolution_rule": "impossibile",
       "field_logic": "irreducible_difference_as_structure",
-      "textual_anchor_it": "elementi della storia e cultura del Giappone che hanno portato a considerare la cultura giapponese una singolarità."
+      "textual_anchor_it": "come un riflesso di uno specchio che dal suo lontano futuro mi offre l’occasione per comprendere come la tradizione giapponese abbia potuto resistere e sopravvivere all’espansione planetaria della civiltà occidentale",
+      "anchor_type": "direct_quote"
     },
     {
       "id": "field-02",
@@ -48,7 +48,8 @@
       "affects": {
         "field-01": "la singolarità emerge come effetto della differenza relazionale"
       },
-      "textual_anchor_it": "il canone fondamentale della cultura giapponese centrata sulla relazione tra le persone piuttosto che sull'ego dei singoli individui."
+      "textual_anchor_it": "il canone fondamentale della cultura giapponese centrata sulla relazione tra le persone piuttosto che sull'ego dei singoli individui.",
+      "anchor_type": "direct_quote"
     },
     {
       "id": "field-03",
@@ -61,7 +62,8 @@
       "persistence_rule": "doppia appartenenza permanente",
       "dissolution_rule": "impossibile",
       "field_logic": "western_body_becoming_japanese_system",
-      "textual_anchor_it": "Un Geniale stampatore di Ukiyo-e di Genova è la reincarnazione di Hokusai."
+      "textual_anchor_it": "Un Geniale stampatore di Ukiyo-e di Genova è la reincarnazione di Hokusai.",
+      "anchor_type": "direct_quote"
     },
     {
       "id": "field-04",
@@ -74,7 +76,8 @@
       "persistence_rule": "persistenza indipendente dall'esperienza reale",
       "dissolution_rule": "parzialmente riducibile ma mai eliminabile",
       "field_logic": "imagination_as_epistemic_device",
-      "textual_anchor_it": "ho cercato nell'attesa di ricostruire quel laggiù con l'immaginazione e la curiosità."
+      "textual_anchor_it": "Questa prospettiva onirica indotta dalla sospensione della libertà di viaggiare",
+      "anchor_type": "direct_quote"
     }
   ],
   "system_note": {
