@@ -5,14 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
-    "year": 2022
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "silence_types": {
     "ma_structural": "il silenzio giapponese come struttura comunicativa — non assenza ma presenza di una possibilità",
@@ -39,12 +38,13 @@
       "affects": {
         "silence-02": "la struttura del Ma rende possibile l'intraducibilità"
       },
-      "textual_anchor_it": "il silenzio rappresenta per i giapponesi l'ideale nella comunicazione: ciò che è taciuto piuttosto che ciò che è detto.",
+      "textual_anchor_it": "il silenzio rappresenta per i giapponesi l’ideale nella comunicazione, essi rivolgono particolare attenzione alle pause, ai silenzi tra le parole a «ciò che è taciuto piuttosto che ciò che è detto",
       "glossary_link": [
         "ma",
         "yūgen",
         "kokyu"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "silence-02",
@@ -63,12 +63,14 @@
       "affects": {
         "silence-03": "la non traducibilità produce zone di opacità storica"
       },
-      "textual_anchor_it": "c'è un movimento nella razionalità del dizionario: le parole rimandano alle cose? Sì. Ma anche in uno stesso movimento, ad altre parole.",
+      "textual_anchor_it": "c’è un movimento nella razionalità del dizionario: «le parole rimandano alle cose? Sì. Ma anche in uno stesso movimento, ad altre parole",
       "glossary_link": [
         "ma",
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote",
+      "anchor_attribution": "citazione di terzi riportata nel libro: Roland Barthes (nel testo, cap. Risveglio)"
     },
     {
       "id": "silence-03",
@@ -91,7 +93,8 @@
       "glossary_link": [
         "mono no aware",
         "yūgen"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "silence-04",
@@ -106,11 +109,12 @@
       "affects": {
         "silence-01": "il limite epistemico retroagisce sul Ma come consapevolezza della sua natura infinita"
       },
-      "textual_anchor_it": "ho cercato di dipanare una piccola parte del mistero che lo avvolge.",
+      "textual_anchor_it": "mi ha aiutato a dipanare una piccola parte del mistero che lo avvolge.",
       "glossary_link": [
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     }
   ],
   "system_note": {
