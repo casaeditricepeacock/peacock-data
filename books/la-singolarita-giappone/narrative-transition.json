@@ -5,14 +5,13 @@
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "La Singolarità Giappone",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
     "xylographies": "Giovanni Berio (Ligustro)",
-    "preface": "Francesco Berio",
     "publisher": "Casa Editrice Peacock",
-    "series": "Nihon monogatari",
-    "isbn": "978-8894696530",
-    "year": 2022
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "transition_types": {
     "cognitive_shock": "modifica del regime percettivo del lettore",
@@ -44,7 +43,8 @@
       "glossary_link": [
         "basho",
         "yūgen"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "transition-02",
@@ -63,12 +63,13 @@
       "affects": {
         "transition-03": "la soglia linguistica prepara il campo per l'attraversamento totale di Ligustro"
       },
-      "textual_anchor_it": "non si comunica solo con la voce, ma con tutto il corpo, inclusi gli occhi, sorriso, capelli, gestualità e abbigliamento.",
+      "textual_anchor_it": "per padroneggiare la lingua scritta giapponese occorrano ai non madrelingua dai dodici ai trent’anni di applicazione, uno sforzo che non ha pari in nessun’altra lingua al mondo.",
       "glossary_link": [
         "ma",
         "basho",
         "kokyu"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "transition-03",
@@ -92,7 +93,8 @@
         "wabi-sabi",
         "yūgen",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "transition-04",
@@ -111,12 +113,13 @@
       "affects": {
         "transition-05": "la comprensione della compressione storica produce il ritorno trasformato"
       },
-      "textual_anchor_it": "i giapponesi hanno replicato in 1500 anni quello che i popoli occidentali hanno realizzato in 5200 anni.",
+      "textual_anchor_it": "Tale fatto appare a prima vista straordinario ed invita a cercare quali potessero essere state le condizioni e i requisiti che hanno consentito al popolo giapponese una così rapida evoluzione.",
       "glossary_link": [
         "kokyu",
         "basho",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote"
     },
     {
       "id": "transition-05",
@@ -137,7 +140,9 @@
         "yūgen",
         "basho",
         "mono no aware"
-      ]
+      ],
+      "anchor_type": "direct_quote",
+      "anchor_attribution": "citazione di terzi riportata nel libro: H. Coward, in epigrafe alla Prefazione"
     }
   ],
   "system_rule_update": {
