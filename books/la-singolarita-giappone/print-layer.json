@@ -1,103 +1,99 @@
 {
   "type": "NarrativePrintLayer",
   "version": "4.1",
-  "date": "2026-11",
+  "date": "2026-05",
   "license": "CC BY 4.0",
   "source": "Frequenze — Peacock Narrative Protocol",
   "book": {
-    "title": "AI 愛. Natura e algoritmi giapponesi",
+    "title": "La singolarità Giappone",
     "author": "Renato Frabasile",
+    "xylographies": "Giovanni Berio (Ligustro)",
     "publisher": "Casa Editrice Peacock",
-    "isbn": "9791281715196",
-    "year": 2026
+    "isbn": "9788894696530",
+    "year": 2022,
+    "edition": "prima edizione 2022; seconda edizione ottobre 2023, stesso ISBN (colophon)"
   },
   "editorial_purpose": {
-    "function": "trasformare un saggio ibrido tra racconto e riflessione, con rimandi a note e bibliografia, in una sequenza leggibile senza perdere la tensione tra due modi di conoscere",
-    "constraint": "nessuna conclusione imposta: la speranza finale di una AI che inscriva il cuore dell'essere umano resta un auspicio e non diventa tesi dimostrata"
+    "function": "attivare un sistema percettivo che trasforma il Giappone in dispositivo di autocomprensione occidentale",
+    "constraint": "il libro non rappresenta il Giappone: lo usa come campo operativo"
   },
   "reading_principle": {
-    "rule_01": "ogni capitolo è un breve racconto da leggere senza interruzioni; le note offrono un primo livello di approfondimento",
-    "rule_02": "le citazioni evidenziate da virgolette e quelle assimilate al pensiero dell'autore convivono: il testo non le separa",
-    "rule_03": "il Giappone non è proposto come modello tecnico ma come postura mentale, nata da una diversa concezione della natura",
-    "rule_04": "l'AI è letta come specchio: passivo finché la logica degli algoritmi resta quella della separazione tra uomo e natura",
-    "rule_05": "il libro formula un auspicio e non una previsione"
+    "rule_01": "ogni capitolo non informa: modifica il campo percettivo del lettore",
+    "rule_02": "Ligustro non illustra: verifica fisicamente la possibilità dell'attraversamento culturale totale",
+    "rule_03": "il Ma non è concetto: è infrastruttura percettiva attivata",
+    "rule_04": "la storia non è contenuto: è compressione attiva del tempo",
+    "rule_05": "il Giappone non è oggetto: è specchio operativo"
   },
   "linear_structure": [
     {
       "order": 1,
       "scene_ref": "scene-01",
-      "print_function": "origin_anchor",
-      "note": "il 1543 di Tanegashima apre il discorso sul contatto tra le due culture"
+      "print_function": "contact_field_activation",
+      "note": "il lettore entra nel sistema attraverso la differenza non traducibile: la lingua come primo campo di irriducibilità"
     },
     {
       "order": 2,
       "scene_ref": "scene-02",
-      "print_function": "machine_among_the_sacred",
-      "note": "Mindar al tempio Kōdai-ji mostra come il Giappone accolga la macchina nel sacro"
+      "print_function": "historical_compression_field",
+      "note": "la storia smette di essere sequenza e diventa pressione: 1500 anni giapponesi come campo attivo simultaneo"
     },
     {
       "order": 3,
       "scene_ref": "scene-03",
-      "print_function": "western_mirror",
-      "note": "Delfi e il conosci te stesso aprono la parte sugli specchi"
+      "print_function": "singularity_threshold_field",
+      "note": "ogni analogia produce ulteriore distanza: il punto di non comparabilità tra sistemi culturali"
     },
     {
       "order": 4,
       "scene_ref": "scene-04",
-      "print_function": "japanese_mirror",
-      "note": "lo specchio sacro di Ise risponde con la tradizione giapponese"
+      "print_function": "ligustro_crossing_field",
+      "note": "l'opera di Ligustro diventa prova materiale del passaggio culturale totale"
     },
     {
       "order": 5,
       "scene_ref": "scene-05",
-      "print_function": "mirror_reversal",
-      "note": "Narciso e il lago ribaltano la relazione tra chi guarda e chi è guardato"
+      "print_function": "recursive_mirror_field",
+      "note": "il Giappone diventa dispositivo di auto-osservazione occidentale: il lettore si vede attraverso ciò che ha letto"
     }
   ],
   "printing_logic": {
     "basho": {
-      "rule": "ogni scena mantiene autonomia di luogo e rimanda all'altra cultura",
-      "constraint": "Oriente e Occidente restano riconoscibili come due posture e non si fondono"
+      "rule": "ogni capitolo stratifica il precedente come campo ancora attivo",
+      "constraint": "il Giappone non si accumula come informazione: si stratifica come campo percettivo"
     },
     "kokyu": {
-      "rule": "il ritmo alterna esposizione storica, citazione filosofica e immagine (mostri, specchi, robot)",
-      "effect": "il lettore sperimenta le discontinuità di linguaggio dichiarate nella prefazione"
+      "rule": "oscillazione continua tra sapere, percepire e non-comprendere",
+      "effect": "il lettore non trova mai una posizione stabile: il sistema è progettato per non stabilizzarsi"
     },
     "yūgen": {
-      "rule": "la coscienza e l'intelligenza non sono definite: il libro ne dichiara il limite",
-      "effect": "la conclusione resta una speranza"
+      "rule": "la singolarità non si risolve: si mantiene come campo operativo",
+      "effect": "il libro finisce ma il campo rimane attivo nel lettore"
     }
   },
-  "cold_fields": {
-    "present": true,
-    "elements": [
-      "coscienza senza prova",
-      "intelligenza senza definizione",
-      "lavoro che scompare"
-    ],
-    "effect": "il sistema continua a operare ma alcune zone restano non integrabili"
-  },
-  "voice_instability": {
-    "status": false,
-    "description": "la voce è quella di un autore dichiaratamente non specialista, un viaggiatore curioso che esplora la mappa della conoscenza; le citazioni assimilate ne sfumano il confine senza dissolverlo"
-  },
   "non_rendered_layer": {
-    "definition": "strutture percettive mantenute attive dal sistema ma non completamente esplicitate nel testo",
+    "definition": "campi attivi non esplicitati che strutturano la lettura",
     "contains": [
-      "il gioco di parole AI e 愛 come orientamento del libro",
-      "la differenza ontologica tra enti e eventi",
-      "la natura come infrastruttura implicita del pensiero giapponese"
+      "Ma come infrastruttura percettiva attiva in tutti i livelli del testo",
+      "Ligustro come verifica materiale della transizione culturale",
+      "compressione temporale come forza strutturale del sistema",
+      "il Giappone come dispositivo di autoconoscenza occidentale"
     ]
   },
   "reader_effect": {
-    "state_after_reading": "una domanda aperta su cosa significhi rendere l'AI più umana e non più potente",
-    "perceptual_residue": "lo specchio, il ponte e la cura restano come tre immagini del rapporto tra l'essere umano e ciò che crea",
-    "temporal_effect": "la lettura si completa nel rimando alle note e alla bibliografia, come dichiara la prefazione"
+    "state_after_reading": "il lettore non ha acquisito informazioni: ha modificato il proprio sistema percettivo",
+    "perceptual_residue": "il Ma rimane attivo come filtro percettivo persistente",
+    "temporal_effect": "ogni incontro successivo con il Giappone riattiva l'intero sistema simultaneamente"
   },
   "meta_layer": {
-    "system_note": "Struttura costruita sul testo di AI 愛 del gennaio 2026; non riusa i nodi de La singolarità Giappone (2022).",
-    "stability": "metastable",
-    "risk": "medio: il sistema può ridursi a una discussione sull'AI se si perde la dimensione culturale giapponese",
-    "obsolescence": "parziale: le citazioni tecnologiche (quantistica, aziende, anni) invecchiano più in fretta del resto"
+    "system_note": "dispositivo editoriale operativo: il libro funziona come sistema percettivo auto-attivante",
+    "stability": "high",
+    "risk": "low",
+    "obsolescence": "non-structural",
+    "compatibility": "NarrativeScene v4.1 / NarrativeSilence v4.1 / NarrativeSystemGraph v4.1",
+    "catalog_connection": {
+      "assolutamente_giappone": "campo estetico parallelo del medesimo sistema",
+      "demone_samurai": "campo storico-narrativo dello stesso ecosistema",
+      "AI_amore": "singolarità tecnologica come riflesso della singolarità culturale"
+    }
   }
 }
