@@ -1,0 +1,308 @@
+{
+  "@context": {
+    "pp": "https://peacock-data.org/ns/",
+    "book": "pp:book",
+    "title": "pp:title",
+    "author": "pp:author",
+    "publisher": "pp:publisher",
+    "isbn": "pp:isbn",
+    "arguments": "pp:arguments",
+    "argument": "pp:argument",
+    "argument_type": "pp:argument_type",
+    "label": "pp:label",
+    "label_en": "pp:label_en",
+    "premise": "pp:premise",
+    "premise_en": "pp:premise_en",
+    "propagation": "pp:propagation",
+    "from": "pp:from",
+    "to": "pp:to",
+    "scope": "pp:scope",
+    "locality": "pp:locality",
+    "intensity": "pp:intensity",
+    "effect": "pp:effect",
+    "observed_effect": "pp:observed_effect",
+    "interpretive_consequence": "pp:interpretive_consequence",
+    "grounded_in": "pp:grounded_in",
+    "file": "pp:file",
+    "json_pointer": "pp:json_pointer",
+    "supports_thesis": {
+      "@id": "pp:supports_thesis",
+      "@type": "@id"
+    },
+    "semantic_relations": "pp:semantic_relations",
+    "relation": "pp:relation",
+    "target_type": "pp:target_type",
+    "target_id": {
+      "@id": "pp:target_id",
+      "@type": "@id"
+    },
+    "editorial_principle": "pp:editorial_principle",
+    "protocol_rule": "pp:protocol_rule",
+    "id": "@id",
+    "type": "@type"
+  },
+  "@id": "pp:logical-argument-la-singolarita-giappone",
+  "@type": "pp:LogicalArgument",
+  "version": "1.2",
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
+  "book": {
+    "@id": "pp:book-la-singolarita-giappone",
+    "@type": "pp:Book",
+    "title": "La singolarità Giappone",
+    "author": "Renato Frabasile",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9788894696530"
+  },
+  "editorial_principle": "L'argomento non procede per sillogismo ma per propagazione: un nodo attiva effetti su altri nodi con un'intensità misurata (cross_layer_effects). Questo file rende esplicita quella propagazione come struttura logica citabile.",
+  "protocol_rule": {
+    "@id": "pp:logical_argument_grounding",
+    "@type": "pp:ProtocolRule",
+    "statement": "Un LogicalArgument non implica necessariamente una forma sillogistica: rappresenta una relazione inferenziale fondata sulla propagazione documentata nel NarrativeSystemGraph.",
+    "enforcement": "required"
+  },
+  "arguments": [
+    {
+      "@id": "pp:argument-01",
+      "@type": "pp:Argument",
+      "argument_type": "propagative",
+      "label": "il_silenzio_come_struttura",
+      "label_en": "silence_as_structure",
+      "premise": {
+        "it": "Il silenzio e la pausa non sono assenza di comunicazione: sono ciò che il libro indica come ideale della comunicazione giapponese."
+      },
+      "propagation": {
+        "from": "silence-01",
+        "to": "all",
+        "scope": "cross_layer",
+        "locality": "infrastructural",
+        "intensity": 0.97,
+        "effect": "ma_as_structural_timing_layer"
+      },
+      "observed_effect": {
+        "it": "silence-01 (il Ma strutturale) si propaga su tutti i livelli con intensità 0.97 (cross_layer_effects, modo infrastrutturale)."
+      },
+      "interpretive_consequence": {
+        "it": "Il Ma opera come strato di tempo e di senso comune a ogni nodo del libro.",
+        "en": "The Ma works as a layer of timing and meaning common to every node of the book."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/1"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/2"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-02"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-02",
+      "@type": "pp:Argument",
+      "argument_type": "cross_layer",
+      "label": "il_ritorno_riscrive_il_contatto",
+      "label_en": "return_rewrites_contact",
+      "premise": {
+        "it": "Attraverso gli altri si conosce sé stessi (epigrafe di H. Coward): il confronto con il Giappone restituisce all'Occidente la comprensione di sé e cambia il significato del primo contatto."
+      },
+      "propagation": {
+        "from": "scene-05",
+        "to": "scene-01",
+        "scope": "cross_layer",
+        "locality": "retroactive",
+        "intensity": 0.88,
+        "effect": "retroactive_reframing_of_contact"
+      },
+      "observed_effect": {
+        "it": "scene-05 (l'Occidente allo specchio) riscrive scene-01 (risveglio e contatto) con intensità 0.88."
+      },
+      "interpretive_consequence": {
+        "it": "Il contatto iniziale con la lingua e con il Giappone viene riletto alla luce di ciò che l'Occidente scopre di sé.",
+        "en": "The first contact with the language and with Japan is reread in the light of what the West discovers about itself."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/cross_layer_effects/3"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/3"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-05"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:mono no aware"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-03",
+      "@type": "pp:Argument",
+      "argument_type": "state_transition",
+      "label": "la_pratica_totale_attraversa",
+      "label_en": "total_practice_crosses",
+      "premise": {
+        "it": "La dedizione esclusiva a una pratica giapponese, la xilografia policroma, porta un occidentale ad attraversare un'altra cultura."
+      },
+      "propagation": {
+        "from": "ritual-03",
+        "to": "transition-03",
+        "scope": "cross_layer",
+        "locality": "intra_loop",
+        "intensity": 0.97,
+        "effect": "embodied_cultural_transformation"
+      },
+      "observed_effect": {
+        "it": "ritual-03 (la stampa xilografica) alimenta transition-03 (l'attraversamento di Ligustro) nel loop-02; l'intensità 0.97 è quella di ritual-03."
+      },
+      "interpretive_consequence": {
+        "it": "L'attraversamento culturale è descritto come un fatto fisico e ripetuto, non come un'idea.",
+        "en": "The cultural crossing is described as a physical, repeated fact, not as an idea."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/1"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-04"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:wabi-sabi"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-04",
+      "@type": "pp:Argument",
+      "argument_type": "propagative",
+      "label": "la_storia_si_comprime",
+      "label_en": "history_compresses",
+      "premise": {
+        "it": "Se il Giappone ha percorso in 1500 anni ciò che altrove ha richiesto 5200, la sua storia va letta per compressione e non per sequenza lineare."
+      },
+      "propagation": {
+        "from": "scene-02",
+        "to": "transition-04",
+        "scope": "cross_layer",
+        "locality": "intra_loop",
+        "intensity": 0.94,
+        "effect": "temporal_compression"
+      },
+      "observed_effect": {
+        "it": "scene-02 (la storia compressa) alimenta transition-04 (il tempo compresso) nel loop-05; l'intensità 0.94 è quella di transition-04, perché scene-02 non ne dichiara una."
+      },
+      "interpretive_consequence": {
+        "it": "La storia giapponese opera come campo attivo simultaneo.",
+        "en": "Japanese history works as a simultaneous active field."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/4"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-03"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:kokyu"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:basho"
+        }
+      ]
+    },
+    {
+      "@id": "pp:argument-05",
+      "@type": "pp:Argument",
+      "argument_type": "cross_layer",
+      "label": "il_mistero_resta_aperto",
+      "label_en": "mystery_stays_open",
+      "premise": {
+        "it": "L'orizzonte degli eventi è, per l'autore, il modo scientifico di indicare il mistero: la comprensione non si chiude."
+      },
+      "propagation": {
+        "from": "silence-02",
+        "to": "transition-05",
+        "scope": "cross_layer",
+        "locality": "self_referential",
+        "intensity": 0.94,
+        "effect": "difference_increment"
+      },
+      "observed_effect": {
+        "it": "silence-02 (l'intraducibilità culturale) alimenta transition-05 (il ritorno trasformato) nel loop-01; l'intensità 0.94 è quella di silence-02."
+      },
+      "interpretive_consequence": {
+        "it": "Ogni tentativo di comprendere il Giappone produce nuova differenza invece di una sintesi.",
+        "en": "Every attempt to understand Japan produces new difference rather than a synthesis."
+      },
+      "grounded_in": [
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/topology/primary_loops/0"
+        },
+        {
+          "file": "books/la-singolarita-giappone/narrative-system-graph.json",
+          "json_pointer": "/global_state"
+        }
+      ],
+      "supports_thesis": [
+        "pp:thesis-01"
+      ],
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:yūgen"
+        },
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "pp:ma"
+        }
+      ]
+    }
+  ]
+}
