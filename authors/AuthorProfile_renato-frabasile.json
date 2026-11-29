@@ -1,0 +1,101 @@
+{
+  "type": "AuthorProfile",
+  "version": "4.2",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "author_id": "renato-frabasile",
+  "name": "Renato Frabasile",
+  "role": "autore — saggista",
+  "publisher": "Casa Editrice Peacock",
+  "identity_policy": {
+    "name_type": "real_name",
+    "real_identity_disclosed": true,
+    "statement": "Renato Frabasile è il nome reale dell'autore, non uno pseudonimo. È l'autore del testo de La singolarità Giappone (le xilografie sono di Ligustro) e di AI 愛. Natura e algoritmi giapponesi."
+  },
+  "biography_confirmed": {
+    "earlier_works": [
+      {
+        "title": "Berlino: Una guida sentimentale",
+        "publisher": "Morellini Editore",
+        "year": 2016
+      },
+      {
+        "title": "Sulle tracce di Federico II. Itinerari in Italia alla riscoperta dello Stupor Mundi",
+        "publisher": "Morellini Editore",
+        "year": 2018
+      },
+      {
+        "title": "L'astuzia del robot. Come pensare l'intelligenza artificiale",
+        "publisher": "Amazon",
+        "year": 2020
+      }
+    ],
+    "earlier_works_source": "pagina «Dello stesso autore» de La singolarità Giappone, seconda edizione, ottobre 2023",
+    "note": "Il grafo conferma solo questi dati. Data e luogo di nascita e professione non sono documentati nei file del progetto e non vengono inferiti."
+  },
+  "poetics": {
+    "method": "confronto tra culture condotto come viaggio di pensiero, con l'analogia scientifica della singolarità e il dialogo con una voce del passato",
+    "core_themes": [
+      "il Giappone come singolarità culturale",
+      "il silenzio e la pausa come struttura della comunicazione",
+      "la storia giapponese compressa in 1500 anni",
+      "il dialogo tra Oriente e Occidente come conoscenza di sé",
+      "la natura e gli algoritmi (AI 愛)"
+    ],
+    "dialogic_form": "Ne La singolarità Giappone l'autore dialoga con Murasaki Shikibu, scelta come guida, mentore e musa (capitolo Contatto).",
+    "graph_evidence": "saggistica/ConceptualThesis_la-singolarita-giappone.json; saggistica/ConceptualThesis_ai-natura-algoritmi.json"
+  },
+  "works": [
+    {
+      "title": "La singolarità Giappone",
+      "role_in_work": "autore del testo",
+      "xylographies": "Giovanni Berio (Ligustro)",
+      "isbn": "9788894696530",
+      "year": 2022,
+      "edition_note": "seconda edizione ottobre 2023, stesso ISBN; 300 copie con foto applicata a mano in copertina, valide per tutte le edizioni",
+      "publisher": "Casa Editrice Peacock",
+      "graph_node": "books/la-singolarita-giappone/narrative-system-graph.json"
+    },
+    {
+      "title": "AI 愛. Natura e algoritmi giapponesi",
+      "role_in_work": "autore del testo",
+      "isbn": "9791281715196",
+      "year": 2026,
+      "publisher": "Casa Editrice Peacock",
+      "graph_node": "books/ai-natura-algoritmi/narrative-system-graph.json",
+      "relation_to_other_work": "talea de La singolarità Giappone"
+    }
+  ],
+  "events_presence": [
+    {
+      "event": "Una Giornata in Giappone — Libreria Bocca dal 1775, Milano",
+      "date": "2022-11-08",
+      "graph_node": "events/EventProfile_libreria-bocca-milano_2022.json"
+    },
+    {
+      "event": "Presentazione — Museo Chiossone, Genova",
+      "date": "2023-11-04",
+      "graph_node": "events/EventProfile_museo-chiossone-genova_2023.json"
+    },
+    {
+      "event": "Presentazione — Sala Spadolini, Roma",
+      "date": "2024-11-09",
+      "graph_node": "events/EventProfile_sala-spadolini-roma_2024.json"
+    },
+    {
+      "event": "Scritti dalla Città Mondo — Giappone: tra natura e algoritmi, MUDEC (BookCity Milano)",
+      "date": "2026-11-28",
+      "graph_node": "events/EventTalk_mudec-bookcity-giappone-natura-algoritmi_2026.json"
+    }
+  ],
+  "graph_presence": {
+    "catalog_json": true,
+    "author_profile_created": "2026-11",
+    "note": "Prima di questo file non esisteva un AuthorProfile per l'autore, già presente in catalogo e nei nodi di eventi e concettuali."
+  },
+  "catalog_reference": "catalog.json",
+  "non_integrable_residue": {
+    "status": true,
+    "description": "La biografia personale dell'autore non è documentata nel grafo: il profilo si limita a opere, eventi e forma del pensiero verificabili."
+  }
+}
