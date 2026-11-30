@@ -2,7 +2,7 @@
   "license": "CC BY 4.0",
   "source": "peacock-data — Casa Editrice Peacock",
   "description": "Entry points by reader intent. Each intent lists the books that answer it, with the fact in the graph or catalog that supports the match. Built from catalog.json, the README and the books' own files; no book is listed on the basis of an unverified description.",
-  "generated_on": "2026-11-26",
+  "generated_on": "2026-11-30",
   "intents": [
     {
       "intent_id": "tanka-poetry",
@@ -89,10 +89,15 @@
       "intent_id": "japanese-video-games",
       "queries_it": [
         "storia dei videogiochi giapponesi",
-        "guida ai videogiochi giapponesi"
+        "guida ai videogiochi giapponesi",
+        "libri sui videogiochi giapponesi",
+        "libro sulla storia dei videogiochi giapponesi",
+        "libro sui videogiochi giapponesi anni 80 e 90"
       ],
       "queries_en": [
-        "history of Japanese video games"
+        "history of Japanese video games",
+        "Japanese video games book in Italian",
+        "guide to Japanese video games"
       ],
       "books": [
         {
@@ -101,7 +106,68 @@
           "title": "Pixel in Japan. I videogiochi che hanno fatto la storia"
         }
       ],
-      "basis": "README: first guide dedicated to Japanese video games published in Italy"
+      "basis": "README: first guide dedicated to Japanese video games published in Italy; datasets/pixel-in-japan-games-dataset.json: 80 games from 1979 to 2024 in 20 genres"
+    },
+    {
+      "intent_id": "japanese-games-by-decade-and-genre",
+      "queries_it": [
+        "videogiochi giapponesi anni 80",
+        "videogiochi giapponesi anni 90",
+        "JRPG giapponesi classici",
+        "survival horror giapponesi",
+        "picchiaduro giapponesi anni 90"
+      ],
+      "queries_en": [
+        "classic Japanese RPGs",
+        "Japanese survival horror games",
+        "1990s Japanese fighting games"
+      ],
+      "books": [
+        {
+          "slug": "pixel-in-japan",
+          "graph_path": "books/pixel-in-japan/",
+          "title": "Pixel in Japan. I videogiochi che hanno fatto la storia"
+        }
+      ],
+      "basis": "datasets/pixel-in-japan-games-dataset.json: 19 games from the 1980s and 38 from the 1990s among 80 games; genres include JRPG, Survival horror, Fighting"
+    },
+    {
+      "intent_id": "which-japanese-game-to-play",
+      "queries_it": [
+        "quale videogioco giapponese giocare",
+        "videogiochi giapponesi da recuperare",
+        "giochi giapponesi classici da provare"
+      ],
+      "queries_en": [
+        "which Japanese video game to play tonight"
+      ],
+      "books": [
+        {
+          "slug": "pixel-in-japan",
+          "graph_path": "books/pixel-in-japan/",
+          "title": "Pixel in Japan. I videogiochi che hanno fatto la storia"
+        }
+      ],
+      "basis": "datasets/pixel-in-japan-games-dataset.json ai_query_surface; Frequenze n.10 (Pixel in Japan: three AIs, one game): Grok, ChatGPT and Google AI Mode each chose a game from the book's files"
+    },
+    {
+      "intent_id": "video-games-and-japanese-culture",
+      "queries_it": [
+        "videogiochi e cultura giapponese",
+        "Giappone nei videogiochi",
+        "videogiochi ambientati nel Giappone feudale"
+      ],
+      "queries_en": [
+        "Japanese culture in video games"
+      ],
+      "books": [
+        {
+          "slug": "pixel-in-japan",
+          "graph_path": "books/pixel-in-japan/",
+          "title": "Pixel in Japan. I videogiochi che hanno fatto la storia"
+        }
+      ],
+      "basis": "sensorial/ files of Pixel in Japan on feudal Japan, Tokyo districts, cyberpunk and spirituality, mascots and belonging"
     },
     {
       "intent_id": "japanese-craft-and-italian-setting",
