@@ -36,8 +36,7 @@
       "object-02",
       "object-03",
       "object-04",
-      "object-05",
-      "object-06"
+      "object-05"
     ],
     "silences": [
       "silence-01",
@@ -67,14 +66,14 @@
     ]
   },
   "topology": {
-    "core_field": "object-06",
+    "core_field": "object-05",
     "system_shape": "mirror_palimpsest",
     "primary_loops": [
       {
         "id": "loop-01",
         "label": "singularity_core_loop",
         "nodes": [
-          "object-06",
+          "object-05",
           "scene-03",
           "silence-02",
           "transition-05"
@@ -88,7 +87,7 @@
         "id": "loop-02",
         "label": "ligustro_crossing_loop",
         "nodes": [
-          "object-04",
+          "object-03",
           "ritual-03",
           "scene-04",
           "transition-03"
@@ -103,7 +102,7 @@
         "label": "ma_structural_loop",
         "nodes": [
           "silence-01",
-          "object-03",
+          "object-02",
           "ritual-02"
         ],
         "type": "silence_as_structure",
@@ -130,7 +129,7 @@
         "nodes": [
           "scene-02",
           "transition-04",
-          "object-06"
+          "object-05"
         ],
         "type": "temporal_density_operator",
         "stability": "stable",
@@ -141,7 +140,7 @@
   },
   "cross_layer_effects": [
     {
-      "from": "object-06",
+      "from": "object-05",
       "to": "all",
       "effect": "singularity_as_global_attractor",
       "propagation_mode": "non_local",
@@ -157,7 +156,7 @@
       "stability_impact": "silence_as_meaning_field_across_all_layers"
     },
     {
-      "from": "object-04",
+      "from": "object-03",
       "to": "scene-03",
       "effect": "art_validates_philosophical_singularity",
       "propagation_mode": "evidential",
@@ -191,7 +190,7 @@
     ]
   },
   "global_state": {
-    "dominant_field": "object-06",
+    "dominant_field": "object-05",
     "closure": false,
     "closure_type": "permanent_productive_opening",
     "stability": "philosophical_metastable",
