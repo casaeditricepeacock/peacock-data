@@ -1,20 +1,20 @@
 {
-  "measured_on": "2026-11-29",
+  "measured_on": "2026-11-30",
   "generator": "build_counts.py",
   "method": "Conteggio dei file presenti nel repository al momento della misura. Ogni cifra e ricalcolabile con lo script.",
-  "files_total": 943,
-  "json_files": 933,
+  "files_total": 948,
+  "json_files": 938,
   "json_files_by_folder": {
     "books": 355,
     "sensorial": 108,
     "glossario": 76,
     "places": 69,
     "series": 62,
-    "datasets": 48,
+    "datasets": 49,
     "conceptual": 46,
     "events": 43,
-    "authors": 28,
-    "saggistica": 21,
+    "authors": 29,
+    "saggistica": 24,
     "cities": 20,
     "(root)": 15,
     "organizations": 12,
@@ -30,11 +30,11 @@
   "book_folders": 39,
   "glossary_files": 76,
   "glossary_published": 38,
-  "json_files_declaring_anchor": 330,
+  "json_files_declaring_anchor": 332,
   "verified_anchor_files": {
-    "count": 73,
-    "anchors_in_six_books": 305,
-    "last_checked": "2026-11-28",
+    "count": 74,
+    "anchors_in_six_books": 311,
+    "last_checked": "2026-11-30",
     "books": [
       "venus",
       "il-gatto-esperienza",
@@ -46,6 +46,6 @@
       "ai-natura-algoritmi",
       "la-singolarita-giappone"
     ],
-    "note": "Controllo manuale contro il testo del libro; non calcolato dallo script. 9 file di Venus (controllo del 14 ottobre 2026) e 55 file di sette libri controllati il 26 e 28 novembre 2026; ogni ancora ha anchor_type (direct_quote o elided_quote)."
+    "note": "Controllo manuale contro il testo del libro; non calcolato dallo script. 9 file di Venus (controllo del 14 ottobre 2026) e 65 file di otto libri controllati il 26 e 28 novembre 2026; ogni ancora ha anchor_type (direct_quote o elided_quote)."
   }
 }
