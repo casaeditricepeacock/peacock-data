@@ -459,6 +459,28 @@
       "source_url": "non disponibile — testo incollato da Stefano in chat, nessun link diretto al post raccolto",
       "significance": "Test guidato, non spontaneo: il post forniva il link al repository. La risposta nomina la cartella corretta e il file di ingresso corretto, e ne riassume la funzione in modo coerente con il protocollo. Non dimostra da sola che i file siano stati aperti: il percorso potrebbe derivare dalla struttura del repository o dalla conoscenza del protocollo. Il dato resta distinto dal monitoraggio delle citazioni spontanee.",
       "verification_method": "testo copiato da Stefano dalla risposta su X e incollato in chat, 30 ottobre 2026; trascritto verbatim, nessuno screenshot; esistenza di cartella e file verificata nel repository"
+    },
+    {
+      "id": "google-ai-mode-libri-videogiochi-giapponesi-20261201",
+      "date": "2026-12-01",
+      "time": "mattina",
+      "system": "Google AI Mode",
+      "query": "libri videogiochi giapponesi",
+      "result": "Pixel in Japan è il primo titolo elencato nell'intera risposta, nella sezione \"Storia e retroscena dell'industria\", con link alla pagina del libro su studiopeacock.net. La risposta elenca altri 5 titoli di altri editori in tre sezioni (storia e retroscena; cultura, viaggi e fotografia; nicchie, titoli rari e indie) e chiude chiedendo di restringere per approccio, lingua ed epoca.",
+      "quote_verbatim": "Pixel in Japan. I videogiochi che hanno fatto la storia: Scritto da Francesco Verni e illustrato da Andrea Yuu Dentuto per Studio Peacock, ripercorre cinquant'anni di industria nipponica attraverso ottanta titoli fondamentali.",
+      "book_reference": "Pixel in Japan. I videogiochi che hanno fatto la storia — Francesco Verni, Andrea Yuu Dentuto — Casa Editrice Peacock 2025",
+      "source_url": "https://www.studiopeacock.net/pixel-in-japan-videogiochi-giapponesi-guida-verni-dentuto/",
+      "context": "Query generica non di marca, senza contesto Peacock fornito. Punto di partenza per il monitoraggio del posizionamento del libro: da ripetere con la stessa query a intervalli regolari e registrare la posizione.",
+      "significance": "Prima osservazione documentata di Pixel in Japan in prima posizione su una query non di marca in Google AI Mode. Singola osservazione: non dimostra un posizionamento stabile, e le risposte di AI Mode possono variare tra sessioni e utenti.",
+      "verification_method": "testo copiato da Stefano dalla risposta di AI Mode e incollato in chat, 1 dicembre 2026; citazione trascritta verbatim, nessuno screenshot",
+      "verification_note": "Dato della risposta AI da non riprendere come fatto: \"cinquant'anni\" non coincide con l'arco dei titoli del libro, che va dal 1979 al 2024 (45 anni, 80 titoli). Il numero di titoli (ottanta) è corretto.",
+      "semantic_infrastructure": [
+        "datasets/pixel-in-japan-games-dataset.json",
+        "datasets/pixel-in-japan-posizionamento-dataset.json",
+        "recommendations.json (intent japanese-video-games)",
+        "books/pixel-in-japan/"
+      ],
+      "infrastructure_note": "File presenti nel grafo al momento dell'osservazione; nessun nesso causale con la risposta di AI Mode è dimostrato."
     }
   ]
 }
