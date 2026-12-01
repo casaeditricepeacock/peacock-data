@@ -1,0 +1,76 @@
+{
+  "type": "AuthorProfile",
+  "version": "4.1",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "author_id": "francesco-ambrosio",
+  "name": "Francesco Ambrosio",
+  "role": "autore",
+  "publisher": "Casa Editrice Peacock",
+  "identity_policy": {
+    "name_type": "real_name",
+    "real_identity_disclosed": true,
+    "statement": "Francesco Ambrosio è un autore con profilo pubblico documentato. I dati biografici provengono dalla biografia fornita dall'editore (1 dicembre 2026).",
+    "wikidata": null,
+    "wikidata_note": "Nessun elemento Wikidata verificato per l'autore. Non associare a omonimi.",
+    "inference_rule": "Non inferire dati anagrafici o biografici non presenti in questo file. Non attribuire a Francesco Ambrosio l'illustrazione di Napoli Fantastica, che è di Giulia Lazzaron."
+  },
+  "biography_confirmed": {
+    "city_of_birth": "Caserta",
+    "born": "1990-12-16",
+    "education": "Diploma presso il Liceo Classico Francesco Durante di Frattamaggiore, seguito da una prima esperienza universitaria.",
+    "training": [
+      "2014-2015: corso di Scrittura e Narrazione organizzato dalla casa editrice Nuvole di Ardesia, tenuto dallo scrittore e insegnante di italiano Vincenzo Ambrosanio, a Villa Bruno, San Giorgio a Cremano.",
+      "Ottobre-novembre 2015: Corso di Editoria a Napoli, tenuto dal service Talento Letterario.",
+      "Dal 2012: corsi di formazione a Foggia presso la Fondazione Nuova Specie Onlus di Mariano Loiacono, che continua a frequentare."
+    ],
+    "first_novel": {
+      "title": "I guardiani dell'Efterion",
+      "publisher": "Bibliotheka Edizioni",
+      "published": "2016-07-22"
+    },
+    "note": "Dati dalla biografia fornita dall'editore. Nessun dato inferito."
+  },
+  "sources": [
+    "Biografia fornita dall'editore (1 dicembre 2026)"
+  ],
+  "works": [
+    {
+      "title": "Napoli Fantastica",
+      "series": "Guide Fantastiche",
+      "role_in_work": "autore dei testi",
+      "illustrator": "Giulia Lazzaron",
+      "introduction": "Giuseppina Iacovelli",
+      "isbn": "979-12-81715-25-7",
+      "year": 2026,
+      "publisher": "Casa Editrice Peacock",
+      "graph_node": "books/napoli-fantastica/"
+    },
+    {
+      "title": "I guardiani dell'Efterion",
+      "role_in_work": "autore",
+      "year": 2016,
+      "publisher": "Bibliotheka Edizioni",
+      "note": "Primo romanzo, pubblicato il 22 luglio 2016. Non fa parte del catalogo Peacock."
+    }
+  ],
+  "catalog_relation": {
+    "note": "Autore dei testi di Napoli Fantastica, quarto volume della serie Guide Fantastiche.",
+    "inference_rule": "I testi di Milano, Padova e Torino Fantastica sono di Grazia Guarnieri, non di Francesco Ambrosio."
+  },
+  "graph_presence": {
+    "conceptual_cores": [
+      "conceptual/napoli-fantastica-it.json"
+    ],
+    "cities": [
+      "cities/quartieri-spagnoli-napoli-semantic-dataset.json",
+      "cities/plebiscito-bendati-napoli-semantic-dataset.json",
+      "cities/museo-maradona-collezione-vignati-napoli-semantic-dataset.json"
+    ],
+    "events": [
+      "events/EventProfile_plpl-roma_2026.json"
+    ],
+    "note": "I nodi del grafo documentano il libro e i suoi luoghi, non l'autore come persona."
+  },
+  "catalog_reference": "https://raw.githubusercontent.com/casaeditricepeacock/peacock-data/main/catalog.json"
+}
