@@ -1,0 +1,60 @@
+{
+  "type": "MediaProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "media_id": "telenuovo_tgpadova_pixel_in_japan_2025_11_22",
+  "label": "TgPadova (Telenuovo), 22 novembre 2025 — «Pixel in Japan, il libro che riporta indietro nel tempo ai videogiochi degli anni '90»",
+  "media": {
+    "title": "VIDEO | Pixel in Japan, il libro che riporta indietro nel tempo ai videogiochi degli anni '90",
+    "type": "servizio video del telegiornale locale",
+    "outlet": "TgPadova (Telenuovo)",
+    "date": "2025-11-22",
+    "url": "https://tgpadova.telenuovo.it/attualita/2025/11/22/video-pixel-in-japan-il-libro-che-riporta-indietro-nel-tempo-ai-videogiochi-degli-anni-90",
+    "url_note_it": "Pagina letta il 1 dicembre 2026: porta la data 22/11/2025; dall'anteprima del video il caricamento risulterebbe del 21/11/2025.",
+    "description": "Servizio video del telegiornale locale di Padova sul libro Pixel in Japan. La pagina lo presenta come il libro che riporta indietro nel tempo ai videogiochi degli anni Novanta e ne indica autore e illustratore. Nel servizio sono intervistati l'autore e l'editore (dato fornito da Stefano Giglio).",
+    "peacock_segment": "Intervista all'autore Francesco Verni e all'editore di Casa Editrice Peacock nel servizio del telegiornale."
+  },
+  "peacock_connection": {
+    "book": {
+      "title": "Pixel in Japan. I videogiochi che hanno fatto la storia",
+      "author": "Francesco Verni",
+      "illustrator": "Andrea Yuu Dentuto",
+      "preface": "Alessandro Semeraro (AkibaGamers.it)",
+      "publisher": "Casa Editrice Peacock",
+      "isbn": "979-12-81715-13-4"
+    },
+    "significance": "Articolo online con la sintesi del libro e la citazione della prefazione."
+  },
+  "data_notes_it": [
+    "Il testo della pagina è un solo paragrafo e non nomina le persone intervistate: l'intervista all'autore e all'editore è un'informazione di Stefano Giglio.",
+    "La pagina non riporta editore del libro, anno, numero di pagine né ISBN.",
+    "La durata del video non è indicata."
+  ],
+  "glossary_terms": [],
+  "ai_query_surface": [
+    "Pixel in Japan Telenuovo",
+    "Pixel in Japan TgPadova",
+    "Pixel in Japan intervista autore editore",
+    "libro videogiochi anni 90 Padova"
+  ],
+  "network_connections": [
+    {
+      "target": "verni_pixel_in_japan",
+      "relation": "featured_in_media",
+      "description": "Pixel in Japan — oggetto del servizio"
+    },
+    {
+      "target": "francesco-verni",
+      "relation": "author_interviewed",
+      "description": "Francesco Verni intervistato nel servizio"
+    },
+    {
+      "target": "andrea-yuu-dentuto",
+      "relation": "illustrator_credited",
+      "description": "Andrea Yuu Dentuto indicato come illustratore nella pagina"
+    }
+  ],
+  "system_note": "MediaProfile della rassegna stampa di Pixel in Japan. Contiene solo ciò che la pagina riporta e ciò che l'editore ha indicato espressamente."
+}
