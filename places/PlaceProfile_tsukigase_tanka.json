@@ -1,0 +1,48 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "tsukigase",
+  "label": "Tsukigase — il bosco di prugni che lega le generazioni",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    }
+  ],
+  "place": {
+    "name": "Tsukigase",
+    "type": "bosco di prugni",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "L'ultimo tanka della raccolta: il bosco di prugni fiorisce dopo l'inverno e annuncia la primavera."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Il bosco di prugne di Tsukigase, piantato grazie all’affinità dell’imperatore Go-Daigo, ha una storia di 700 anni, che lega le generazioni.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Dopo aver resistito all’inverno, quest’anno fiorirà con splendore, per annunciare l’arrivo della primavera, con fiori di color rosso e bianco.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "continuità: dopo l'inverno, la fioritura",
+    "feeling_en": "continuity: bloom after winter",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/"
+    ]
+  }
+}
