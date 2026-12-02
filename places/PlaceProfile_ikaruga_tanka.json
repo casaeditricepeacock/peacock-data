@@ -1,0 +1,43 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "ikaruga",
+  "label": "Ikaruga — il vento d’oriente dopo la pioggia",
+  "books": [
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Ikaruga",
+    "type": "città",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "nuova": "Dopo la pioggia un vento d'oriente porta un profumo familiare, e chi è rimasto desidera che torni a soffiare."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Dopo la pioggia, un vento d’oriente soffia sulla città di Ikaruga. Porta con sé un profumo familiare.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "memoria olfattiva: il profumo dell'assente portato dal vento",
+    "feeling_en": "olfactory memory: the absent one's scent carried by wind",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
