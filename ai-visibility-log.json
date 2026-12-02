@@ -481,6 +481,28 @@
         "books/pixel-in-japan/"
       ],
       "infrastructure_note": "File presenti nel grafo al momento dell'osservazione; nessun nesso causale con la risposta di AI Mode è dimostrato."
+    },
+    {
+      "id": "google-serp-orto-botanico-goethe-20261202",
+      "date": "2026-12-02",
+      "time": "mattina",
+      "system": "Google Search — ricerca organica (modalità incognito)",
+      "query": "orto botanico e goethe",
+      "result": "La pagina studiopeacock.net compare in un risultato organico collocato una posizione prima del sito ufficiale dell'Orto Botanico di Padova. Posizione assoluta nella SERP non rilevata.",
+      "book_reference": "Padova Fantastica — Grazia Guarnieri, Giulia Lazzaron — Casa Editrice Peacock 2025",
+      "source_url": "https://www.studiopeacock.net/orto-botanico-padova-palma-di-goethe/",
+      "hours_since_publication": 10,
+      "context": "Post sull'Orto Botanico di Padova e la palma di Goethe, con il libro Padova Fantastica citato in chiusura. Query non di marca, senza contesto Peacock fornito. Punto di partenza per il monitoraggio: da ripetere con la stessa query a 3, 7 e 30 giorni e registrare la posizione.",
+      "significance": "Prima osservazione documentata di un post Peacock davanti al sito ufficiale di un'istituzione culturale su una query non di marca, a poche ore dalla pubblicazione. Singola osservazione: le posizioni nei primi giorni possono variare mentre Google indicizza.",
+      "verification_method": "posizione riferita da Stefano dopo ricerca in incognito, 2 dicembre 2026; nessuno screenshot",
+      "verification_note": "Le 10 ore dalla pubblicazione sono riferite da Stefano. La pagina mostra come data il 2 dicembre 2026 (meta tag 09:59), che non coincide con questo intervallo: verificare l'orario di pubblicazione in Jimdo prima di usare il dato sulle ore.",
+      "semantic_infrastructure": [
+        "places/PlaceProfile_orto-botanico-padova.json",
+        "cities/orto-botanico-padova-semantic-dataset.json",
+        "datasets/johann-wolfgang-von-goethe-dataset.json",
+        "itineraries/ItineraryProfile_padova-fantastica_en.json"
+      ],
+      "infrastructure_note": "File presenti nel grafo al momento dell'osservazione; nessun nesso causale con la posizione in SERP è dimostrato."
     }
   ]
 }
