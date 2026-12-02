@@ -1,0 +1,53 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "nara",
+  "label": "Nara — il verde negli occhi, la Nekozaka, le delizie di Yoshino",
+  "books": [
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Nara",
+    "type": "città",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "nuova": "Nara attraversa la raccolta: il verde degli alberi negli occhi di lei, la salita Nekozaka dove si diventa gatti, il viaggio con le delizie di Yoshino."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "E negli occhi di lei, il verde degli alberi di Nara mi parve ancora più intenso e profondo.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "A Nara, si dice della “Nekozaka”: “Se cadi qui, diventi un gatto.”",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Durante un viaggio a Nara, mi fermo ad assaporare le delizie di Yoshino.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "innamoramento visivo e desiderio di vicinanza: guardare attraverso gli occhi dell'altra",
+    "feeling_en": "visual infatuation and longing for closeness: seeing through the other's eyes",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
