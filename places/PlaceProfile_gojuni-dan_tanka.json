@@ -1,0 +1,43 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "gojuni_dan",
+  "label": "Collina Gojūni-dan — il paesaggio dell’infanzia",
+  "books": [
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Collina Gojūni-dan",
+    "type": "collina",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "nuova": "Dalla collina il poeta guarda l'infanzia; il ricordo ha sapore dolceamaro e lo stesso vento."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Dalla collina chiamata “Gojūni-dan” guardo il paesaggio della mia infanzia. I ricordi hanno un sapore dolceamaro, e mi sembra che soffi ancora lo stesso vento.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "dolceamaro: il ricordo che ha sapore e vento",
+    "feeling_en": "bittersweet: memory with taste and wind",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
