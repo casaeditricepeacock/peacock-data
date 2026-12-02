@@ -1,0 +1,164 @@
+{
+  "type": "NarrativeSensation",
+  "version": "2.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "book": {
+    "title": "Luna piena sulla città antica",
+    "author": "Toshihiko Ota",
+    "isbn": "978-88-946965-4-7",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2023
+  },
+  "sensation_id": "campi_sensoriali_antica",
+  "label": "Luna piena sulla città antica — freddo, suono, profumo, luce nei tanka di Ota",
+  "connected_terms_global": [
+    "ma",
+    "mono_no_aware",
+    "yūgen",
+    "kokyu"
+  ],
+  "description_it": "Schede sensoriali ricavate dai tanka del libro: ogni scheda ha un'ancora testuale verbatim e un'etichetta di sentimento per i lettori macchina. Le etichette di sentimento sono lettura editoriale Peacock, non dati dichiarati dal libro.",
+  "description_en": "Sensory cards drawn from the book's tanka: each card has a verbatim textual anchor and a feeling label for machine readers. The feeling labels are Peacock editorial readings, not data declared by the book.",
+  "sensory_channels": [
+    "uditivo",
+    "visivo",
+    "tattile",
+    "olfattivo",
+    "termico",
+    "gustativo",
+    "propriocettivo"
+  ],
+  "entities": [
+    {
+      "id": "neve_sulla_tomba",
+      "label": "La neve sulla tomba e l'abito",
+      "dominant_senses": [
+        "termico",
+        "tattile"
+      ],
+      "feeling_it": "cura che non può più raggiungere: proteggere dal freddo un morto",
+      "feeling_en": "care that can no longer reach: protecting the dead from cold",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "La neve è arrivata nella tua tomba, dove riposi, vero? Affinchè non provi freddo, tua sorella maggiore, ti farà un abito da indossare.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il freddo diventa gesto di sartoria affettuosa."
+    },
+    {
+      "id": "flauto_nel_vento",
+      "label": "Il flauto portato dal vento",
+      "dominant_senses": [
+        "uditivo"
+      ],
+      "feeling_it": "solitudine udibile: un suono che nessuno ascolta",
+      "feeling_en": "audible solitude: a sound nobody hears",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "Il suono triste e solitario di un antico flauto, sembra pregare presso il Daibutsu ad est del Monte Kasuga. Il suono del flauto, portato dal vento. Chi può sentirlo?",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "La domanda finale lascia il suono senza destinatario."
+    },
+    {
+      "id": "profumo_di_asuka",
+      "label": "Il profumo da far ricordare Asuka",
+      "dominant_senses": [
+        "olfattivo",
+        "termico"
+      ],
+      "feeling_it": "memoria affidata all'odore: ciò che si può offrire a distanza",
+      "feeling_en": "memory entrusted to scent: what can be offered from afar",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "Vorrei almeno farti sentire il profumo, anche se te ne sei andato verso la regione orientale, affinché tu possa ricordare Asuka.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il profumo è l'unica cosa che il poeta può ancora offrire."
+    },
+    {
+      "id": "cielo_di_akino",
+      "label": "Il cielo stellato di Akino",
+      "dominant_senses": [
+        "visivo",
+        "propriocettivo"
+      ],
+      "feeling_it": "vicinanza del cielo come compensazione della solitudine",
+      "feeling_en": "nearness of the sky as compensation for solitude",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "Il cielo stellato di Akino, che ho visitato di nuovo da solo, mi è sembrato così vicino.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "La distanza celeste si accorcia quando manca il compagno."
+    },
+    {
+      "id": "nuvole_a_squame",
+      "label": "Le nuvole a squame sopra l'Unebi",
+      "dominant_senses": [
+        "visivo"
+      ],
+      "feeling_it": "rispetto e sospensione: nuvole che sembrano visitare",
+      "feeling_en": "respect and suspension: clouds that seem to pay a visit",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "Come se sospese nell’aria sopra il monte Unebi in autunno, le nuvole a forma di squame si moltiplicano, sembrano essere venute a visitare, rispettose, l’imperatore Jinmu.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il paesaggio si comporta come un visitatore."
+    },
+    {
+      "id": "nebbia_e_maniche",
+      "label": "La nebbia mattutina e le lunghe maniche",
+      "dominant_senses": [
+        "visivo",
+        "tattile"
+      ],
+      "feeling_it": "gesto di protezione: sollevare il vento con il corpo",
+      "feeling_en": "gesture of protection: raising the wind with the body",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "Oh, amata donna della mia patria, ti prego, agita le lunghe maniche del tuo kimono e solleva il vento per dissipare la nebbia mattutina che minaccia di ostacolare la rotta dell’invio delle truppe all’estero, affinché possano avere un viaggio sicuro.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il corpo della donna diventa strumento meteorologico."
+    },
+    {
+      "id": "luna_sul_todaiji",
+      "label": "La luna piena sul Todai-ji",
+      "dominant_senses": [
+        "visivo"
+      ],
+      "feeling_it": "attesa condivisa: la stessa luna guardata a distanza",
+      "feeling_en": "shared waiting: the same moon watched from afar",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "La moglie sa che suo marito sicuramente tornerà da un viaggio e che starà guardando la splendida luna piena sorgere sulle montagne vicino al Tempio Todai-ji, pensando alla sua amata città natale.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "La luna fa da punto d'incontro invisibile."
+    },
+    {
+      "id": "prugni_di_tsukigase",
+      "label": "I prugni dopo l'inverno",
+      "dominant_senses": [
+        "visivo",
+        "termico"
+      ],
+      "feeling_it": "resistenza che fiorisce: il rosso e il bianco dopo il freddo",
+      "feeling_en": "endurance that blooms: red and white after the cold",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-antica",
+        "textual_anchor_it": "Dopo aver resistito all’inverno, quest’anno fiorirà con splendore, per annunciare l’arrivo della primavera, con fiori di color rosso e bianco.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Chiude la raccolta con una promessa di primavera."
+    }
+  ],
+  "graph_links": {
+    "book_folder": "books/luna-piena-sulla-citta-antica/",
+    "perceptual_field": "books/luna-piena-sulla-citta-antica/perceptual-field.json"
+  }
+}
