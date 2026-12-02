@@ -1,0 +1,64 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "yamato",
+  "label": "Yamato — il territorio dei tanka di Ota e di Shogoro",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    },
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Yamato",
+    "name_ja": "大和",
+    "type": "territorio storico",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "Nei tanka di Ota Yamato è la terra natale a cui l'anima ritorna (Yamato Takeru) e il paese la cui storia sconosciuta si ritrova nelle tracce di pilastri.",
+    "nuova": "Nella raccolta di Shogoro è la via che si cammina da anziani e il titolo della mappa storica a p. 61."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "La sua anima defunta si è trasformata in un cigno ed è tornata a danzare nella amata terra natale di Yamato.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Non c’erano tradizioni tramandate né registri scritti,ma mentre cercavo le tracce delle antiche attività, ho scoperto una misteriosa civiltà, delle tracce di numerosi pilastri e ho potuto conoscere la storia sconosciuta di Yamato e la vita degli antichi abitanti.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Le si scopre nei gesti quotidiani, camminando per la via di Yamato, sono verità che si rivelano solo col tempo.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "appartenenza e ritorno: il luogo a cui si torna dopo la morte e dopo la lontananza",
+    "feeling_en": "belonging and return: the place one comes back to after death and after distance",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/",
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  },
+  "map_note": "La raccolta di Shogoro include a p. 61 una mappa storica a piena pagina (osservabile nel libro)."
+}
