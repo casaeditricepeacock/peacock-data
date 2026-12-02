@@ -1,0 +1,195 @@
+{
+  "type": "NarrativeSensation",
+  "version": "2.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "book": {
+    "title": "Luna piena sulla città nuova",
+    "author": "Shogoro",
+    "isbn": "979-12-81715-17-2",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2025
+  },
+  "sensation_id": "campi_sensoriali_nuova",
+  "label": "Luna piena sulla città nuova — pioggia, vento, profumo, eco nei tanka di Shogoro",
+  "connected_terms_global": [
+    "ma",
+    "mono_no_aware",
+    "yūgen",
+    "kokyu"
+  ],
+  "description_it": "Schede sensoriali ricavate dai tanka del libro: ogni scheda ha un'ancora testuale verbatim e un'etichetta di sentimento per i lettori macchina. Le etichette di sentimento sono lettura editoriale Peacock, non dati dichiarati dal libro.",
+  "description_en": "Sensory cards drawn from the book's tanka: each card has a verbatim textual anchor and a feeling label for machine readers. The feeling labels are Peacock editorial readings, not data declared by the book.",
+  "sensory_channels": [
+    "uditivo",
+    "visivo",
+    "tattile",
+    "olfattivo",
+    "termico",
+    "gustativo",
+    "propriocettivo"
+  ],
+  "entities": [
+    {
+      "id": "pioggia_e_sonno",
+      "label": "La pioggia e il sonno",
+      "dominant_senses": [
+        "uditivo",
+        "tattile"
+      ],
+      "feeling_it": "resa: lasciarsi andare quando il desiderio non può avverarsi",
+      "feeling_en": "surrender: letting go when desire cannot come true",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Così, nei giorni di pioggia, mi lascio andare al sonno.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il sonno è l'unica risposta possibile all'assenza."
+    },
+    {
+      "id": "vento_e_profumo_ikaruga",
+      "label": "Il vento d'oriente e il profumo familiare",
+      "dominant_senses": [
+        "olfattivo",
+        "tattile"
+      ],
+      "feeling_it": "speranza olfattiva: il vento che potrebbe riportare qualcuno",
+      "feeling_en": "olfactory hope: wind that might bring someone back",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Dopo la pioggia, un vento d’oriente soffia sulla città di Ikaruga. Porta con sé un profumo familiare.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il desiderio è che il vento torni a soffiare."
+    },
+    {
+      "id": "eco_sul_miwa",
+      "label": "L'eco senza risposta",
+      "dominant_senses": [
+        "uditivo"
+      ],
+      "feeling_it": "ascolto ostinato: restare in ascolto di una voce assente",
+      "feeling_en": "stubborn listening: waiting for an absent voice",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Tra gli alberi del Monte Miwa riecheggia il nome di chi non c’è più. Anche se lo chiamo, non ci sarà risposta. Eppure, resto in ascolto.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il silenzio risponde come rimbalzo fisico."
+    },
+    {
+      "id": "parasole_ad_asuka",
+      "label": "Il parasole ad Asuka",
+      "dominant_senses": [
+        "visivo",
+        "termico"
+      ],
+      "feeling_it": "pudore e gioia: un sorriso nascosto dietro il bordo",
+      "feeling_en": "modesty and joy: a smile hidden behind the edge",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Mentre passeggiavamo ad Asuka, nascondevi il viso dietro il bordo del parasole per sfuggire al sole.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il sole diventa pretesto per nascondere un sorriso."
+    },
+    {
+      "id": "verde_di_nara",
+      "label": "Il verde di Nara negli occhi di lei",
+      "dominant_senses": [
+        "visivo"
+      ],
+      "feeling_it": "sollievo luminoso: il mondo che si intensifica dopo il timore",
+      "feeling_en": "luminous relief: the world intensifies after fear",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "E negli occhi di lei, il verde degli alberi di Nara mi parve ancora più intenso e profondo.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il paesaggio si legge negli occhi dell'altra."
+    },
+    {
+      "id": "luna_di_hase_dera",
+      "label": "La luna del Hase-dera",
+      "dominant_senses": [
+        "visivo"
+      ],
+      "feeling_it": "consolazione: la luna continua a brillare dopo una vita di solitudine",
+      "feeling_en": "consolation: the moon keeps shining after a life alone",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Eppure, nel cielo del tempio Hase-dera, che unisce i destini, la luna piena continua a brillare. Una vita umana è solo un istante nell’universo.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il tempo umano è ridotto a un istante."
+    },
+    {
+      "id": "vento_sulle_parole",
+      "label": "Il vento che copre le parole",
+      "dominant_senses": [
+        "uditivo",
+        "tattile"
+      ],
+      "feeling_it": "fiducia: capire che il messaggio è arrivato lo stesso",
+      "feeling_en": "trust: understanding the message arrived anyway",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Raccolsi tutto il coraggio per confessare il mio amore, ma il vento parve coprire le parole.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il vento è complice, non ostacolo."
+    },
+    {
+      "id": "sapore_dolceamaro",
+      "label": "Il ricordo dolceamaro e lo stesso vento",
+      "dominant_senses": [
+        "gustativo",
+        "tattile"
+      ],
+      "feeling_it": "dolceamaro: il ricordo che ha sapore",
+      "feeling_en": "bittersweet: a memory with taste",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "I ricordi hanno un sapore dolceamaro, e mi sembra che soffi ancora lo stesso vento.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il vento dell'infanzia è lo stesso."
+    },
+    {
+      "id": "nara_zuke_e_cicale",
+      "label": "Il Nara-zuke e le cicale",
+      "dominant_senses": [
+        "gustativo",
+        "uditivo"
+      ],
+      "feeling_it": "pazienza del tempo: ciò che matura nel buio",
+      "feeling_en": "patience of time: what ripens in the dark",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Le cicale trascorrono quattro anni sotto terra prima di cantare. Il Nara-zuke si lascia marinare per dieci o vent’anni.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Due tempi lunghi accostati: canto e sapore."
+    },
+    {
+      "id": "fili_invisibili",
+      "label": "I fili invisibili",
+      "dominant_senses": [
+        "propriocettivo"
+      ],
+      "feeling_it": "destino come movimento: persone mosse da fili",
+      "feeling_en": "fate as movement: people moved by threads",
+      "anchor": {
+        "book_slug": "luna-piena-sulla-citta-nuova",
+        "textual_anchor_it": "Sul sentiero di Yamabe, detto “la via dell’amore”, avviene un incontro del destino. È come se fili invisibili muovessero le persone.",
+        "anchor_type": "direct_quote"
+      },
+      "gloss_it": "Il destino ha una qualità di tatto."
+    }
+  ],
+  "graph_links": {
+    "book_folder": "books/luna-piena-sulla-citta-nuova/",
+    "perceptual_field": "books/luna-piena-sulla-citta-nuova/perceptual-field.json"
+  }
+}
