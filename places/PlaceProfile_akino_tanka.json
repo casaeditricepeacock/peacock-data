@@ -1,0 +1,43 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "akino",
+  "label": "Akino — il cielo stellato che sembra vicino",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    }
+  ],
+  "place": {
+    "name": "Akino",
+    "type": "località",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "Nella regione di Akino, nell'attuale città di Uda, il poeta torna da solo e vede il cielo stellato vicinissimo."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Il cielo stellato di Akino, che ho visitato di nuovo da solo, mi è sembrato così vicino.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "nostalgia di compagnia: il ritorno solitario in un luogo condiviso",
+    "feeling_en": "longing for company: a solitary return to a shared place",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/"
+    ]
+  }
+}
