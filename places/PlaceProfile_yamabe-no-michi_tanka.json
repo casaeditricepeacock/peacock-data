@@ -1,0 +1,43 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "yamabe_no_michi",
+  "label": "Sentiero di Yamabe — la via dell’amore",
+  "books": [
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Sentiero di Yamabe",
+    "type": "sentiero",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "nuova": "Il sentiero è detto «la via dell'amore»: un incontro del destino e fili invisibili che muovono le persone."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Sul sentiero di Yamabe, detto “la via dell’amore”, avviene un incontro del destino. È come se fili invisibili muovessero le persone.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "destino come gesto del corpo: camminare e incontrare",
+    "feeling_en": "fate as bodily gesture: walking and meeting",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
