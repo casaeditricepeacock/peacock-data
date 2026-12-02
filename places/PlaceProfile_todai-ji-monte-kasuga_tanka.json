@@ -1,0 +1,49 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "todai_ji_monte_kasuga",
+  "label": "Todai-ji e Monte Kasuga — flauto nel vento e luna piena",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    }
+  ],
+  "place": {
+    "name": "Tempio Todai-ji e Monte Kasuga",
+    "name_ja": "御蓋山",
+    "type": "tempio e monte",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "Due tanka di Ota: il suono di un antico flauto presso il Daibutsu a est del Monte Kasuga, e la luna piena sulle montagne vicino al Todai-ji. Il tanka calligrafico con titolo 御蓋山 (Mikasayama) è nello stesso gruppo di pagine; il libro non dichiara l'identità tra Mikasayama e Monte Kasuga."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Il suono triste e solitario di un antico flauto, sembra pregare presso il Daibutsu ad est del Monte Kasuga. Il suono del flauto, portato dal vento. Chi può sentirlo?",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "La moglie sa che suo marito sicuramente tornerà da un viaggio e che starà guardando la splendida luna piena sorgere sulle montagne vicino al Tempio Todai-ji, pensando alla sua amata città natale.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "attesa condivisa a distanza: la stessa luna guardata da due persone separate",
+    "feeling_en": "shared waiting at a distance: one moon watched by two separated people",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/"
+    ]
+  }
+}
