@@ -1,0 +1,58 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "monte_miwa",
+  "label": "Monte Miwa — viaggio sacro in Ota, eco del nome in Shogoro",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    },
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Monte Miwa",
+    "type": "monte",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "Nel tanka di Ota il Monte Miwa è il luogo dove risiede la persona a cui si chiede di unirsi al viaggio sacro verso Ise.",
+    "nuova": "In Shogoro il monte restituisce solo l'eco del nome di chi non c'è più."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Ti prego, unisciti a noi dal Monte Miwa, dove attualmente risiedi, nel viaggio sacro verso la terra di Ise.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Tra gli alberi del Monte Miwa riecheggia il nome di chi non c’è più. Anche se lo chiamo, non ci sarà risposta. Eppure, resto in ascolto.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "invito e assenza: lo stesso monte chiama in Ota e non risponde in Shogoro",
+    "feeling_en": "invitation and absence: the same mountain calls in Ota and does not answer in Shogoro",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/",
+      "books/luna-piena-sulla-citta-nuova/"
+    ],
+    "field": "books/luna-piena-sulla-citta-nuova/perceptual-field.json (campo_lutto_attivo)"
+  }
+}
