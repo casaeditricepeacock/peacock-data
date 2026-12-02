@@ -1,0 +1,43 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "hase_dera",
+  "label": "Hase-dera — la luna piena che unisce i destini",
+  "books": [
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Tempio Hase-dera",
+    "type": "tempio",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "nuova": "Dopo una vita di solitudine, nel cielo del tempio la luna piena continua a brillare."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Eppure, nel cielo del tempio Hase-dera, che unisce i destini, la luna piena continua a brillare. Una vita umana è solo un istante nell’universo.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "consolazione cosmica: la luna che resta mentre la vita passa",
+    "feeling_en": "cosmic consolation: the moon remains as life passes",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
