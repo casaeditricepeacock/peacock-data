@@ -1,0 +1,43 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "ise",
+  "label": "Ise — la meta finale del viaggio sacro",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    }
+  ],
+  "place": {
+    "name": "Ise",
+    "type": "luogo sacro",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "Meta scelta dopo aver cercato più volte il luogo sacro di residenza della Dea Amaterasu."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Abbiamo cercato per diverse volte il luogo sacro di residenza della Dea suprema Amaterasu – ōmikami e finalmente abbiamo scelto Ise come meta finale.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "ricerca e approdo: la meta trovata dopo molti tentativi",
+    "feeling_en": "searching and arrival: the destination found after many attempts",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/"
+    ]
+  }
+}
