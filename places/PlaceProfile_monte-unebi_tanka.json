@@ -1,0 +1,57 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "monte_unebi",
+  "label": "Monte Unebi — nuvole d’autunno e crepuscolo",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    },
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Monte Unebi",
+    "type": "monte",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "In Ota le nuvole a forma di squame sopra il monte sembrano visitare l'imperatore Jinmu.",
+    "nuova": "In Shogoro Unebi è il luogo dove il crepuscolo non è una fine ma l'attesa di un nuovo mattino."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Come se sospese nell’aria sopra il monte Unebi in autunno, le nuvole a forma di squame si moltiplicano, sembrano essere venute a visitare, rispettose, l’imperatore Jinmu.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Eppure, a Unebi, il crepuscolo non è una fine, ma l’attesa di un nuovo mattino.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "sospensione e rinascita: il cielo che attende",
+    "feeling_en": "suspension and rebirth: the sky that waits",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/",
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
