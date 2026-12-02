@@ -1,0 +1,62 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "asuka",
+  "label": "Asuka — il vecchio villaggio, il fiume, la passeggiata",
+  "books": [
+    {
+      "title": "Luna piena sulla città antica",
+      "author": "Toshihiko Ota",
+      "isbn": "978-88-946965-4-7",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2023
+    },
+    {
+      "title": "Luna piena sulla città nuova",
+      "author": "Shogoro",
+      "isbn": "979-12-81715-17-2",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Asuka",
+    "type": "villaggio e fiume",
+    "note": "I dati sono quelli riportati dai libri. Le identificazioni geografiche oltre il testo del libro non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "antica": "Ota nomina il fiume Asukagawa e il vecchio villaggio di Asuka sotto la prima neve.",
+    "nuova": "Shogoro ricorda una passeggiata ad Asuka sotto il sole."
+  },
+  "anchors": [
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "Sulla riva del fiume Asukagawa, nel mio paese natale, da un cesto portato da una giovane ragazza, sboccia un piccolo fiore portato dal fresco vento.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-antica",
+      "textual_anchor_it": "E’ arrivata la prima neve nel vecchio villaggio di Asuka, ormai trascurato.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "luna-piena-sulla-citta-nuova",
+      "textual_anchor_it": "Mentre passeggiavamo ad Asuka, nascondevi il viso dietro il bordo del parasole per sfuggire al sole.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "tenerezza e trascuratezza: il luogo dove la memoria fiorisce o si copre di neve",
+    "feeling_en": "tenderness and neglect: the place where memory blooms or is covered by snow",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/luna-piena-sulla-citta-antica/",
+      "books/luna-piena-sulla-citta-nuova/"
+    ]
+  }
+}
