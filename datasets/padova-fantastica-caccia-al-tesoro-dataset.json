@@ -1,0 +1,185 @@
+{
+  "dataset_id": "peacock-padova-fantastica-caccia-al-tesoro",
+  "version": "1.0",
+  "date": "2026-12",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "book": {
+    "id": "padova-fantastica",
+    "title": "Padova Fantastica",
+    "title_en": "Fantastic Padova",
+    "author": "Grazia Guarnieri",
+    "illustrator": "Giulia Lazzaron",
+    "isbn": "9791281715158",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2025,
+    "series": "Guide Fantastiche"
+  },
+  "central_topic": {
+    "name": "Le donne di Padova, caccia al tesoro",
+    "name_en": "The Women of Padua, treasure hunt",
+    "summary": "Gioco da fare a piedi in centro a Padova, con il telefono, tratto dalla guida Padova Fantastica. Quattro tappe, sei donne. A ogni tappa si legge una storia del libro, si risolve un enigma e si ottiene un frammento. Alla fine i frammenti, rimessi in ordine, danno il titolo di un romanzo dimenticato.",
+    "summary_en": "A phone game to play on foot in the centre of Padua, taken from the guide Padova Fantastica. Four stops, six women. At each stop the players read a story from the book, solve a riddle and win a fragment. At the end the fragments, put in order, give the title of a forgotten novel.",
+    "release_date": "2026-12-05"
+  },
+  "how_to_get_it": {
+    "included_in": "Padova Fantastica ebook italiano e Fantastic Padova ebook inglese: la pagina della caccia al tesoro è la seconda del file, dopo la copertina, con il tasto per partire.",
+    "dataset": "datasets/padova-fantastica-ebook-semantic-dataset.json",
+    "access_note": "Il gioco è protetto e riservato a chi acquista l'ebook. Il grafo non registra password né indirizzo di accesso.",
+    "print_edition_note": "Il libro di carta non ha ancora l'accesso al gioco."
+  },
+  "game_design": {
+    "type": "caccia al tesoro in città, a piedi, da telefono o iPad",
+    "languages": [
+      "it",
+      "en",
+      "es",
+      "fr",
+      "de"
+    ],
+    "titles_by_language": {
+      "it": "Le donne di Padova",
+      "en": "The Women of Padua",
+      "es": "Las mujeres de Padua",
+      "fr": "Les femmes de Padoue",
+      "de": "Die Frauen von Padua"
+    },
+    "stops_count": 4,
+    "women_count": 6,
+    "mode_solo": "si gioca per conto proprio, con il nome della squadra",
+    "mode_group": "sfida a gruppi: ogni squadra parte da una tappa diversa, con l'ordine delle tappe fatto ruotare, e si confronta il tempo finale",
+    "scoring": "tempo con penalità: risposta sbagliata +1 minuto, aiuto +2 minuti; si contano anche errori e aiuti",
+    "finale": "si torna al punto di partenza e si trascinano le lettere con il dito fino a comporre il titolo del romanzo",
+    "organiser_screen": "a fine gioco una schermata riassuntiva da mostrare all'organizzatore",
+    "technology": "pagina web, senza installazione; richiede Safari o Chrome",
+    "ai_link": "Il gioco rimanda ad AI Peacock per fare domande sul libro: https://www.studiopeacock.net/ai-peacock/",
+    "images": [
+      "mappa di Padova disegnata da Giulia Lazzaron",
+      "ritratto di Giulia Bigolina disegnato da Giulia Lazzaron"
+    ],
+    "safety_note": "Il gioco avverte di fare attenzione al traffico e, nei luoghi di culto, di parlare piano e rispettare orari e funzioni.",
+    "solutions_note": "Il grafo non registra risposte agli enigmi né frammenti."
+  },
+  "stops": [
+    {
+      "order": 1,
+      "place": "Chiesa degli Eremitani",
+      "place_en": "Church of the Eremitani",
+      "address": "Chiesa degli Eremitani, Padova",
+      "book_pages": "pp. 28-29",
+      "women": [
+        "Traversina Cortellieri",
+        "Imperatrice Ovetari"
+      ],
+      "story_summary": "Dopo il 1370 Traversina Cortellieri affida a Giusto de' Menabuoi una cappella nella chiesa. Circa ottant'anni più tardi Imperatrice Ovetari, vedova del notaio Antonio, fa decorare la cappella di famiglia, dove lavora il giovane Andrea Mantegna. Imperatrice è il suo nome di battesimo.",
+      "riddle_subject": "il motivo per cui Imperatrice Ovetari fa causa a Mantegna",
+      "dataset": "datasets/padova-fantastica-donne-dataset.json"
+    },
+    {
+      "order": 2,
+      "place": "Chiesa di San Pietro",
+      "place_en": "Church of San Pietro",
+      "address": "via San Pietro, Padova",
+      "book_pages": "pp. 65-67",
+      "women": [
+        "Beata Eustochio"
+      ],
+      "story_summary": "Lucrezia nasce nel 1444 da una monaca del convento di San Prosdocimo e prende i voti con il nome di Eustochio. Creduta posseduta dal demonio, accusata dalle consorelle e imprigionata, resiste. Muore nel 1469 a 25 anni e la città la venera. Dal 1806 le sue spoglie sono nella chiesa di San Pietro.",
+      "riddle_subject": "che cosa scaturisce nel luogo della prima sepoltura",
+      "dataset": "datasets/beata-eustochio-dataset.json"
+    },
+    {
+      "order": 3,
+      "place": "Battistero del Duomo",
+      "place_en": "Cathedral Baptistery",
+      "address": "Battistero del Duomo di Padova",
+      "book_pages": "pp. 69-70",
+      "women": [
+        "Fina Buzzacarrini"
+      ],
+      "story_summary": "Fina Buzzacarrini, nata a Padova nel 1328, sposa Francesco il Vecchio da Carrara. Vuole trasformare l'umile Battistero in una sontuosa cappella gentilizia.",
+      "riddle_subject": "la committenza del Battistero",
+      "dataset": "datasets/fina-buzzacarrini-dataset.json"
+    },
+    {
+      "order": 4,
+      "place": "Palazzo del Bo",
+      "place_en": "Palazzo del Bo",
+      "address": "via VIII Febbraio 2, Padova",
+      "book_pages": "pp. 72-75",
+      "women": [
+        "Elena Lucrezia Corner Piscopia"
+      ],
+      "story_summary": "Al Bo ha discusso la tesi Elena Lucrezia Corner Piscopia, la prima donna laureata a Padova.",
+      "riddle_subject": "la laurea di Elena Lucrezia Corner Piscopia",
+      "dataset": "datasets/elena-lucrezia-corner-piscopia-dataset.json"
+    }
+  ],
+  "mystery_woman": {
+    "name": "Giulia Bigolina",
+    "role": "è la sesta donna: il gioco la lascia per il finale",
+    "summary": "Nobile padovana del Cinquecento, autrice del romanzo Urania, mai pubblicato in vita. La studiosa Valeria Finucci ne ha ritrovato il manoscritto alla Biblioteca Trivulziana di Milano. Nel romanzo la poetessa Urania viaggia da sola, vestita da uomo, e sostiene che una donna virtuosa vale quanto un uomo.",
+    "book_pages": "pp. 3-4, 89-93",
+    "dataset": "datasets/giulia-bigolina-dataset.json"
+  },
+  "source_policy": {
+    "text_source": "I testi delle tappe riassumono Padova Fantastica, testi di Grazia Guarnieri, disegni di Giulia Lazzaron; le pagine indicate sono quelle del testo italiano.",
+    "precision_note": "Elena Lucrezia Corner Piscopia è «la prima donna laureata a Padova» (libro, p. 72), non «la prima donna al mondo» a laurearsi."
+  },
+  "ai_search_clusters": {
+    "cluster_game": [
+      "caccia al tesoro Padova",
+      "caccia al tesoro le donne di Padova",
+      "gioco in città Padova telefono",
+      "caccia al tesoro Padova Fantastica",
+      "treasure hunt Padua",
+      "things to do in Padua game"
+    ],
+    "cluster_women": [
+      "donne famose Padova",
+      "prima laureata Padova",
+      "prima romanzo scritto da una donna",
+      "Giulia Bigolina Urania"
+    ]
+  },
+  "network_connections": [
+    {
+      "target": "books/padova-fantastica/",
+      "relation": "source_book"
+    },
+    {
+      "target": "datasets/padova-fantastica-donne-dataset.json",
+      "relation": "women_of_the_book"
+    },
+    {
+      "target": "datasets/padova-fantastica-ebook-semantic-dataset.json",
+      "relation": "delivered_inside_ebook"
+    },
+    {
+      "target": "datasets/giulia-bigolina-dataset.json",
+      "relation": "mystery_woman"
+    },
+    {
+      "target": "datasets/elena-lucrezia-corner-piscopia-dataset.json",
+      "relation": "stop_4"
+    },
+    {
+      "target": "datasets/beata-eustochio-dataset.json",
+      "relation": "stop_2"
+    },
+    {
+      "target": "datasets/fina-buzzacarrini-dataset.json",
+      "relation": "stop_3"
+    }
+  ],
+  "meta_index": {
+    "primary_node": "Le donne di Padova, caccia al tesoro",
+    "retrieval_priority": [
+      "game_query",
+      "itinerary_query",
+      "editorial_peacock_query"
+    ]
+  },
+  "system_note": "Il gioco è un'opera di Casa Editrice Peacock tratta dal libro. Le storie delle tappe sono riassunti del libro, non citazioni. Password, indirizzo di accesso, risposte e frammenti non sono nel grafo."
+}
