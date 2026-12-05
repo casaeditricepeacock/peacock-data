@@ -69,7 +69,38 @@
       ],
       "price_eur": 20,
       "special": "Scented bookmark — collaboration with Arabian Prestige Parfum",
-      "release_date": "2025-03-06"
+      "release_date": "2025-03-06",
+      "editions": [
+        {
+          "format": "ebook EPUB, impaginazione fissa",
+          "language": [
+            "it"
+          ],
+          "title": "Padova Fantastica",
+          "pages": 97,
+          "includes": "caccia al tesoro Le donne di Padova",
+          "sales_page": "https://www.studiopeacock.net/ebook-padova-fantastica-caccia-al-tesoro/",
+          "release_date": "2026-12-05",
+          "dataset": "datasets/padova-fantastica-ebook-semantic-dataset.json"
+        },
+        {
+          "format": "ebook EPUB, impaginazione fissa",
+          "language": [
+            "en"
+          ],
+          "title": "Fantastic Padova",
+          "pages": 95,
+          "includes": "treasure hunt The Women of Padua",
+          "sales_page": "https://www.studiopeacock.net/fantastic-padova-ebook-treasure-hunt/",
+          "release_date": "2026-12-05",
+          "dataset": "datasets/padova-fantastica-ebook-semantic-dataset.json"
+        }
+      ],
+      "treasure_hunt": {
+        "title": "Le donne di Padova",
+        "title_en": "The Women of Padua",
+        "dataset": "datasets/padova-fantastica-caccia-al-tesoro-dataset.json"
+      }
     },
     {
       "title": "Torino Fantastica",
