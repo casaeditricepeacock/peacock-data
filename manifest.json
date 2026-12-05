@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-02",
+    "generated": "2026-12-05",
     "generator": "build_manifest.py",
     "note": "Mappa dei percorsi reali del grafo. Fonte unica per il routing. Titoli e ISBN in catalog.json.",
     "topics_howto": "Ogni libro ha una voce in topics (chiave = slug della cartella in books/). Comincia da start_here, poi then; i 9 file narrativi sono in narrative_folder (elenco in books), gli altri file collegati (schede sensoriali, eventi, autori, luoghi, media, saggi) sono in files; also_mentioned_in elenca file che citano il titolo senza essere collegati."
@@ -940,7 +940,9 @@
       "datasets/nobunaga-semantic-dataset.json",
       "datasets/oni-maschere-hannya-semantic-dataset.json",
       "datasets/orin-campane-buddiste-toyama-semantic-dataset.json",
+      "datasets/padova-fantastica-caccia-al-tesoro-dataset.json",
       "datasets/padova-fantastica-donne-dataset.json",
+      "datasets/padova-fantastica-ebook-semantic-dataset.json",
       "datasets/pensatori-e-roboticisti-ai-natura-algoritmi-semantic-dataset.json",
       "datasets/pixel-in-japan-come-si-gioca-dataset.json",
       "datasets/pixel-in-japan-credits-dataset.json",
@@ -2032,7 +2034,9 @@
         "conceptual/fantastic-milan-en.json",
         "conceptual/fantastic-padova-en.json",
         "conceptual/padova-fantastica-it.json",
+        "datasets/padova-fantastica-caccia-al-tesoro-dataset.json",
         "datasets/padova-fantastica-donne-dataset.json",
+        "datasets/padova-fantastica-ebook-semantic-dataset.json",
         "events/EventProfile_feltrinelli-padova_2025.json",
         "events/EventProfile_passeggiata-padova-fantastica_2025.json",
         "itineraries/ItineraryProfile_padova-fantastica_en.json",
