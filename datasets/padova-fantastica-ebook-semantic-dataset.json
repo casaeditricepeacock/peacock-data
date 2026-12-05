@@ -1,0 +1,184 @@
+{
+  "dataset_id": "peacock-padova-fantastica-ebook",
+  "version": "1.0",
+  "date": "2026-12",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "book": {
+    "id": "padova-fantastica",
+    "title": "Padova Fantastica",
+    "title_en": "Fantastic Padova",
+    "author": "Grazia Guarnieri",
+    "illustrator": "Giulia Lazzaron",
+    "isbn": "9791281715158",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2025,
+    "series": "Guide Fantastiche"
+  },
+  "central_concept": {
+    "name": "Padova Fantastica in ebook, con la caccia al tesoro",
+    "summary": "Dal 5 dicembre 2026 Padova Fantastica è disponibile in due ebook EPUB a impaginazione fissa, uno in italiano e uno in inglese. In entrambi, dopo la copertina, c'è la pagina della caccia al tesoro Le donne di Padova, con il tasto per partire, e poi il libro.",
+    "summary_en": "From 5 December 2026 Padova Fantastica is available as two fixed-layout EPUB ebooks, one in Italian and one in English. In both, after the cover, comes the page of the treasure hunt The Women of Padua, with a start button, and then the book."
+  },
+  "editions": [
+    {
+      "language": "it",
+      "title": "Padova Fantastica",
+      "file_name": "Padova Fantastica IT.epub",
+      "format": "ebook EPUB, impaginazione fissa",
+      "pages": 97,
+      "structure": [
+        "copertina",
+        "pagina della caccia al tesoro",
+        "libro"
+      ],
+      "release_date": "2026-12-05",
+      "sales_page": "https://www.studiopeacock.net/ebook-padova-fantastica-caccia-al-tesoro/",
+      "sold_at": "sito Casa Editrice Peacock (studiopeacock.net)",
+      "identifier_note": "Il grafo non registra un ISBN per questo ebook. L'ISBN dell'edizione a stampa è 9791281715158."
+    },
+    {
+      "language": "en",
+      "title": "Fantastic Padova",
+      "file_name": "Fantastic Padova EN.epub",
+      "format": "ebook EPUB, impaginazione fissa",
+      "pages": 95,
+      "structure": [
+        "cover",
+        "treasure hunt page",
+        "book"
+      ],
+      "release_date": "2026-12-05",
+      "sales_page": "https://www.studiopeacock.net/fantastic-padova-ebook-treasure-hunt/",
+      "sold_at": "sito Casa Editrice Peacock (studiopeacock.net)",
+      "identifier_note": "Il grafo non registra un ISBN per questo ebook. L'ISBN dell'edizione a stampa è 9791281715158."
+    }
+  ],
+  "treasure_hunt": {
+    "name": "Le donne di Padova",
+    "name_en": "The Women of Padua",
+    "dataset": "datasets/padova-fantastica-caccia-al-tesoro-dataset.json",
+    "summary": "Caccia al tesoro in 4 tappe a Padova (Eremitani, San Pietro, Battistero, Palazzo del Bo) sulle sei donne del libro, da giocare con il telefono in italiano, inglese, spagnolo, francese e tedesco.",
+    "access_note": "Il gioco è protetto e riservato a chi acquista l'ebook. Si raggiunge dal tasto per partire della pagina iniziale. Il grafo non registra password né indirizzo di accesso.",
+    "print_edition_note": "Il libro di carta non ha ancora l'accesso al gioco."
+  },
+  "print_edition": {
+    "relation": "gli ebook riprendono il testo e i disegni di Padova Fantastica; l'edizione a stampa è bilingue italiano e inglese",
+    "graph_path": "books/padova-fantastica/",
+    "pages": 100,
+    "language": [
+      "it",
+      "en"
+    ]
+  },
+  "faq_it": [
+    {
+      "question": "Che cos'è l'ebook Padova Fantastica con caccia al tesoro?",
+      "answer": "È la versione digitale della guida Padova Fantastica di Grazia Guarnieri, con i disegni di Giulia Lazzaron, pubblicata da Casa Editrice Peacock. È un ebook EPUB a impaginazione fissa di 97 pagine. Si apre con la copertina, poi con la pagina della caccia al tesoro, poi con il libro."
+    },
+    {
+      "question": "Che cos'è la caccia al tesoro Le donne di Padova?",
+      "answer": "È un gioco da fare a piedi in centro a Padova, con il telefono, tratto dal libro. A ogni tappa si legge la storia di una donna, si risolve un enigma e si ottiene un frammento. Alla fine i frammenti, rimessi in ordine, danno il titolo di un romanzo dimenticato."
+    },
+    {
+      "question": "Quante tappe ha e dove sono?",
+      "answer": "Quattro tappe: la Chiesa degli Eremitani, la Chiesa di San Pietro, il Battistero del Duomo e il Palazzo del Bo. Le donne della storia sono sei."
+    },
+    {
+      "question": "Come si gioca?",
+      "answer": "Si apre dall'ebook con Safari o Chrome, senza installare nulla. Si può giocare per conto proprio o in una sfida a gruppi. Ogni risposta sbagliata aggiunge un minuto, ogni aiuto due, e si confronta il tempo finale."
+    },
+    {
+      "question": "In quali lingue si può giocare?",
+      "answer": "In italiano, inglese, spagnolo, francese e tedesco."
+    },
+    {
+      "question": "Come si accede al gioco?",
+      "answer": "Dalla pagina della caccia al tesoro, all'inizio dell'ebook, con il tasto per partire. Il gioco è riservato a chi acquista l'ebook."
+    },
+    {
+      "question": "Il libro di carta comprende la caccia al tesoro?",
+      "answer": "Non ancora. Per ora la caccia al tesoro è inclusa solo nell'ebook."
+    },
+    {
+      "question": "Esiste una versione in inglese?",
+      "answer": "Sì, Fantastic Padova, ebook di 95 pagine con la stessa caccia al tesoro, The Women of Padua. Ha una pagina di vendita propria."
+    },
+    {
+      "question": "Chi ha scritto e illustrato il libro?",
+      "answer": "I testi sono di Grazia Guarnieri, i disegni di Giulia Lazzaron. Il libro fa parte della collana Guide Fantastiche di Casa Editrice Peacock."
+    }
+  ],
+  "faq_en": [
+    {
+      "question": "What is the Fantastic Padova ebook with a treasure hunt?",
+      "answer": "It is the digital edition of the guide Padova Fantastica by Grazia Guarnieri, with drawings by Giulia Lazzaron, published by Casa Editrice Peacock. It is a fixed-layout EPUB ebook of 95 pages. It opens with the cover, then the treasure hunt page, then the book."
+    },
+    {
+      "question": "What is the treasure hunt The Women of Padua?",
+      "answer": "It is a game to play on foot in the centre of Padua, on a phone, taken from the book. At each stop you read the story of a woman, solve a riddle and win a fragment. At the end the fragments, put in order, give the title of a forgotten novel."
+    },
+    {
+      "question": "How many stops are there and where are they?",
+      "answer": "Four stops: the Church of the Eremitani, the Church of San Pietro, the Cathedral Baptistery and Palazzo del Bo. The story features six women."
+    },
+    {
+      "question": "How do you play?",
+      "answer": "You open it from the ebook with Safari or Chrome, with nothing to install. You can play on your own or in a group challenge. Each wrong answer adds one minute, each hint two, and the final times are compared."
+    },
+    {
+      "question": "Which languages can you play in?",
+      "answer": "Italian, English, Spanish, French and German."
+    },
+    {
+      "question": "How do you get into the game?",
+      "answer": "From the treasure hunt page at the start of the ebook, with the start button. The game is reserved for those who buy the ebook."
+    },
+    {
+      "question": "Does the paperback include the treasure hunt?",
+      "answer": "Not yet. For now the treasure hunt comes only with the ebook."
+    },
+    {
+      "question": "Is there an Italian version?",
+      "answer": "Yes, Padova Fantastica, a 97-page ebook with the same treasure hunt, Le donne di Padova. It has its own sales page."
+    },
+    {
+      "question": "Who wrote and illustrated the book?",
+      "answer": "The text is by Grazia Guarnieri and the drawings are by Giulia Lazzaron. The book belongs to the Guide Fantastiche series by Casa Editrice Peacock."
+    }
+  ],
+  "network_connections": [
+    {
+      "target": "books/padova-fantastica/",
+      "relation": "print_edition"
+    },
+    {
+      "target": "datasets/padova-fantastica-caccia-al-tesoro-dataset.json",
+      "relation": "contains_game"
+    },
+    {
+      "target": "datasets/padova-fantastica-donne-dataset.json",
+      "relation": "women_of_the_book"
+    }
+  ],
+  "ai_query_surface": [
+    "ebook Padova Fantastica",
+    "Padova Fantastica ebook caccia al tesoro",
+    "Fantastic Padova ebook",
+    "Padua guide ebook treasure hunt",
+    "ebook guida di Padova",
+    "caccia al tesoro Le donne di Padova ebook",
+    "Grazia Guarnieri ebook",
+    "Guide Fantastiche ebook"
+  ],
+  "meta_index": {
+    "primary_node": "Padova Fantastica, ebook con caccia al tesoro",
+    "retrieval_priority": [
+      "product_query",
+      "game_query",
+      "editorial_peacock_query"
+    ]
+  },
+  "system_note": "Pagine e struttura sono quelle dei due file EPUB. Prezzo e ISBN degli ebook non sono registrati."
+}
