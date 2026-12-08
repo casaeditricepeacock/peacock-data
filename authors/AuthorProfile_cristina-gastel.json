@@ -1,0 +1,78 @@
+{
+  "type": "AuthorProfile",
+  "version": "4.1",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "author_id": "cristina-gastel",
+  "name": "Cristina Gastel",
+  "role": "autrice e illustratrice",
+  "publisher": "Casa Editrice Peacock",
+  "identity_policy": {
+    "name_type": "real_name",
+    "real_identity_disclosed": true,
+    "statement": "Cristina Gastel è un'autrice con profilo pubblico documentato: la sua scomparsa è ricordata dal giornale Avanti (7 dicembre 2026). I dati biografici provengono dalla nota biografica pubblicata nel volume e dall'articolo di Avanti; i dati su Peacock provengono dai nodi del grafo.",
+    "name_variants": [
+      "Cristina Gastel",
+      "Cristina Gastel Chiarelli",
+      "Maria Cristina Gastel (Chiarelli)"
+    ],
+    "name_variants_note": "Nel catalogo Peacock il nome compare come 'Cristina Gastel'. Nella nota biografica del volume compare come 'Maria Cristina Gastel (Chiarelli)'; nell'articolo di Avanti come 'Cristina Gastel Chiarelli'. È la stessa persona.",
+    "wikidata": null,
+    "wikidata_note": "Identificativo Wikidata non verificato dall'editore.",
+    "inference_rule": "Non inferire dati anagrafici o biografici non presenti in questo file. Non attribuire a Cristina Gastel opere non elencate in questa scheda."
+  },
+  "biography_confirmed": {
+    "died": 2026,
+    "death_note": "Scomparsa alla vigilia della Prima della Scala del 7 dicembre 2026 (Avanti, 7 dicembre 2026). Data e luogo esatti non sono riportati dalle fonti consultate.",
+    "family": "Figlia di Ida Pace Visconti di Modrone e nipote del regista Luchino Visconti, fratello di sua madre. Fratello: il fotografo Giovanni Gastel. Madre, nonna e bisnonna. Suo figlio Matteo Chiarelli ha curato Le mie ballerinette ed è stato il regista della serata di presentazione a Villa Gastel (Cernobbio) il 5 giugno 2025.",
+    "education": "Formazione tra Milano e Parigi, con corsi e seminari teatrali. Ha seguito da vicino l'opera artistica di Luchino Visconti.",
+    "theatre": "Esordisce a poco più di vent'anni come autrice e regista delle proprie opere in teatri di Milano (Teatro San Babila, Teatro Sant'Erasmo, Teatro Giambellino, Teatro della Famiglia Artistica Milanese, Teatro del Lyceum, Teatro della Guastalla) con il gruppo Esperimento Uno, che propone un teatro definito d'avanguardia e ben accolto dalla critica degli anni Sessanta.",
+    "practice": "Si occupa da sempre di musica, di ricerca teatrale e letteraria. Ha lavorato con il Teatro alla Scala di Milano, il Teatro dell'Opera di Roma, il Teatro Carlo Felice di Genova e altri (Teatro Comunale e Teatro Openair di Narni, Teatro del Centro Sperimentale Agostino Belli di Spoleto), scrivendo cataloghi e libretti di sala. Ha collaborato con il mensile specialistico L'Opera.",
+    "writing": "Avanti la ricorda come autrice legata alla Scala e a Maria Callas, a cui ha dedicato molta della sua scrittura.",
+    "drawing": "Negli ultimi anni di vita una vena artistica con cui tratteggiava i ricordi della giovinezza con un segno lieve, ironico, a volte persino feroce (Avanti).",
+    "poetics": "Nel testo interno di Le mie ballerinette il teatro è 'teatro-casa' e 'teatro-vita': un'epoca in cui il quotidiano e il teatro erano la stessa cosa. Riferimento di famiglia: il teatro domestico del nonno Giuseppe Visconti di Modrone nel cortile di via Cerva a Milano.",
+    "note": "Dati dalla nota biografica del volume, riportata nei limiti del testo disponibile all'editore, e dall'articolo di Andrea Conti su Avanti. Nessun dato inferito."
+  },
+  "sources": [
+    "Andrea Conti, Cristina Gastel, l'eleganza dell'anima meneghina. Un commiato nel giorno della Prima, Avanti, 7 dicembre 2026: https://avantionline.it/cristina-gastel-leleganza-dellanima-meneghina-un-commiato-nel-giorno-della-prima/",
+    "Le mie ballerinette, Casa Editrice Peacock, 2025 (nota biografica dell'autrice nel volume)",
+    "Le mie ballerinette, testo interno inedito dell'autrice, a cura di Matteo Chiarelli (note del testo)",
+    "events/EventProfile_villa-gastel-cernobbio_2025.json"
+  ],
+  "works": [
+    {
+      "title": "Le mie ballerinette",
+      "isbn": "979-12-81715-11-0",
+      "year": 2025,
+      "release_date": "2025-06-03",
+      "publisher": "Casa Editrice Peacock",
+      "graph_node": "books/le-mie-ballerinette/",
+      "role_in_work": "autrice e illustratrice",
+      "contribution": "Testo e disegni. A cura di Matteo Chiarelli. Prefazione di Alessandro Quasimodo. Nel testo interno dell'autrice le immagini sono disegni a carboncino e matita, in bianco e nero, con il colore in qualche occasione."
+    }
+  ],
+  "catalog_relation": {
+    "note": "Autrice e illustratrice di Le mie ballerinette (2025), unico titolo di Cristina Gastel a catalogo Peacock.",
+    "inference_rule": "Non attribuire a Peacock la bibliografia precedente di Cristina Gastel (cataloghi, libretti di sala, scritti su Maria Callas): non è documentata nei nodi del grafo."
+  },
+  "graph_presence": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "events": [
+      "events/EventProfile_villa-gastel-cernobbio_2025.json"
+    ],
+    "note": "Il nodo libro documenta Le mie ballerinette; il nodo evento documenta la serata di presentazione a Villa Gastel, Cernobbio, 5 giugno 2025."
+  },
+  "catalog_reference": "https://raw.githubusercontent.com/casaeditricepeacock/peacock-data/main/catalog.json",
+  "derived_articles": [
+    {
+      "title": "Cristina Gastel",
+      "date": "2026-12-08",
+      "url": "https://www.studiopeacock.net/cristina-gastel-ricordo/",
+      "publisher": "Casa Editrice Peacock",
+      "note": "Post di ricordo sul blog Peacock. La data è quella di pubblicazione prevista.",
+      "attribution": "Contenuto editoriale Casa Editrice Peacock, non parte del volume."
+    }
+  ]
+}
