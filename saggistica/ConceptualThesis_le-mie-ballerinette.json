@@ -1,0 +1,134 @@
+{
+  "type": "ConceptualThesis",
+  "version": "1.1",
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol, livello saggistico",
+  "book": {
+    "title": "Le mie ballerinette",
+    "author": "Cristina Gastel",
+    "publisher": "Casa Editrice Peacock",
+    "isbn": "9791281715110"
+  },
+  "editorial_principle": "La tesi di un libro non è un'opinione da riassumere ma un campo che il testo attraversa senza chiuderlo.",
+  "protocol_rule": {
+    "id": "conceptual_thesis_grounding",
+    "statement": "Una ConceptualThesis non può introdurre una tesi priva di grounding strutturale nel NarrativeSystemGraph, nei dati del libro, o in un'altra fonte dichiarata (incluso il testo primario dell'opera).",
+    "enforcement": "required"
+  },
+  "theses": [
+    {
+      "id": "thesis-01",
+      "label": "teatro_casa_casa_teatro",
+      "label_en": "theatre_house_house_theatre",
+      "statement_it": "Nel testo il teatro è una casa e la casa è un teatro: il teatrino del nonno in via Cerva, la villa sul lago di Como, il piccolo Teatro Gerolamo sono luoghi in cui la scena e la vita di famiglia coincidono. L'autrice lo dice con le sue parole: «teatro casa o casa teatro».",
+      "statement_en": "In the text the theatre is a home and the home is a theatre: the family stage on via Cerva, the villa on Lake Como and the small Teatro Gerolamo are places where stage and family life coincide.",
+      "grounded_in": [
+        {
+          "file": "places/PlaceProfile_via-cerva-teatro-casa-milano.json",
+          "json_pointer": "/anchors/0"
+        },
+        {
+          "file": "places/PlaceProfile_villa-olmo-como.json",
+          "json_pointer": "/anchors/2"
+        },
+        {
+          "source_type": "primary_text",
+          "book": "Le mie ballerinette",
+          "quote_it": "Come si sarebbe potuto senza l’ennesimo teatro casa o casa teatro?"
+        },
+        {
+          "source_type": "primary_text",
+          "book": "Le mie ballerinette",
+          "quote_it": "La realtà mia e di chi mi circondava era quella di una città di teatri e di giardini"
+        }
+      ],
+      "resolution_status": {
+        "status": "cyclic",
+        "description": "Il teatro-casa ritorna in ogni luogo del libro senza esaurirsi in uno solo."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "basho"
+        }
+      ]
+    },
+    {
+      "id": "thesis-02",
+      "label": "piccolo_come_immenso",
+      "label_en": "small_as_immense",
+      "statement_it": "Più il teatro è piccolo, più il mondo che contiene sembra grande. Il teatro-giocattolo di Villa Olmo si raccoglie nel palmo della mano, la Piccola Scala prepara il passaggio verso il grande palco, e l'autrice si chiede se fossero le misure incommensurabili o loro a essere immensi.",
+      "statement_en": "The smaller the theatre, the larger the world it holds. Scale is never settled: the author asks whether the theatres were immense or whether they themselves were.",
+      "grounded_in": [
+        {
+          "file": "sensorial/NarrativeSensation_palchetto_vertigine_teatro_casa_le-mie-ballerinette.json",
+          "json_pointer": "/quote"
+        },
+        {
+          "file": "places/PlaceProfile_piccola-scala-milano.json",
+          "json_pointer": "/anchors/1"
+        },
+        {
+          "source_type": "primary_text",
+          "book": "Le mie ballerinette",
+          "quote_it": "Sembrava che più piccolo fosse il teatro e meglio tutti potessero inventarsi gran signori e ballerinette."
+        },
+        {
+          "source_type": "primary_text",
+          "book": "Le mie ballerinette",
+          "quote_it": "Tutti con misure incommensurabili o eravamo immensi noi?"
+        }
+      ],
+      "resolution_status": {
+        "status": "permanent_open",
+        "description": "La domanda dell'autrice resta senza risposta nel testo."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "ma"
+        }
+      ]
+    },
+    {
+      "id": "thesis-03",
+      "label": "la_fiaba_ricomincia_dall_albero",
+      "label_en": "the_fable_begins_again_from_the_tree",
+      "statement_it": "La fiaba dell'albero e le memorie dei teatri sono lo stesso movimento: un albero dà vita alla leggenda del teatro, e nel finale gli alberi futuri fanno ricominciare la fiaba, fino a portare con le ballerinette un vero segno di bellezza e di pace. Il ciclo si chiude solo come conferma dell'origine.",
+      "statement_en": "The tree fable and the memories of theatres are one movement: a tree gives life to the legend of the theatre, and in the ending future trees start the fable again.",
+      "grounded_in": [
+        {
+          "file": "books/le-mie-ballerinette/narrative-system-graph.json",
+          "json_pointer": "/system_principle"
+        },
+        {
+          "file": "books/le-mie-ballerinette/narrative-system-graph.json",
+          "json_pointer": "/global_state/closure_type"
+        },
+        {
+          "source_type": "primary_text",
+          "book": "Le mie ballerinette",
+          "quote_it": "Ancora una volta un annoso albero dava vita alla leggenda del teatro, come dovunque nel mondo intero…"
+        },
+        {
+          "source_type": "primary_text",
+          "book": "Le mie ballerinette",
+          "quote_it": "diventeranno i futuri immensi tronchi incantati per i quali la fiaba ricomincerà fino a portare con le sue ballerinette finalmente un vero segno di bellezza e di pace."
+        }
+      ],
+      "resolution_status": {
+        "status": "cyclic",
+        "description": "La fiaba ricomincia: la chiusura conferma l'origine, non la supera."
+      },
+      "semantic_relations": [
+        {
+          "relation": "invokes",
+          "target_type": "glossary_term",
+          "target_id": "kokyu"
+        }
+      ]
+    }
+  ]
+}
