@@ -1,0 +1,62 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "villa_olmo_como",
+  "label": "Villa Olmo, Como — la villa dal grande olmo e il teatro-giocattolo",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Villa Olmo",
+    "type": "villa con teatro",
+    "city": "Como",
+    "note": "La nota 5 del testo identifica la villa dal grande olmo come Villa Olmo a Como. Identificazione confermata dall'editore. Le altre informazioni sono quelle riportate dal libro."
+  },
+  "in_the_books": {
+    "ballerinette": "Accanto al lago di Como un olmo millenario, color miele, è l'antico nume tutelare del luogo. La villa dei parenti Visconti era una dimora lacustre dove si respiravano musica e teatro, con un teatro-casa così piccolo da sembrare un giocattolo, dove dal palchetto Ballerinetta si sente svenire dall'emozione."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "Un millenario olmo dal tronco color miele così possente da non poter essere abbracciato… vicino all’acqua del lago di Como, l’immagine di antico nume tutelare del luogo.",
+      "anchor_type": "elided_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "Un altro albero incantato e una villa… per il piacere dei suoi villeggianti, gente di cultura innamorata di teatro",
+      "anchor_type": "elided_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "era una dimora lacustre dove i duchi soggiornavano nelle giornate afose di Milano e respiravano musica e teatro: un altro “teatro-casa”!",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "Affacciandosi a uno dei palcchetti Ballerinetta si sentì svenire dall’emozione.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "meraviglia vertiginosa: un teatro piccolo come un giocattolo dove non manca nulla",
+    "feeling_en": "vertiginous wonder: a theatre small as a toy where nothing is missing",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
