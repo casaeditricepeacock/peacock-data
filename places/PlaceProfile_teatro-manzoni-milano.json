@@ -1,0 +1,52 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "teatro_manzoni_milano",
+  "label": "Teatro Manzoni, Milano — dove si impara la commedia",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Teatro Manzoni",
+    "type": "teatro",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui. Luchino è indicato dalla nota 3 del testo come Luchino Visconti."
+  },
+  "in_the_books": {
+    "ballerinette": "Il nonno Giuseppe Visconti di Modrone andava in scena spesso al teatro Manzoni con la sua compagnia. Lì iniziava a educare alla commedia il più ribelle dei figli, Luchino, facendogli arredare con i mobili di casa i salotti delle scene."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "andava in scena spesso anche al teatro Manzoni, e proprio lì iniziava a educare alla commedia anche il più ribelle tra i suoi figli",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "che impegnava facendogli arredare con i mobili di casa, i tradizionali salotti delle sue scene.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "apprendistato di famiglia: la commedia imparata arredando la scena con i mobili di casa",
+    "feeling_en": "family apprenticeship: comedy learned by furnishing the stage with household furniture",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
