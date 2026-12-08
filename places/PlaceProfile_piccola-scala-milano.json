@@ -1,0 +1,52 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "piccola_scala_milano",
+  "label": "Piccola Scala, Milano — il miracolo in miniatura",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Piccola Scala",
+    "type": "teatro",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui. Il «regista ragazzo» è identificato dalla nota 1 del testo come Franco Zeffirelli."
+  },
+  "in_the_books": {
+    "ballerinette": "Le prime volte alla Piccola Scala sono il miracolo dell'infanzia: palchetti e proscenio in miniatura, scenografie sognate per piccole opere di Mozart, Piccinni e Donizetti, e un percorso quasi segreto fino al grande palco della Scala."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "del miracolo delle prime volte alla Piccola Scala dove il gioco dei palchetti e del proscenio si congiungeva come per incanto in miniatura",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "seguendo un percorso quasi segreto e raddopiando così la magia, al grande palco della Scala",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "incanto in miniatura: la magia raddoppiata dal passaggio segreto verso il palco grande",
+    "feeling_en": "enchantment in miniature: magic doubled by the secret passage to the great stage",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
