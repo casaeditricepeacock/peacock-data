@@ -1,0 +1,57 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "teatro_alla_scala_milano",
+  "label": "Teatro alla Scala, Milano — nel cuore di tutti",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Teatro alla Scala",
+    "type": "teatro",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "ballerinette": "La Scala nel testo è insieme storia e orgoglio: i Visconti, parenti dell'autrice, ne salvarono le sorti con la società anonima del 1880 circa, la centrale di via Santa Radegonda portò la luce elettrica, e la sera del 1883 la Gioconda di Ponchielli fu il primo ballo ufficiale illuminato così. Non era per tutti ma era nel cuore di tutti."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "fondando la Società anonima per l’esercizio del Teatro alla Scala di Milano, intorno al 1880, salvarono le sorti della Scala",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "La Scala non era per tutti ma era nel cuore di tutti, vanto per noi e per le nostre ballerinette.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "E proprio da una magica sera del 1883 infatti, in occasione di una chiacchierata, attesissima rappresentazione della Gioconda di Ponchielli, la prima volta di un ballo ufficiale con la luce elettrica",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "orgoglio civico e meraviglia: la luce che cambia il teatro e il teatro che appartiene a tutti",
+    "feeling_en": "civic pride and wonder: the light that changes the theatre and the theatre that belongs to everyone",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
