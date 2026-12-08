@@ -1,0 +1,47 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "teatro_burattini_colla_milano",
+  "label": "Teatro dei burattini dei fratelli Colla, Milano — dimensioni che si confondono",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Teatro dei burattini dei fratelli Colla",
+    "type": "teatro di burattini",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "ballerinette": "Dietro i sipari di velluto del teatro dei burattini dei fratelli Colla movenze e dimensioni confondono gli spazi e trasmutano ogni forma, fino a far reinventare se stessi e la propria poesia."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "oppure subito dietro i sipari di velluto di quello dei burattini dei fratelli Colla dove di nuovo movenze e dimensioni fantasticamente confondevano gli spazi e trasmutavano ogni forma facendoci reinventare noi stessi e la nostra poesia",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "metamorfosi: le dimensioni si confondono e ci si reinventa",
+    "feeling_en": "metamorphosis: dimensions blur and one reinvents oneself",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
