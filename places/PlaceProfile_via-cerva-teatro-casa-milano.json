@@ -1,0 +1,52 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "via_cerva_teatro_casa_milano",
+  "label": "Via Cerva, Milano — il teatro-casa del nonno",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Cortile di via Cerva (ora via Cino del Duca 8)",
+    "type": "teatro domestico",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "ballerinette": "Nel cortile di via Cerva il nonno materno, don Giuseppe Visconti di Modrone, aveva costruito un teatro-casa in cui recitare i suoi testi o poesie di Carlo Porta. Un teatrino liberty con balconata in ferro battuto, luci a olio e scene di carta."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "aveva costruito nel cortile di via Cerva, ora Cino del Duca 8, un “teatro casa” in cui recitare suoi testi o poesie di Carlo Porta",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "Un teatrino liberty di una bellezza poetica rara, una balconata in ferro battuto, luci a olio, scene di carta con decorazioni lucenti, giardini incantati, fiabe da signori per passare una serata di beneficenza.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "incanto domestico: il teatro come stanza di famiglia",
+    "feeling_en": "domestic enchantment: the theatre as a family room",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
