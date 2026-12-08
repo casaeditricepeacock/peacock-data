@@ -1,0 +1,47 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "teatro_gerolamo_milano",
+  "label": "Teatro Gerolamo, Milano — i palchi preziosi del piccolo teatro",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Teatro Gerolamo",
+    "type": "teatro",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui. Il «piccolo bambino» è indicato dalla nota 4 del testo come Matteo Chiarelli."
+  },
+  "in_the_books": {
+    "ballerinette": "Nel piccolo Teatro Gerolamo, tra i palchi preziosi, Ballerinetta Cristina portava il suo piccolo bambino, che affondava nei sogni tutto il celeste dei suoi occhi e del suo pensiero."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "tra i palchi preziosi del piccolo Teatro Gerolamo dove Ballerinetta Cristina portava il suo piccolo bambino… che affondava nei sogni tutto il celeste dei suoi occhi e del suo pensiero",
+      "anchor_type": "elided_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "tenerezza: il bambino che affonda nel sogno del teatro piccolo",
+    "feeling_en": "tenderness: the child sinking into the dream of the small theatre",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
