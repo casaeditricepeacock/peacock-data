@@ -834,6 +834,31 @@
         ]
       },
       "source_graph": "https://github.com/casaeditricepeacock/peacock-data/tree/main/places"
+    },
+    {
+      "issue_number": 14,
+      "date": "2026-12-15",
+      "language": "en",
+      "url": "https://www.studiopeacock.net/frequenze-n14-moon-over-yamato/",
+      "title": "FREQUENZE N.14 | The moon over Yamato: what AI heard in two tanka poets",
+      "description": "English edition. Two living tanka poets, Toshihiko Ota and Shogoro, read by Grok, ChatGPT, Sakana AI, Gemini and Google AI Mode. The issue reports what they heard: the full moon as a thread between the separated, care for the absent, twelve centuries in five lines, and the places of Yamato. Verses quoted from the printed books.",
+      "target_node": {
+        "title": "Luna piena sulla città antica and Luna piena sulla città nuova",
+        "path": "books/luna-piena-sulla-citta-nuova/",
+        "note": "Issue built on two tanka books in the Peacock Tanka series."
+      },
+      "ai_panel": {
+        "format": "Same question to several AI systems, new chats, one attempt each. Verses quoted from the printed books and checked against the text.",
+        "converging_findings": [
+          "The full moon read as a thread between the separated (Grok, Google AI Mode, Gemini).",
+          "Care for the dead and listening for the absent (Grok, ChatGPT, Sakana AI, Google AI Mode).",
+          "Twelve centuries compressed into five lines, with Shogoro recognised as heir to the Tenpyo poets (Grok, ChatGPT)."
+        ],
+        "declared_limits": [
+          "Readers' feelings are close to Peacock's editorial labels."
+        ]
+      },
+      "source_graph": "https://github.com/casaeditricepeacock/peacock-data/tree/main/books/luna-piena-sulla-citta-nuova"
     }
   ],
   "specials": [
