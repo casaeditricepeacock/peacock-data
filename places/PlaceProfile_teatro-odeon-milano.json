@@ -1,0 +1,47 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "teatro_odeon_milano",
+  "label": "Teatro Odeon, Milano — la scala in discesa",
+  "books": [
+    {
+      "title": "Le mie ballerinette",
+      "author": "Cristina Gastel",
+      "isbn": "979-12-81715-11-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2025
+    }
+  ],
+  "place": {
+    "name": "Teatro Odeon",
+    "type": "teatro",
+    "city": "Milano",
+    "note": "I dati sono quelli riportati dal libro. Le identificazioni oltre il testo non sono dichiarate qui."
+  },
+  "in_the_books": {
+    "ballerinette": "Al grandioso teatro Odeon si accedeva per una magica scala in discesa, come se si sprofondasse in un altro universo dove tutto appariva immenso e parato a festa."
+  },
+  "anchors": [
+    {
+      "book_slug": "le-mie-ballerinette",
+      "textual_anchor_it": "o ancora nel grandioso teatro Odeon cui si accedeva per una magica scala in discesa quasi si sprofondasse in un altro universo dove tutto appariva immenso e parato a festa.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "perceptual_role": {
+    "feeling_it": "vertigine in discesa: un altro universo, immenso e parato a festa",
+    "feeling_en": "vertigo of descent: another universe, immense and dressed for a feast",
+    "basis": "lettura editoriale Peacock dei testi citati, non dato dichiarato dal libro"
+  },
+  "graph_links": {
+    "books": [
+      "books/le-mie-ballerinette/"
+    ],
+    "authors": [
+      "authors/AuthorProfile_cristina-gastel.json"
+    ]
+  }
+}
