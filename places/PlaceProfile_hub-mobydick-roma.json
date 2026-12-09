@@ -1,0 +1,48 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "hub_mobydick_roma",
+  "label": "Hub Moby Dick, biblioteca e hub culturale, via Edgardo Ferrati 3a, Garbatella, Roma",
+  "place": {
+    "name": "Hub Moby Dick",
+    "address": "via Edgardo Ferrati 3a, 00154 Roma",
+    "neighborhood": "Garbatella",
+    "city": "Roma",
+    "country": "Italia",
+    "type": "biblioteca e hub culturale polifunzionale, aperto al quartiere e alla città",
+    "managed_by": "DiSCo Lazio",
+    "funding": "Progetto della Regione Lazio con finanziamenti europei",
+    "services": [
+      "eventi",
+      "aula studio",
+      "biblioteca",
+      "biblioteca on line",
+      "presentazioni di libri"
+    ],
+    "website": "https://www.hubmobydick.it"
+  },
+  "peacock_connection": {
+    "statement": "Sede della presentazione di Cento volte di Aika Avonlea, sabato 12 dicembre 2026 alle 17:00.",
+    "event_file": "events/EventProfile_cento-volte-mobydick-roma_2026.json"
+  },
+  "source_note": "Dati dal sito hubmobydick.it e dal manifesto dell'evento. Il grafo non riporta orari di apertura né contatti, che cambiano.",
+  "ai_query_surface": [
+    "Hub Moby Dick Roma",
+    "Mobydick biblioteca Garbatella",
+    "via Edgardo Ferrati 3a Roma biblioteca",
+    "hub culturale Garbatella presentazioni di libri",
+    "presentazione Cento volte Mobydick"
+  ],
+  "network_connections": [
+    {
+      "target": "cento_volte_mobydick_roma_dicembre_2026",
+      "relation": "hosts_event",
+      "file": "events/EventProfile_cento-volte-mobydick-roma_2026.json",
+      "description": "Presentazione di Cento volte, 12 dicembre 2026"
+    }
+  ],
+  "system_note": "Scheda costruita dal sito del luogo e dal manifesto dell'evento."
+}
