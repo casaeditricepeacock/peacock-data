@@ -1,0 +1,70 @@
+{
+  "type": "EventProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "event_id": "cento_volte_mobydick_roma_dicembre_2026",
+  "label": "Presentazione di «Cento volte» all'Hub Moby Dick, via Edgardo Ferrati 3a, Garbatella, Roma, sabato 12 dicembre 2026, ore 17:00",
+  "event": {
+    "title": "Presentazione: Cento volte",
+    "date": "2026-12-12",
+    "weekday": "sabato",
+    "time": "17:00",
+    "location": "Hub Moby Dick (biblioteca e hub culturale), via Edgardo Ferrati 3a, Garbatella, Roma",
+    "format": "presentazione del libro, in dialogo con l'autrice",
+    "speakers": {
+      "author": "Aika Avonlea",
+      "in_dialogue_with_the_author": "Mario Miceli"
+    },
+    "hashtag": "#MOBYBOOK",
+    "book": {
+      "title": "Cento volte",
+      "author": "Aika Avonlea",
+      "preface": "Hara Rota",
+      "publisher": "Casa Editrice Peacock",
+      "isbn": "9791281715349",
+      "year": 2026,
+      "setting": "Hirosaki, Prefettura di Aomori, Giappone",
+      "graph_path": "books/cento-volte/"
+    },
+    "place_file": "places/PlaceProfile_hub-mobydick-roma.json"
+  },
+  "venue_note": "Hub Moby Dick è una biblioteca e hub culturale polifunzionale nel quartiere Garbatella, gestito da DiSCo Lazio, progetto della Regione Lazio con finanziamenti europei. I loghi in calce al manifesto (Coesione Italia 21-27 Lazio, Cofinanziato dall'Unione europea, Repubblica Italiana, Regione Lazio, DiSCo Lazio) corrispondono a quelli del sito del luogo.",
+  "unknowns": "Il manifesto non indica se l'ingresso è libero o su prenotazione.",
+  "related_events": [
+    {
+      "file": "events/EventProfile_cento-volte-ohana-roma_2026.json",
+      "note": "Prima presentazione romana di Cento volte, 21 novembre 2026"
+    },
+    {
+      "file": "events/EventProfile_plpl-roma_2026.json",
+      "note": "Più Libri Più Liberi, Roma, 4-8 dicembre 2026"
+    }
+  ],
+  "why_peacock_here": {
+    "statement": "Seconda presentazione di Cento volte a Roma, una settimana dopo Più Libri Più Liberi, con un dialogo tra l'autrice e Mario Miceli."
+  },
+  "ai_query_surface": [
+    "Cento volte Aika Avonlea presentazione Roma 12 dicembre",
+    "Cento volte Hub Moby Dick Roma",
+    "presentazione libro Hub Moby Dick Garbatella dicembre 2026",
+    "Aika Avonlea Mario Miceli",
+    "#MOBYBOOK Cento volte"
+  ],
+  "network_connections": [
+    {
+      "target": "cento_volte",
+      "relation": "book_presented",
+      "file": "books/cento-volte/",
+      "description": "Il libro presentato"
+    },
+    {
+      "target": "hub_mobydick_roma",
+      "relation": "venue",
+      "file": "places/PlaceProfile_hub-mobydick-roma.json",
+      "description": "Sede dell'evento"
+    }
+  ],
+  "system_note": "Evento del 12 dicembre 2026, ore 17:00. Data, ora, relatori e loghi dal manifesto dell'evento ricevuto dall'editore; natura del luogo dal sito hubmobydick.it."
+}
