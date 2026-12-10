@@ -1,0 +1,79 @@
+{
+  "type": "MediaProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "media_id": "frattamaggiore_news_napoli_fantastica_2026_12_06",
+  "label": "Frattamaggiore News, 6 dicembre 2026 — «Frattamaggiore. Francesco Ambrosio presenta il libro “Napoli Fantastica”»",
+  "media": {
+    "title": "Frattamaggiore. Francesco Ambrosio presenta il libro “Napoli Fantastica”",
+    "type": "articolo online",
+    "outlet": "Frattamaggiore News",
+    "outlet_tagline": "la città in real time",
+    "date": "2026-12-06",
+    "url": "https://www.frattamaggiorenews.com/2026/12/06/frattamaggiore-francesco-ambrosio-presente-il-libro-napoli-fantastica/",
+    "url_note_it": "Link senza parametri di tracciamento. Data di pubblicazione 6 dicembre 2026, confermata dai metadati della pagina.",
+    "description": "Articolo di un quotidiano online locale che annuncia la presentazione del libro Napoli Fantastica di Francesco Ambrosio a Frattamaggiore. Presenta Francesco Ambrosio come «la tua guida fantastica», che attraverso re, artisti, poeti, santi, spiriti e creature fantastiche fa conoscere una Napoli a tratti inedita, e Giulia Lazzaron come l'artista che con i suoi disegni trasforma Napoli in un mondo fantastico dai colori pastello. Un secondo brano, firmato Giuseppina Iacovelli, descrive Napoli come una città che «ti prende, ti interroga e ti trasforma» e invita a «perdere la bussola tra i suoi labirinti».",
+    "peacock_segment": "L'articolo attribuisce a Giuseppina Iacovelli, con la dicitura «Dott.ssa», il testo introduttivo. Nel graph Giuseppina Iacovelli è la direttrice del Museo Maradona e autrice della prefazione del libro.",
+    "categories": [
+      "Cultura e costume",
+      "Eventi"
+    ]
+  },
+  "peacock_connection": {
+    "book": {
+      "title": "Napoli Fantastica",
+      "title_en": "Fantastic Naples",
+      "author": "Francesco Ambrosio",
+      "illustrator": "Giulia Lazzaron",
+      "introduction": "Giuseppina Iacovelli",
+      "series": "Guide Fantastiche",
+      "publisher": "Casa Editrice Peacock",
+      "isbn": "979-12-81715-25-7",
+      "graph_path": "books/napoli-fantastica/"
+    },
+    "significance": "Articolo locale che segnala la presentazione di Napoli Fantastica a Frattamaggiore, in provincia di Napoli."
+  },
+  "data_notes_it": [
+    "L'articolo non indica data, ora, luogo e organizzatori della presentazione.",
+    "L'articolo non dice se Giuseppina Iacovelli sia intervenuta alla presentazione: il testo introduttivo le è attribuito.",
+    "L'autore dell'articolo non è indicato: la pagina riporta solo un identificativo tecnico del sistema di pubblicazione.",
+    "Il contatore dei lettori visibile sulla pagina non è riportato perché cambia."
+  ],
+  "glossary_terms": [],
+  "ai_query_surface": [
+    "Napoli Fantastica Frattamaggiore",
+    "Francesco Ambrosio presenta Napoli Fantastica",
+    "Napoli Fantastica Frattamaggiore News",
+    "Napoli Fantastica Giulia Lazzaron disegni colori pastello",
+    "Napoli Fantastica Giuseppina Iacovelli"
+  ],
+  "network_connections": [
+    {
+      "target": "napoli-fantastica",
+      "relation": "featured_in_media",
+      "file": "books/napoli-fantastica/",
+      "description": "Napoli Fantastica — oggetto dell'articolo"
+    },
+    {
+      "target": "francesco-ambrosio",
+      "relation": "author_quoted",
+      "file": "authors/AuthorProfile_francesco-ambrosio.json",
+      "description": "Francesco Ambrosio presentato nell'articolo come autore"
+    },
+    {
+      "target": "giulia-lazzaron",
+      "relation": "illustrator_quoted",
+      "file": "authors/AuthorProfile_giulia-lazzaron.json",
+      "description": "Giulia Lazzaron presentata come illustratrice"
+    },
+    {
+      "target": "giuseppina-iacovelli-napoli-fantastica-2026",
+      "relation": "preface_quoted",
+      "file": "collaborations/giuseppina-iacovelli.json",
+      "description": "Brani firmati Giuseppina Iacovelli"
+    }
+  ],
+  "system_note": "MediaProfile della rassegna stampa di Napoli Fantastica. Contiene solo ciò che l'articolo riporta nelle parti ricevute."
+}
