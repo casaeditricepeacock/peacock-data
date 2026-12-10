@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-09",
+    "generated": "2026-12-10",
     "generator": "build_manifest.py",
     "note": "Mappa dei percorsi reali del grafo. Fonte unica per il routing. Titoli e ISBN in catalog.json.",
     "topics_howto": "Ogni libro ha una voce in topics (chiave = slug della cartella in books/). Comincia da start_here, poi then; i 9 file narrativi sono in narrative_folder (elenco in books), gli altri file collegati (schede sensoriali, eventi, autori, luoghi, media, saggi) sono in files; also_mentioned_in elenca file che citano il titolo senza essere collegati."
@@ -1297,6 +1297,7 @@
       "media/MediaProfile_bernie-video-promo_2026.json",
       "media/MediaProfile_corriere-del-veneto-pixel-in-japan_2025-11.json",
       "media/MediaProfile_difesa-del-popolo-pixel-in-japan_2025-11.json",
+      "media/MediaProfile_frattamaggiore-news-napoli-fantastica_2026-12.json",
       "media/MediaProfile_padovaoggi-pixel-in-japan_2025-11.json",
       "media/MediaProfile_rai-valle-daosta-tante-storie_2025.json",
       "media/MediaProfile_sakurafm_ratata_iyaninacchauzu.json",
@@ -2036,6 +2037,7 @@
         "cities/quartieri-spagnoli-napoli-semantic-dataset.json",
         "conceptual/napoli-fantastica-it.json",
         "events/EventProfile_plpl-roma_2026.json",
+        "media/MediaProfile_frattamaggiore-news-napoli-fantastica_2026-12.json",
         "sensorial/NarrativeSensation_bella_mbriana_napoli-fantastica.json",
         "sensorial/NarrativeSensation_presepe_san_gregorio_napoli-fantastica.json",
         "sensorial/NarrativeSensation_sangue_san_gennaro_napoli-fantastica.json",
