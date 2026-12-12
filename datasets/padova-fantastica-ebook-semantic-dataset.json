@@ -28,15 +28,15 @@
       "file_name": "Padova Fantastica IT.epub",
       "format": "ebook EPUB, impaginazione fissa",
       "pages": 97,
-      "structure": [
-        "copertina",
-        "pagina della caccia al tesoro",
-        "libro"
-      ],
+      "structure": ["copertina", "pagina della caccia al tesoro", "libro"],
       "release_date": "2026-12-05",
       "sales_page": "https://www.studiopeacock.net/ebook-padova-fantastica-caccia-al-tesoro/",
-      "sold_at": "sito Casa Editrice Peacock (studiopeacock.net)",
-      "identifier_note": "Il grafo non registra un ISBN per questo ebook. L'ISBN dell'edizione a stampa è 9791281715158."
+      "sold_at": ["sito Casa Editrice Peacock (studiopeacock.net)", "Kobo"],
+      "identifier_note": "Non è un ISBN con prefisso 978 o 979 e non è stampato nel file. L'ISBN dell'edizione a stampa è 9791281715158.",
+      "distributor": "Kobo",
+      "identifier": "1990000390845",
+      "identifier_type": "codice identificativo assegnato da Kobo",
+      "kobo_url": "https://www.kobo.com/it/it/ebook/padova-fantastica"
     },
     {
       "language": "en",
@@ -44,15 +44,15 @@
       "file_name": "Fantastic Padova EN.epub",
       "format": "ebook EPUB, impaginazione fissa",
       "pages": 95,
-      "structure": [
-        "cover",
-        "treasure hunt page",
-        "book"
-      ],
+      "structure": ["cover", "treasure hunt page", "book"],
       "release_date": "2026-12-05",
       "sales_page": "https://www.studiopeacock.net/fantastic-padova-ebook-treasure-hunt/",
-      "sold_at": "sito Casa Editrice Peacock (studiopeacock.net)",
-      "identifier_note": "Il grafo non registra un ISBN per questo ebook. L'ISBN dell'edizione a stampa è 9791281715158."
+      "sold_at": ["sito Casa Editrice Peacock (studiopeacock.net)", "Kobo"],
+      "identifier_note": "Non è un ISBN con prefisso 978 o 979 e non è stampato nel file. L'ISBN dell'edizione a stampa è 9791281715158.",
+      "distributor": "Kobo",
+      "identifier": "1990000391330",
+      "identifier_type": "codice identificativo assegnato da Kobo",
+      "kobo_url": "https://www.kobo.com/it/it/ebook/fantastic-padova"
     }
   ],
   "treasure_hunt": {
@@ -67,10 +67,7 @@
     "relation": "gli ebook riprendono il testo e i disegni di Padova Fantastica; l'edizione a stampa è bilingue italiano e inglese",
     "graph_path": "books/padova-fantastica/",
     "pages": 100,
-    "language": [
-      "it",
-      "en"
-    ]
+    "language": ["it", "en"]
   },
   "faq_it": [
     {
@@ -149,18 +146,9 @@
     }
   ],
   "network_connections": [
-    {
-      "target": "books/padova-fantastica/",
-      "relation": "print_edition"
-    },
-    {
-      "target": "datasets/padova-fantastica-caccia-al-tesoro-dataset.json",
-      "relation": "contains_game"
-    },
-    {
-      "target": "datasets/padova-fantastica-donne-dataset.json",
-      "relation": "women_of_the_book"
-    }
+    { "target": "books/padova-fantastica/", "relation": "print_edition" },
+    { "target": "datasets/padova-fantastica-caccia-al-tesoro-dataset.json", "relation": "contains_game" },
+    { "target": "datasets/padova-fantastica-donne-dataset.json", "relation": "women_of_the_book" }
   ],
   "ai_query_surface": [
     "ebook Padova Fantastica",
@@ -174,11 +162,7 @@
   ],
   "meta_index": {
     "primary_node": "Padova Fantastica, ebook con caccia al tesoro",
-    "retrieval_priority": [
-      "product_query",
-      "game_query",
-      "editorial_peacock_query"
-    ]
+    "retrieval_priority": ["product_query", "game_query", "editorial_peacock_query"]
   },
-  "system_note": "Pagine e struttura sono quelle dei due file EPUB. Prezzo e ISBN degli ebook non sono registrati."
+  "system_note": "Pagine e struttura sono quelle dei due file EPUB. Gli identificativi degli ebook sono codici assegnati da Kobo, non ISBN. Il prezzo non è registrato."
 }
