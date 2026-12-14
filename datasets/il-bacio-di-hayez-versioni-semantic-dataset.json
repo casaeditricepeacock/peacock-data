@@ -1,0 +1,299 @@
+{
+  "type": "ArtworkVersionCatalog",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "dataset_id": "il-bacio-di-hayez-versioni",
+  "artist": {
+    "name": "Francesco Hayez",
+    "born": 1791,
+    "died": 1882,
+    "birth_place": "Venezia",
+    "death_place": "Milano"
+  },
+  "work": {
+    "title_it": "Il bacio. Episodio della giovinezza. Costumi del secolo XIV",
+    "short_title_it": "Il bacio",
+    "short_title_en": "The Kiss",
+    "year_first_version": 1859,
+    "technique": "olio su tela",
+    "first_version_dimensions_cm": "112 x 88",
+    "first_version_location": "Pinacoteca di Brera, Milano, Via Brera 28, sala 38",
+    "commissioner": "Alfonso Maria Visconti di Saliceto",
+    "first_exhibition": "Esposizione di Brera, 9 settembre 1859",
+    "acquisition": "legato del conte Visconti di Saliceto alla Pinacoteca di Brera, 1886, con l'obbligo di esporre il dipinto al pubblico"
+  },
+  "scope_it": "Le versioni note del Bacio di Hayez, i luoghi in cui si trovano, il tema che le precede e la lettura che ne dà Milano Fantastica. Ogni dato è attribuito alla fonte che lo riporta. Dove le fonti divergono, la divergenza è registrata e non risolta.",
+  "versions": [
+    {
+      "id": "version-1859",
+      "year": 1859,
+      "medium": "olio su tela",
+      "dimensions_cm": "112 x 88",
+      "location": "Pinacoteca di Brera, Milano",
+      "owner_type": "collezione pubblica",
+      "note_it": "Prima versione, commissionata dal conte Alfonso Maria Visconti di Saliceto.",
+      "sources": [
+        "src-brera-descrivedendo",
+        "src-finestre-versioni"
+      ]
+    },
+    {
+      "id": "version-1861",
+      "year": 1861,
+      "medium": "olio su tela",
+      "dimensions_cm": "125 x 94,5",
+      "location": "collezione privata",
+      "owner_type": "collezione privata",
+      "differences_it": "La donna indossa un abito bianco invece che azzurro. L'opera è firmata e datata.",
+      "commissioner_it": "Federico Mylius, imprenditore di origine svizzera, secondo Finestre sull'Arte.",
+      "auction_it": "Passata da Sotheby's nel 2008, per poco meno di 800.000 euro secondo Finestre sull'Arte.",
+      "sources": [
+        "src-finestre-versioni"
+      ]
+    },
+    {
+      "id": "version-1867",
+      "year": 1867,
+      "medium": "olio su tela",
+      "dimensions_cm": "118,4 x 88,6",
+      "location": "collezione privata",
+      "owner_type": "collezione privata",
+      "differences_it": "Un velo gettato sugli scalini, la bifora in posizione più centrale, una mezza colonnina alle spalle dei protagonisti.",
+      "history_it": "Secondo Finestre sull'Arte fu dipinta per l'Esposizione Universale di Parigi del 1867. Hayez non volle cederla e la tenne fino alla morte. Fu battuta da Christie's a New York nell'aprile 2016 per 1.865.000 dollari.",
+      "sources": [
+        "src-finestre-versioni"
+      ]
+    },
+    {
+      "id": "version-acquerello",
+      "year_range": "1859-1860",
+      "medium": "acquerello su carta, formato ovale",
+      "location": "non determinata",
+      "note_it": "Esiste un acquerello ovale. Le fonti consultate indicano destinatari diversi.",
+      "sources": [
+        "src-it-wikipedia",
+        "src-en-wikipedia"
+      ]
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "topic": "versione inviata all'Esposizione Universale di Parigi del 1867",
+      "reports": [
+        {
+          "source": "src-it-wikipedia",
+          "statement_it": "Attribuisce l'invio a Parigi alla versione del 1861, realizzata per la famiglia Mylius."
+        },
+        {
+          "source": "src-en-wikipedia",
+          "statement_it": "Attribuisce l'invio a Parigi alla versione del 1861."
+        },
+        {
+          "source": "src-finestre-versioni",
+          "statement_it": "Attribuisce la versione del 1867 all'Esposizione Universale di Parigi."
+        }
+      ]
+    },
+    {
+      "topic": "destinatario dell'acquerello",
+      "reports": [
+        {
+          "source": "src-it-wikipedia",
+          "statement_it": "Donato da Hayez a Giuseppina Negroni Prati Morosini."
+        },
+        {
+          "source": "src-en-wikipedia",
+          "statement_it": "Donato a Carolina Zucchi e oggi alla Pinacoteca Ambrosiana."
+        }
+      ]
+    },
+    {
+      "topic": "numero delle versioni",
+      "reports": [
+        {
+          "source": "src-finestre-versioni",
+          "statement_it": "Tre dipinti a olio, 1859, 1861 e 1867. La pagina nota la confusione sul numero esatto."
+        },
+        {
+          "source": "src-en-wikipedia",
+          "statement_it": "Include anche un acquerello e parla di una quarta versione con un panno bianco sui gradini e un mantello verde brillante."
+        }
+      ]
+    },
+    {
+      "topic": "identità del personaggio nell'ombra",
+      "reports": [
+        {
+          "source": "src-it-wikipedia",
+          "statement_it": "Descrive una figura in penombra dietro il varco archiacuto, sul fondo. Le ipotesi sono una spia, un congiurato o una domestica."
+        },
+        {
+          "source": "src-milano-fantastica",
+          "statement_it": "Parla di identità oscura e di una persona di cui non si sa se sia uomo o donna."
+        }
+      ]
+    }
+  ],
+  "lineage": {
+    "earlier_work": {
+      "title_it": "L'ultimo bacio dato a Giulietta da Romeo",
+      "year": 1823,
+      "dimensions_cm": "291 x 201,8",
+      "location": "Villa Carlotta, Tremezzina (Como)",
+      "subject_it": "L'addio all'alba dei due amanti shakespeariani.",
+      "sources": [
+        "src-finestre-romeo-giulietta",
+        "src-villa-carlotta"
+      ]
+    },
+    "thread_it": "Il tema del bacio che precede una separazione accompagna la pittura di Hayez dal 1823 al 1859, secondo l'opuscolo della Città Metropolitana di Milano.",
+    "sources": [
+      "src-cittametropolitana-opuscolo"
+    ]
+  },
+  "readings": [
+    {
+      "source": "src-brera-descrivedendo",
+      "statement_it": "Il dipinto allude all'addio di un volontario patriota alla sua amata. L'impegno civile e l'amor di patria prevalgono sul sentimento privato. Azzurro, rosso e verde richiamano i tricolori delle bandiere italiana e francese."
+    },
+    {
+      "source": "src-it-wikipedia",
+      "statement_it": "Il blu e il rosso richiamano il tricolore francese, in omaggio all'alleanza di Plombières. Il pugnale è letto come ribellione contro gli Asburgo."
+    }
+  ],
+  "popular_culture": [
+    {
+      "item_it": "Confezione dei Baci Perugina",
+      "year": 1922,
+      "statement_it": "Federico Seneca, art director della Perugina, disegna la confezione con due amanti ispirati al dipinto di Hayez. Il cioccolatino, nato da scarti di nocciole, doveva chiamarsi Cazzotto.",
+      "sources": [
+        "src-baci-perugina",
+        "src-agi-perugina"
+      ]
+    },
+    {
+      "item_it": "Senso (film)",
+      "year": 1954,
+      "statement_it": "Luchino Visconti cita il dipinto nel film, secondo la voce italiana di Wikipedia.",
+      "sources": [
+        "src-it-wikipedia"
+      ]
+    }
+  ],
+  "peacock_reading": {
+    "book": {
+      "title": "Milano Fantastica",
+      "series": "Guide Fantastiche",
+      "author": "Grazia Guarnieri",
+      "illustrator": "Giulia Lazzaron",
+      "publisher": "Casa Editrice Peacock",
+      "isbn": "979-12-81715-03-5"
+    },
+    "pages": "24-26 della seconda edizione",
+    "anchors": [
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "I due appassionati amanti del Bacio di Hayez non sono soli. Accanto a loro, visibile sulla sinistra, si intravede l'ombra di un terzo personaggio."
+      },
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "Il terzo incomodo attende l'innamorato, deve portarlo via come volontario combattente per l'Unità d'Italia. Quindi esiste anche un quarto incomodo: la Patria."
+      },
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "Innanzitutto il cappello del giovanotto, simile a quello indossato dai patrioti alle Cinque Giornate di Milano e dai garibaldini Cacciatori delle Alpi."
+      },
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "Molti considerano il bacio una scena tenera, invece è un quadro patriottico e nazionalpopolare."
+      }
+    ]
+  },
+  "connections": [
+    {
+      "relation": "illustrates",
+      "target": "books/milano-fantastica/narrative-scene.json",
+      "note": "scene-04"
+    },
+    {
+      "relation": "illustrates",
+      "target": "books/milano-fantastica/narrative-silence.json",
+      "note": "terzo_personaggio_hayez"
+    },
+    {
+      "relation": "located_at",
+      "target": "places/pinacoteca-brera-milano.json",
+      "note": "Pinacoteca di Brera, Via Brera 28"
+    },
+    {
+      "relation": "derived_article",
+      "target": "conceptual/milano-fantastica-it.json",
+      "note": "post del 2024 e post del 2026"
+    }
+  ],
+  "derived_articles": [
+    {
+      "title": "Con un bacio di Hayez",
+      "date": "2024-08-01",
+      "url": "https://www.studiopeacock.net/2024/08/01/con-un-bacio-di-hayez/"
+    },
+    {
+      "title": "Quante versioni ha Il bacio di Hayez e dove si trovano",
+      "date": "2026-12-23",
+      "url": "https://www.studiopeacock.net/quante-versioni-ha-il-bacio-di-hayez/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-brera-descrivedendo",
+      "title": "Pinacoteca di Brera, DescriVedendo i capolavori di Brera, Il bacio di Francesco Hayez, sala 38",
+      "url": "https://pinacotecabrera.org/wp-content/uploads/2026/06/SALA-38-Il-Bacio-di-F.-Hayez-DescriVedendo-TESTO.pdf"
+    },
+    {
+      "id": "src-finestre-versioni",
+      "title": "Finestre sull'Arte, Il bacio di Francesco Hayez: quante e quali sono le versioni?",
+      "url": "https://www.finestresullarte.info/643n_il-bacio-di-francesco-hayez-quante-sono-le-versioni.php"
+    },
+    {
+      "id": "src-finestre-romeo-giulietta",
+      "title": "Finestre sull'Arte, L'ultimo bacio tra Romeo e Giulietta",
+      "url": "https://www.finestresullarte.info/opere-e-artisti/francesco-hayez-ultimo-bacio-romeo-e-giulietta"
+    },
+    {
+      "id": "src-villa-carlotta",
+      "title": "Villa Carlotta, Camera di Hayez, L'ultimo bacio dato a Giulietta da Romeo",
+      "url": "https://www.villacarlotta.it/de/museum/chamber-of-hayez/the-kiss/"
+    },
+    {
+      "id": "src-it-wikipedia",
+      "title": "Wikipedia, Il bacio (Hayez)",
+      "url": "https://it.wikipedia.org/wiki/Il_bacio_(Hayez)"
+    },
+    {
+      "id": "src-en-wikipedia",
+      "title": "Wikipedia, The Kiss (Hayez)",
+      "url": "https://en.wikipedia.org/wiki/The_Kiss_(Hayez)"
+    },
+    {
+      "id": "src-cittametropolitana-opuscolo",
+      "title": "Città Metropolitana di Milano, opuscolo su Hayez",
+      "url": "https://cittametropolitana.mi.it/export/sites/default/portale/conosci_la_citta_metropolitana/Pubblicazioni/Storia-Cultura/opuscoloHayez.pdf"
+    },
+    {
+      "id": "src-baci-perugina",
+      "title": "Baci Perugina, Our story",
+      "url": "https://www.baciperugina.com/us/world/our-story"
+    },
+    {
+      "id": "src-agi-perugina",
+      "title": "AGI, Il Bacio Perugina compie 100 anni",
+      "url": "https://www.agi.it/cronaca/news/2022-01-22/cioccolatino-frasi-d-amore-100-anni-bacio-perugina-15325689/"
+    },
+    {
+      "id": "src-milano-fantastica",
+      "title": "Milano Fantastica, Grazia Guarnieri e Giulia Lazzaron, Casa Editrice Peacock, seconda edizione, pp. 24-26",
+      "url": "https://www.studiopeacock.net/fantastic-milan-illustrated-guide-peacock-guarnieri-lazzaron/"
+    }
+  ]
+}
