@@ -1,0 +1,190 @@
+{
+  "type": "HistoricalEventCatalog",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "dataset_id": "editto-haitorei-1876",
+  "event": {
+    "name_ja": "廃刀令",
+    "name_romaji": "Haitōrei",
+    "name_it": "Editto Haitōrei",
+    "date": "1876-03-28",
+    "issuing_body": "Daijōkan",
+    "period": "periodo Meiji",
+    "subject_it": "Divieto di portare la spada in pubblico.",
+    "exempt_it": [
+      "ex daimyō",
+      "militari",
+      "forze dell'ordine"
+    ],
+    "sources": [
+      "src-en-wikipedia-haito",
+      "src-historynet-satsuma"
+    ]
+  },
+  "scope_it": "L'editto Haitōrei del 28 marzo 1876, il suo contesto, la ribellione di Satsuma del 1877 e il modo in cui il videogioco Way of the Samurai (2002) ambienta la propria storia in questo periodo. Ogni dato è attribuito alla fonte che lo riporta. Dove le fonti divergono, la divergenza è registrata e non risolta.",
+  "timeline": [
+    {
+      "id": "haitorei-1870",
+      "year": 1870,
+      "statement_it": "Il primo Haitōrei vieta a contadini e mercanti di portare la spada e di vestirsi da samurai.",
+      "sources": [
+        "src-en-wikipedia-haito"
+      ]
+    },
+    {
+      "id": "danpatsurei-1871",
+      "year": 1871,
+      "statement_it": "L'editto Danpatsurei permette ai samurai di tagliare lo chignon e di portare i capelli all'occidentale. È un permesso, non un obbligo.",
+      "sources": [
+        "src-en-wikipedia-haito"
+      ]
+    },
+    {
+      "id": "leva-1873",
+      "year": 1873,
+      "statement_it": "Viene istituita la leva militare universale, che pone fine al monopolio dei samurai sul servizio armato.",
+      "sources": [
+        "src-en-wikipedia-haito"
+      ]
+    },
+    {
+      "id": "stipendi-1871-1873",
+      "year": "1871-1873",
+      "statement_it": "Gli stipendi ereditari dei samurai passano al governo centrale nel 1871 e sono aboliti nel 1873.",
+      "sources": [
+        "src-en-wikipedia-haito"
+      ]
+    },
+    {
+      "id": "haitorei-1876",
+      "date": "1876-03-28",
+      "statement_it": "Il Daijōkan emana l'editto che vieta il porto della spada in pubblico. Restano esenti ex daimyō, militari e forze dell'ordine.",
+      "sources": [
+        "src-en-wikipedia-haito"
+      ]
+    },
+    {
+      "id": "satsuma-1877",
+      "date": "1877-01-29/1877-09-24",
+      "statement_it": "La ribellione di Satsuma dura dal 29 gennaio al 24 settembre 1877. È l'ultima e la più grave tra le insurrezioni armate contro il nuovo governo, guidata da Saigō Takamori.",
+      "sources": [
+        "src-en-wikipedia-satsuma",
+        "src-ebsco-satsuma"
+      ]
+    }
+  ],
+  "context_it": "Le fonti consultate collegano i cambiamenti dell'era Meiji alle insurrezioni guidate da ex samurai, soprattutto nel Kyūshū occidentale. HistoryNet scrive che nel 1876 il porto della spada diventa illegale e che questi editti furono vissuti dai samurai senza lavoro come un'umiliazione.",
+  "source_discrepancies": [
+    {
+      "topic": "datazione di Way of the Samurai rispetto alla ribellione di Satsuma",
+      "reports": [
+        {
+          "source": "src-pixel-in-japan-scheda-65",
+          "statement_it": "La scheda del libro ambienta il gioco nel 1878, dopo la caduta dello shogunato Tokugawa e con l'inizio del periodo Meiji, durante la ribellione di Satsuma."
+        },
+        {
+          "source": "src-en-wikipedia-satsuma",
+          "statement_it": "Data la ribellione dal 29 gennaio al 24 settembre 1877."
+        },
+        {
+          "source": "src-ebsco-satsuma",
+          "statement_it": "Data la ribellione al 1877, da gennaio al 24 settembre."
+        }
+      ]
+    }
+  ],
+  "game": {
+    "id": "way-of-the-samurai-2002",
+    "title": "Way of the Samurai",
+    "title_ja": "侍",
+    "year": 2002,
+    "genre_it": "Action game",
+    "platform": "PlayStation 2",
+    "developer": "Acquire",
+    "publisher": "Spike",
+    "protagonist_it": "Kenji, un ronin errante che arriva all'avamposto di Rokkotsu Pass.",
+    "mechanics_it": "Ogni scelta del giocatore influisce sulla storia, con sei finali possibili. Si raccolgono katana e altre spade: si parte con una lama e si può arrivare a usarne 40 diverse.",
+    "sources": [
+      "src-pixel-in-japan-scheda-65"
+    ]
+  },
+  "peacock_reading": {
+    "book": {
+      "title": "Pixel in Japan. I videogiochi che hanno fatto la storia",
+      "author": "Francesco Verni",
+      "illustrator": "Andrea Yuu Dentuto",
+      "preface": "Alessandro Semeraro",
+      "publisher": "Casa Editrice Peacock",
+      "isbn": "979-12-81715-13-4",
+      "year": 2025
+    },
+    "entry": "scheda 65",
+    "anchors": [
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "I ronin, i samurai senza padrone, sono tra i guerrieri più affascinanti di ogni tempo."
+      },
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "Way of the Samurai è il primo videogame che li mette al centro della narrazione, ambientando il gioco nel 1878, dopo la caduta dello shogunato Tokugawa e con l'inizio del periodo Meiji, durante la ribellione di Satsuma, un periodo in cui i samurai, un tempo al vertice della società giapponese, sono ora messi al bando."
+      },
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "Il gamer veste i panni di un ronin errante di nome Kenji, al suo arrivo all'avamposto di Rokkotsu Pass."
+      },
+      {
+        "anchor_type": "direct_quote",
+        "text_it": "Per il resto il divertimento sta tutto nei combattimenti e nel collezionare e usare katana e altre tipologie di spade."
+      }
+    ],
+    "note_it": "Il testo è trascritto dalla scheda stampata. La datazione del libro non è corretta né modificata: la divergenza con la storiografia è registrata in source_discrepancies."
+  },
+  "connections": [
+    {
+      "relation": "describes_game",
+      "target": "datasets/pixel-in-japan-games-dataset.json",
+      "note": "way-of-the-samurai-2002"
+    },
+    {
+      "relation": "illustrates",
+      "target": "sensorial/NarrativeSensation_giappone-feudale_pixel-in-japan.json",
+      "note": "way_of_the_samurai_2002"
+    }
+  ],
+  "derived_articles": [
+    {
+      "title": "28 marzo 1876: il giorno in cui i samurai persero la spada",
+      "date": "2026-12-27",
+      "url": "https://www.studiopeacock.net/28-marzo-1876-editto-haitorei-samurai-spada/",
+      "publisher": "Casa Editrice Peacock",
+      "note": "Post culturale sull'editto Haitōrei e sul contesto Meiji. La scheda di Way of the Samurai da Pixel in Japan chiude il post."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-en-wikipedia-haito",
+      "title": "Wikipedia (EN), Haitō Edict",
+      "url": "https://en.wikipedia.org/wiki/Hait%C5%8D_Edict"
+    },
+    {
+      "id": "src-en-wikipedia-satsuma",
+      "title": "Wikipedia (EN), Satsuma Rebellion",
+      "url": "https://en.wikipedia.com/wiki/Seinan_War"
+    },
+    {
+      "id": "src-ebsco-satsuma",
+      "title": "EBSCO Research Starters, Satsuma Rebellion (James Stanlaw, 2023)",
+      "url": "https://ebsco.com/research-starters/history/satsuma-rebellion"
+    },
+    {
+      "id": "src-historynet-satsuma",
+      "title": "HistoryNet, Satsuma Rebellion",
+      "url": "https://historynet.com/?p=3028391"
+    },
+    {
+      "id": "src-pixel-in-japan-scheda-65",
+      "title": "Francesco Verni, Pixel in Japan, Casa Editrice Peacock, 2025, scheda 65"
+    }
+  ]
+}
