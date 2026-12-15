@@ -1,0 +1,158 @@
+{
+  "dataset_id": "peacock-ryokan-lago-oku-tone-video",
+  "version": "1.0",
+  "date": "2026-12",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "central_concept": {
+    "name": "Il lago Oku-Tone nel libro Ryokan",
+    "summary": "Il lago Oku-Tone è nominato una sola volta in Ryokan. Piccolo manifesto giapponese di Hara Rota, a p. 14, nel ricordo dell'autunno: il campeggio in canoa della famiglia. Il post del 15 aprile 2024 sul sito di Casa Editrice Peacock presenta un video dedicato al lago.",
+    "scope_it": "Il dataset contiene solo ciò che dicono il libro e il post. Non contiene dati geografici o turistici esterni."
+  },
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024,
+    "book_folder": "books/ryokan-piccolo-manifesto/"
+  },
+  "lake_in_book": {
+    "named_page": "p. 14",
+    "season": "autunno",
+    "elements_from_text": [
+      {
+        "element": "colori",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "In quel periodo, il lago Oku-Tone era circondato da infiniti colori, di una bellezza misteriosa e travolgente.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "faggi e prima neve",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "I faggi erano in attesa della prima neve.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "campeggio in canoa",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "E noi, guidati dal fratellone, ci recavamo come ogni anno a fare il camping con le canoe.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "giornata sull'acqua fino al promontorio",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "Tutti, con uno sguardo spensierato, galleggiavano un’intera giornata fino al promontorio all’estremo nord del lago.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "aquila dorata",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "Prima di piantare le tende, al crepuscolo, guardavamo con attenzione il cielo per scrutare il volo dell’aquila dorata.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "cena di pesce",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "Mio padre preparava la cena con il pesce che pescavamo durante il tragitto.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "fuoco e stelle cadenti",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 14",
+          "textual_anchor_it": "Eravamo una famiglia unita da una forza surreale, e, scaldati dal fuoco, ci stendevamo a cercare le stelle cadenti.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "orso nero",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 15",
+          "textual_anchor_it": "Durante la notte, ero terrorizzata dai rumori del bosco e facevo attenzione se sentivo se l’orso nero si avvicinava.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "ritorno",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 15",
+          "textual_anchor_it": "Il tempo di ritorno lo passavo a leggere un libro, mentre il mio fratellone vogava con forza.",
+          "anchor_type": "direct_quote"
+        }
+      },
+      {
+        "element": "tempo del lago",
+        "anchor": {
+          "book_slug": "ryokan-piccolo-manifesto",
+          "book_page": "p. 15",
+          "textual_anchor_it": "Il weekend scorreva lento come la corrente del lago.",
+          "anchor_type": "direct_quote"
+        }
+      }
+    ],
+    "after_the_lake": {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 16",
+      "textual_anchor_it": "Lentamente i faggi venivano avvolti dalla neve.",
+      "anchor_type": "direct_quote"
+    }
+  },
+  "lake_without_name": {
+    "note": "Il libro parla del lago anche senza nominarlo. Non dichiara se sia lo stesso lago.",
+    "mentions": [
+      {
+        "book_page": "p. 9",
+        "textual_anchor_it": "Appagate, quando arrivati in cima, si riusciva a scrutare il lago, tutto sembrava così piccolo.",
+        "context": "trekking sul Monte Arasawa"
+      },
+      {
+        "book_page": "p. 27",
+        "textual_anchor_it": "Erano il germogliare dei faggi, i miei occhi brillavano di un verde smeraldo che si confondeva con il colore dell’acqua del lago",
+        "context": "la primavera del luogo d'infanzia, ricordata a Tokyo"
+      },
+      {
+        "book_page": "p. 34",
+        "textual_anchor_it": "sino in riva al lago, dove ballavamo seguendo le musiche che provenivano dal grande albero, con la calma luna che si specchiava sull'acqua.",
+        "context": "lo storico Ryokan vicino al lago, p. 33"
+      }
+    ]
+  },
+  "place_prefecture_note": "Il libro colloca a Gunma la cittadina dell'infanzia (p. 1). Non dichiara la prefettura del lago.",
+  "connections": {
+    "place_file": "places/PlaceProfile_lago-oku-tone.json",
+    "book_file": "books/ryokan-piccolo-manifesto/",
+    "weather_file": "books/ryokan-piccolo-manifesto/narrative-weather.json"
+  },
+  "derived_articles": [
+    {
+      "title": "Ryokan - un video lago Oku-Tone",
+      "date": "2024-04-15",
+      "url": "https://www.studiopeacock.net/2024/04/15/ryokan-un-video-lago-oku-tone/",
+      "publisher": "Casa Editrice Peacock",
+      "video": "https://youtu.be/7RPsLtHHVF4",
+      "note": "Post con il video dedicato al lago Oku-Tone. Il capitolo del libro in cui il lago è nominato è a p. 14."
+    }
+  ]
+}
