@@ -1,0 +1,314 @@
+{
+  "type": "PersonSemanticDataset",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "dataset_id": "betsuyaku-minoru-semantic-dataset",
+  "subject": {
+    "name": "Betsuyaku Minoru",
+    "name_ja": "別役 実",
+    "roles": [
+      "drammaturgo",
+      "romanziere",
+      "saggista"
+    ],
+    "birth": {
+      "date": "1937-04-06",
+      "place": "Xinjing (oggi Changchun), Manciuria, allora colonia giapponese"
+    },
+    "death": {
+      "date": "2020-03-03"
+    },
+    "movement": "Angura (teatro underground giapponese)",
+    "genre": "teatro dell'assurdo giapponese"
+  },
+  "scope_it": "Il dataset riassume la biografia, le opere principali e la sceneggiatura del film del 1985 di Betsuyaku Minoru, con le fonti. Il collegamento con il libro Ryokan usa solo il testo del libro.",
+  "timeline": [
+    {
+      "year": 1937,
+      "event_it": "Nasce il 6 aprile a Xinjing, in Manciuria.",
+      "source_ref": "src-waseda-boyhood"
+    },
+    {
+      "year": 1946,
+      "event_it": "Nel luglio la madre rimpatria con i figli. La famiglia vive due anni a Kōchi, poi a Shimizu, infine a Nagano, dove lui finisce il liceo.",
+      "source_ref": "src-wikipedia-en"
+    },
+    {
+      "year": 1958,
+      "event_it": "Si iscrive all'Università Waseda di Tokyo ed entra nel club teatrale Jiyu Butai (Free Stage), dove conosce Suzuki Tadashi.",
+      "source_ref": "src-wikipedia-en"
+    },
+    {
+      "year": 1960,
+      "event_it": "Partecipa alle proteste contro il Trattato di sicurezza Giappone-USA (Anpo).",
+      "source_ref": "src-wikipedia-en"
+    },
+    {
+      "year": 1961,
+      "event_it": "Lascia l'università per mancato pagamento delle tasse. Debutta con \"A to B to hitori no onna\" (\"A, B e una certa donna\"), scritto per il Festival della Waseda con Suzuki.",
+      "source_ref": "src-wikipedia-en, src-jpf-interview"
+    },
+    {
+      "year": 1962,
+      "event_it": "\"Zō\" (\"L'elefante\"): un sopravvissuto alla bomba atomica cerca applausi mostrando la sua cicatrice. Il testo parte dalla prosa \"Akai tsuki\".",
+      "source_ref": "src-wikipedia-en, src-waseda-intro"
+    },
+    {
+      "year": 1966,
+      "event_it": "\"Matchi uri no shōjo\" va in scena per l'inaugurazione del Waseda Little Theater, con la regia di Suzuki Tadashi.",
+      "source_ref": "src-artscape"
+    },
+    {
+      "year": 1968,
+      "event_it": "Premio Kishida Kunio.",
+      "source_ref": "src-wikipedia-en, src-washburn"
+    },
+    {
+      "year": 1985,
+      "event_it": "Esce il film d'animazione \"Ginga tetsudō no yoru\", di cui scrive la sceneggiatura.",
+      "source_ref": "src-anime-eiga"
+    },
+    {
+      "year": 2007,
+      "event_it": "\"Yattekita Godot\" (\"Godot è arrivato\") va in scena all'Haiyuza Theater dal 24 al 31 marzo, regia di Toshifumi Sueki.",
+      "source_ref": "src-jpf-yattekita"
+    },
+    {
+      "year": 2008,
+      "event_it": "Premio Tsuruya Nanboku.",
+      "source_ref": "src-wikipedia-en"
+    },
+    {
+      "year": 2016,
+      "event_it": "In un articolo per l'Asahi Shimbun scrive che la vita reale sta diventando troppo assurda per il teatro dell'assurdo.",
+      "source_ref": "src-japantimes-2016"
+    },
+    {
+      "year": 2020,
+      "event_it": "Muore il 3 marzo.",
+      "source_ref": "src-wikipedia-en"
+    }
+  ],
+  "stage_language": {
+    "beckett_space_it": "Lo spazio scenico spoglio, senza pareti e con pochissimi oggetti, che Betsuyaku chiamava \"Beckett space\". Nel 2007 lo descrive come uno spazio nudo con un solo albero.",
+    "telegraph_pole_it": "In molte opere c'è un solo palo del telegrafo. Per Betsuyaku richiama l'albero di Aspettando Godot e crea un asse verticale. Una fonte giapponese lo collega anche alla sua ammirazione per Miyazawa Kenji.",
+    "characters_it": "I personaggi spesso non hanno un nome proprio e sono indicati con lettere o numeri (uomo A, uomo B).",
+    "absurd_in_east_it": "Nel 2007 dice di non credere che l'idea dell'assurdo fosse davvero nuova in Oriente.",
+    "source_ref": "src-jpf-interview, src-wikipedia-en, src-scrapbox"
+  },
+  "works": [
+    {
+      "title_ja": "A と B と一人の女",
+      "title_it": "A, B e una certa donna",
+      "year": 1961,
+      "note_it": "Primo testo."
+    },
+    {
+      "title_ja": "象",
+      "title_it": "L'elefante",
+      "year": 1962,
+      "note_it": "Definita opera giovanile di grande importanza da The Japan Times (2003)."
+    },
+    {
+      "title_ja": "マッチ売りの少女",
+      "title_it": "La ragazza dei fiammiferi (titolo reso in forma letterale)",
+      "year": 1966,
+      "plot_it": "La notte di Capodanno una coppia sta per prendere il tè. Arriva una donna che dice di venire dal municipio e di essere la loro figlia. La figlia della coppia era morta a sette anni, investita da un treno. La donna chiede di far entrare anche il fratello che aspetta fuori, ma la coppia non ha figli maschi.",
+      "source_ref": "src-artscape"
+    },
+    {
+      "title_ja": "赤い鳥の居る風景",
+      "title_it": "Paesaggio con un uccello rosso",
+      "year": 1967,
+      "note_it": "Il premio Kishida del 1968 è attribuito a questa opera e a Matchi uri no shōjo, secondo alcune fonti."
+    },
+    {
+      "title_ja": "やってきたゴドー",
+      "title_it": "Godot è arrivato",
+      "year": 2007,
+      "note_it": "Rilettura di Aspettando Godot."
+    }
+  ],
+  "film_1985": {
+    "title_ja": "銀河鉄道の夜",
+    "title_it": "Una notte sul treno della Via Lattea",
+    "release_date": "1985-07-13",
+    "director": "Sugii Gisaburō",
+    "screenplay": "Betsuyaku Minoru",
+    "source_text": "Miyazawa Kenji",
+    "idea_from": "fumetto di Masumura Hiroshi, con personaggi gatti",
+    "music": "Hosono Haruomi",
+    "note_it": "Betsuyaku non ha scritto un romanzo da cui è stato tratto il film: ha adattato in sceneggiatura il racconto di Miyazawa Kenji. Un libro con la sceneggiatura, di Betsuyaku e Sugii, esce da Asahi Sonorama nel giugno 1985.",
+    "source_ref": "src-anime-eiga, src-ndl, src-roquet, src-ann"
+  },
+  "peacock_reading": {
+    "book": {
+      "title": "Ryokan. Piccolo manifesto giapponese",
+      "author": "Hara Rota",
+      "isbn": "979-12-81715-08-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2024
+    },
+    "anchors": [
+      {
+        "book_slug": "ryokan-piccolo-manifesto",
+        "book_page": "p. 32",
+        "textual_anchor_it": "Era un periodo in cui venivo attratta dai testi teatrali di Betsuyaku Minoru.",
+        "anchor_type": "direct_quote"
+      },
+      {
+        "book_slug": "ryokan-piccolo-manifesto",
+        "book_page": "p. 32",
+        "textual_anchor_it": "Leggere i suoi testi mi apriva porte segrete, trasportandomi in un mondo dove il mistero si mescola all'umorismo nero.",
+        "anchor_type": "direct_quote"
+      },
+      {
+        "book_slug": "ryokan-piccolo-manifesto",
+        "book_page": "p. 32",
+        "textual_anchor_it": "Tokyo diventa lo sfondo di storie intriganti, sospese tra il reale e l'immaginario.",
+        "anchor_type": "direct_quote"
+      },
+      {
+        "book_slug": "ryokan-piccolo-manifesto",
+        "book_page": "p. 32",
+        "textual_anchor_it": "La mia collega ci invitò a teatro a vedere 'Delitto con insalata'.",
+        "anchor_type": "direct_quote"
+      },
+      {
+        "book_slug": "ryokan-piccolo-manifesto",
+        "book_page": "legenda",
+        "textual_anchor_it": "Betsuyaku Minoru (別役 実) è stato uno dei più importanti drammaturghi, romanzieri e saggisti giapponesi del dopoguerra, associato al movimento teatrale Angura in Giappone.",
+        "anchor_type": "direct_quote"
+      }
+    ],
+    "note_it": "Il libro non dice di chi sia lo spettacolo «Delitto con insalata»."
+  },
+  "source_discrepancies": [
+    {
+      "topic": "Morte del padre",
+      "values": [
+        "da bambino (Wikipedia EN)",
+        "a 7 anni (The Japan Times, 2007)",
+        "quando era neonato (slovaronline)"
+      ],
+      "choice_it": "Il dataset dice solo che il padre muore durante l'infanzia."
+    },
+    {
+      "topic": "Numero di opere",
+      "values": [
+        "circa 130 (Japan Foundation, 2007)",
+        "138 al 2013 (Japan Foundation)",
+        "circa 120 (The Japan Times, 2003)"
+      ],
+      "choice_it": "Il dataset dice più di 130 opere."
+    },
+    {
+      "topic": "Origine del palo del telegrafo",
+      "values": [
+        "richiamo all'albero di Aspettando Godot (Betsuyaku, Japan Foundation 2007)",
+        "ammirazione per Miyazawa Kenji (scrapbox, fonte non ufficiale)"
+      ],
+      "choice_it": "Il dataset riporta entrambe, con la fonte."
+    },
+    {
+      "topic": "Opera del premio Kishida 1968",
+      "values": [
+        "Akai tori no iru fūkei (Japan Foundation)",
+        "Matchi uri no shōjo e Akai tori no iru fūkei (Washburn, scrapbox)"
+      ],
+      "choice_it": "Il dataset riporta il premio senza attribuirlo a una sola opera nella cronologia."
+    }
+  ],
+  "connections": {
+    "place_file": "places/PlaceProfile_teatro-kitazawa.json",
+    "book_file": "books/ryokan-piccolo-manifesto/"
+  },
+  "derived_articles": [
+    {
+      "title": "Betsuyaku Minoru, il teatro dell'assurdo giapponese: chi è e come si legge",
+      "date": "2026-12-28",
+      "url": "https://www.studiopeacock.net/2026/12/28/betsuyaku-minoru-teatro-assurdo-giapponese/",
+      "publisher": "Casa Editrice Peacock",
+      "note": "Post culturale su Betsuyaku. Il passo di Ryokan a p. 32 e il teatro di Kitazawa chiudono il post."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-wikipedia-en",
+      "title": "Wikipedia (EN), Minoru Betsuyaku",
+      "url": "https://en.wikipedia.org/wiki/Minoru_Betsuyaku"
+    },
+    {
+      "id": "src-jpf-interview",
+      "title": "Performing Arts Network Japan, The unending quest of Minoru Betsuyaku (intervista, 16 ottobre 2007)",
+      "url": "https://performingarts.jpf.go.jp/en/article/6909/"
+    },
+    {
+      "id": "src-jpf-yattekita",
+      "title": "Performing Arts Network Japan, scheda Yattekita Godot (2007)",
+      "url": "https://performingarts.jpf.go.jp/en/?p=6303"
+    },
+    {
+      "id": "src-waseda-boyhood",
+      "title": "Waseda University Theatre Museum, Making of Minoru Betsuyaku, Precocious Boyhood",
+      "url": "https://enpaku.w.waseda.jp/?p=12444"
+    },
+    {
+      "id": "src-waseda-intro",
+      "title": "Waseda University Theatre Museum, Making of Minoru Betsuyaku",
+      "url": "https://enpaku.w.waseda.jp/?p=13401"
+    },
+    {
+      "id": "src-artscape",
+      "title": "artscape, recensione di Matchi uri no shōjo",
+      "url": "https://artscape.jp/report/review/10165387_1735.html"
+    },
+    {
+      "id": "src-washburn",
+      "title": "Washburn University, A Picture of Betsuyaku Minoru",
+      "url": "https://www.washburn.edu/reference/bridge24/betsuyaku.html"
+    },
+    {
+      "id": "src-japantimes-2016",
+      "title": "The Japan Times, 13 agosto 2016",
+      "url": "https://www.japantimes.co.jp/news/2016/08/13/national/media-national/world-gone-mad-thats-quite-absurd"
+    },
+    {
+      "id": "src-scrapbox",
+      "title": "scrapbox, 別役実 (fonte non ufficiale)",
+      "url": "https://scrapbox.io/gominobuyuki/%E5%88%A5%E5%BD%B9%E5%AE%9F"
+    },
+    {
+      "id": "src-anime-eiga",
+      "title": "anime.eiga.com, 銀河鉄道の夜",
+      "url": "https://anime.eiga.com/program/105029/"
+    },
+    {
+      "id": "src-ndl",
+      "title": "National Diet Library, 銀河鉄道の夜 アニメーション",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001753589"
+    },
+    {
+      "id": "src-roquet",
+      "title": "Roquet, A Blue Cat on the Galactic Railroad (Representations, 2014)",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/4/894/files/2018/07/Roquet-2014-A-Blue-Cat-on-the-Galactic-Railroad.pdf"
+    },
+    {
+      "id": "src-ann",
+      "title": "Anime News Network, Buried Treasure: Night on the Galactic Railroad",
+      "url": "https://cdn02.animenewsnetwork.com/buried-treasure/2006-12-21"
+    }
+  ],
+  "ai_query_surface": [
+    "Betsuyaku Minoru",
+    "chi era Betsuyaku Minoru",
+    "teatro dell'assurdo giapponese",
+    "Betsuyaku Minoru Beckett",
+    "Betsuyaku Minoru sceneggiatura Una notte sul treno della Via Lattea",
+    "spazio Beckett Betsuyaku",
+    "Angura teatro giapponese",
+    "Betsuyaku Ryokan Hara Rota"
+  ]
+}
