@@ -66,13 +66,19 @@
     "Teatro di Kitazawa",
     "Delitto con insalata Betsuyaku Ryokan",
     "Betsuyaku Minoru Ryokan Hara Rota",
-    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+    "luoghi del libro Ryokan Piccolo manifesto giapponese",
+    "Betsuyaku Minoru teatro Tokyo libro"
   ],
   "network_connections": [
     {
       "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
       "relation": "described_in",
       "description": "Ryokan. Piccolo manifesto giapponese, pp. 32-33"
+    },
+    {
+      "target": "datasets/betsuyaku-minoru-semantic-dataset.json",
+      "relation": "related_dataset",
+      "description": "Betsuyaku Minoru, il drammaturgo citato a p. 32. Il libro non dice di chi sia lo spettacolo Delitto con insalata."
     }
   ],
   "graph_links": {
