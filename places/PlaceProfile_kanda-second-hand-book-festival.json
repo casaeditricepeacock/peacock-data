@@ -1,0 +1,84 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "kanda_second_hand_book_festival",
+  "label": "Kanda Second hand Book Festival, Tokyo — la caccia al tesoro nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Kanda Second hand Book Festival",
+    "city": "Tokyo",
+    "district": "Kanda",
+    "country": "Giappone",
+    "type": "festival del libro usato",
+    "note": "Tutti i dati di questo file sono quelli del libro."
+  },
+  "in_the_book": {
+    "summary": "A ottobre le strade del quartiere si riempiono di bancarelle di libri usati. La protagonista passa il pomeriggio con Rie, con tappa fissa alla caffetteria Brasiliana. Trova un libro di Hemingway. La folla la separa da Rie, che non ritroverà."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 51",
+      "textual_anchor_it": "In ottobre, a salutare l’estate, c’è un appuntamento imprendibile: il Kanda Second hand Book Festival.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 51",
+      "textual_anchor_it": "Le strade del quartiere vengono addobbate da insegne colorate, con bancarelle piene di libri di seconda mano, stampe e vecchie cartoline.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 51",
+      "textual_anchor_it": "Una tappa fissa quando frequentavamo quel quartiere era la caffetteria Brasiliana.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 51",
+      "textual_anchor_it": "Tra le cassette di libri usati, trovai un libro di Hemingway.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 52",
+      "textual_anchor_it": "Come una corrente in piena ci trascinava via, mi girai e persi di vista Rie.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 54",
+      "textual_anchor_it": "Questa volta sapevo che non sarebbe più tornata.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Kanda Second hand Book Festival",
+    "festa libro usato Tokyo Kanda libro",
+    "Kanda Ryokan Hara Rota",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "described_in",
+      "description": "Ryokan. Piccolo manifesto giapponese, pp. 51-54"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Kanda Second hand Book Festival: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. A ottobre le strade del quartiere si riempiono di bancarelle di libri usati. La protagonista passa il pomeriggio con Rie, con tappa fissa alla caffetteria Brasiliana. Trova un libro di Hemingway. La folla la separa da Rie, che non ritroverà."
+}
