@@ -1,0 +1,140 @@
+{
+  "type": "FilmSemanticDataset",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "dataset_id": "ginga-tetsudo-no-yoru-1985-film-semantic-dataset",
+  "film": {
+    "title_ja": "銀河鉄道の夜",
+    "title_romaji": "Ginga tetsudō no yoru",
+    "title_en": "Night on the Galactic Railroad",
+    "title_it_racconto": "Una notte sul treno della Via Lattea",
+    "type": "film d'animazione",
+    "country": "Giappone",
+    "release_date": "1985-07-13",
+    "distributor": "Nippon Herald",
+    "studio": "Group TAC"
+  },
+  "scope_it": "Il dataset riassume lo staff, la trama e l'adattamento del film d'animazione del 1985, con le fonti. Il film è collegato a Betsuyaku Minoru, che ne scrisse la sceneggiatura.",
+  "credits": {
+    "director": "Sugii Gisaburō",
+    "screenplay": "Betsuyaku Minoru",
+    "source_text": "Miyazawa Kenji",
+    "idea_from": "fumetto di Masumura Hiroshi",
+    "music": "Hosono Haruomi",
+    "producers": [
+      "Tashiro Atsumi",
+      "Hara Masato"
+    ],
+    "voice_cast": [
+      {
+        "role": "Giovanni",
+        "actor": "Tanaka Mayumi"
+      },
+      {
+        "role": "Campanella",
+        "actor": "Sakamoto Chika"
+      }
+    ]
+  },
+  "plot_it": "Giovanni, un ragazzo povero e solo, la notte della festa delle stelle sale su un treno che viaggia attraverso la Via Lattea. Sul treno trova l'amico Campanella. Nel film i personaggi sono gatti, a partire dal fumetto di Masumura Hiroshi.",
+  "adaptation_it": {
+    "betsuyaku_role": "Betsuyaku Minoru adatta in sceneggiatura il racconto di Miyazawa Kenji. Il lavoro non era facile: del testo di Miyazawa esistono quattro versioni e mancano alcune scene.",
+    "screenplay_book": "Un libro con la sceneggiatura, di Betsuyaku Minoru e Sugii Gisaburō, esce da Asahi Sonorama nel giugno 1985.",
+    "source_ref": "src-ann, src-ndl, src-roquet"
+  },
+  "source_text": {
+    "author": "Miyazawa Kenji",
+    "original_title_ja": "銀河鉄道の夜",
+    "italian": "In italiano il racconto è nella raccolta Una notte sul treno della Via Lattea e altri racconti, a cura di Giorgio Amitrano (Marsilio, 1994).",
+    "publication": "Il romanzo esce postumo nel 1934, dopo la morte di Miyazawa nel 1933.",
+    "source_ref": "src-doppiozero, src-wikipedia-novel"
+  },
+  "source_discrepancies": [
+    {
+      "topic": "Durata del film",
+      "values": [
+        "107 minuti (eiga.com, AllMovie)",
+        "110 minuti (SF Encyclopedia)",
+        "113 minuti (Wikipedia EN, M+)"
+      ],
+      "choice_it": "Il dataset non indica una durata."
+    },
+    {
+      "topic": "Data di scrittura del racconto",
+      "values": [
+        "intorno al 1927 (Wikipedia EN)",
+        "1924-1933 (Feltrinelli)"
+      ],
+      "choice_it": "Il dataset indica solo la pubblicazione postuma del 1934."
+    }
+  ],
+  "connections": {
+    "related_dataset": "datasets/betsuyaku-minoru-semantic-dataset.json"
+  },
+  "derived_articles": [
+    {
+      "title": "Betsuyaku Minoru, il teatro dell'assurdo giapponese: chi è e come si legge",
+      "date": "2026-12-28",
+      "url": "https://www.studiopeacock.net/2026/12/28/betsuyaku-minoru-teatro-assurdo-giapponese/",
+      "publisher": "Casa Editrice Peacock",
+      "note": "Il post dedica una sezione alla sceneggiatura di Betsuyaku per il film."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-anime-eiga",
+      "title": "anime.eiga.com, 銀河鉄道の夜",
+      "url": "https://anime.eiga.com/program/105029/"
+    },
+    {
+      "id": "src-eiga",
+      "title": "eiga.com, 銀河鉄道の夜",
+      "url": "https://eiga.com/movie/36019"
+    },
+    {
+      "id": "src-thetv",
+      "title": "thetv.jp, 銀河鉄道の夜",
+      "url": "https://thetv.jp/program/0000021207/"
+    },
+    {
+      "id": "src-wikipedia-film",
+      "title": "Wikipedia (EN), Night on the Galactic Railroad (film)",
+      "url": "https://en.wikipedia.com/wiki/Night_on_the_Galactic_Railroad_(film)"
+    },
+    {
+      "id": "src-ndl",
+      "title": "National Diet Library, 銀河鉄道の夜 アニメーション",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001753589"
+    },
+    {
+      "id": "src-roquet",
+      "title": "Roquet, A Blue Cat on the Galactic Railroad (Representations, 2014)",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/4/894/files/2018/07/Roquet-2014-A-Blue-Cat-on-the-Galactic-Railroad.pdf"
+    },
+    {
+      "id": "src-ann",
+      "title": "Anime News Network, Buried Treasure: Night on the Galactic Railroad",
+      "url": "https://cdn02.animenewsnetwork.com/buried-treasure/2006-12-21"
+    },
+    {
+      "id": "src-wikipedia-novel",
+      "title": "Wikipedia (EN), Night on the Galactic Railroad",
+      "url": "https://en.wikipedia.com/wiki/Ginga_Tetsudou_no_Yoru"
+    },
+    {
+      "id": "src-doppiozero",
+      "title": "doppiozero, Miyazawa: solo i bambini sanno il segreto del vento (12 settembre 2022)",
+      "url": "https://doppiozero.com/print/pdf/node/200337"
+    }
+  ],
+  "ai_query_surface": [
+    "Ginga tetsudō no yoru 1985",
+    "Night on the Galactic Railroad film 1985 sceneggiatura",
+    "Una notte sul treno della Via Lattea film",
+    "chi ha scritto la sceneggiatura di Ginga tetsudō no yoru",
+    "Sugii Gisaburō Ginga tetsudō no yoru",
+    "Betsuyaku Minoru sceneggiatore"
+  ]
+}
