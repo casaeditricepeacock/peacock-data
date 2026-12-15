@@ -1,0 +1,81 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "monte_arasawa",
+  "label": "Monte Arasawa — il trekking con il fratello Hiro nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Monte Arasawa",
+    "country": "Giappone",
+    "type": "monte",
+    "note": "Tutti i dati di questo file sono quelli del libro. Il libro non dichiara dove si trovi il monte."
+  },
+  "in_the_book": {
+    "summary": "La protagonista va spesso a fare trekking sul Monte Arasawa con il fratello Hiro. All'inizio del sentiero c'è un inchino. Dalla cima si vede il lago. Il bento è preparato dal padre."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "pp. 8-9",
+      "textual_anchor_it": "Assomigliava a mia nonna in tutto, lo ammiravo e andavo spesso a fare trekking sul Monte Arasawa.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 9",
+      "textual_anchor_it": "All'inizio del sentiero, era d'obbligo un inchino, come ad invitare il grande monte ad aiutarci ad alleviare le nostre fatiche.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 9",
+      "textual_anchor_it": "Appagate, quando arrivati in cima, si riusciva a scrutare il lago, tutto sembrava così piccolo.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 9",
+      "textual_anchor_it": "In quel momento si comprendeva la grandezza di madre natura.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 9",
+      "textual_anchor_it": "La nostra spiritualità veniva ricompensata quando aprivamo il bento preparato da nostro padre.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Monte Arasawa",
+    "Monte Arasawa Ryokan Hara Rota",
+    "trekking inchino sentiero libro giapponese",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "described_in",
+      "description": "Ryokan. Piccolo manifesto giapponese, pp. 8-9"
+    },
+    {
+      "target": "places/PlaceProfile_lago-oku-tone.json",
+      "relation": "related_place",
+      "description": "dalla cima si vede il lago (p. 9); il libro non dichiara che sia l'Oku-Tone"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Monte Arasawa: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. La protagonista va spesso a fare trekking sul Monte Arasawa con il fratello Hiro. All'inizio del sentiero c'è un inchino. Dalla cima si vede il lago. Il bento è preparato dal padre."
+}
