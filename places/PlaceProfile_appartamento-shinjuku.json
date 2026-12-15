@@ -1,0 +1,96 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "appartamento_shinjuku",
+  "label": "Appartamento di Shinjuku, Tokyo — la casa di Hara Rota e Rie nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Appartamento di Shinjuku",
+    "city": "Tokyo",
+    "district": "Shinjuku",
+    "country": "Giappone",
+    "type": "appartamento",
+    "note": "Tutti i dati di questo file sono quelli del libro."
+  },
+  "in_the_book": {
+    "summary": "Un appartamento di 7 tatami con vetrate intorno, dove Rie si trasferisce dopo due giorni. Hanno un solo futon, una cucina minuscola e una gatta, vietata dal regolamento del condominio. Le domeniche iniziano con il caffè della moka."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 8",
+      "textual_anchor_it": "Il mio appartamento a Shinjuku era di soli 7 畳 tatami, un luogo corridoio largo due metri che girava il perimetro della casa.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 8",
+      "textual_anchor_it": "Tutt'intorno c'erano vetrate, e una luce accecante ci avvolgeva, rendendolo uno spazio immenso.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 8",
+      "textual_anchor_it": "Dopo due giorni, si trasferì nel mio appartamento.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 8",
+      "textual_anchor_it": "Avevamo un unico futon dove dormire.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 8",
+      "textual_anchor_it": "Senza la sveglia, Rie mi invitava ad alzarmi con il profumo del caffè appena uscito dalla moka.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 20",
+      "textual_anchor_it": "non potevo rischiare di creare problemi con i condomini, soprattutto considerando che avevamo il gatto, vietato dal regolamento.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 23",
+      "textual_anchor_it": "la cucina che avevo era talmente piccola che mi consentiva a malapena di cucinare una zuppa di miso.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 29",
+      "textual_anchor_it": "la pioggia spinta dal vento sbatteva sulle vetrate del nostro piccolo appartamento, trasformandolo in una barca in mezzo ad una tempesta.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Appartamento di Shinjuku",
+    "Shinjuku Ryokan Hara Rota",
+    "appartamento 7 tatami libro giapponese",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "places/PlaceProfile_stazione-shinjuku.json",
+      "relation": "related_place",
+      "description": "la stazione di Shinjuku, dove la protagonista parcheggia la bicicletta (p. 20)"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Appartamento di Shinjuku: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. Un appartamento di 7 tatami con vetrate intorno, dove Rie si trasferisce dopo due giorni. Hanno un solo futon, una cucina minuscola e una gatta, vietata dal regolamento del condominio. Le domeniche iniziano con il caffè della moka."
+}
