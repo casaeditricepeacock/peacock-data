@@ -1,0 +1,78 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "stazione_shinjuku",
+  "label": "Stazione di Shinjuku, Tokyo — il sassofono di Carlo nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Stazione di Shinjuku",
+    "city": "Tokyo",
+    "district": "Shinjuku",
+    "country": "Giappone",
+    "type": "stazione",
+    "note": "Tutti i dati di questo file sono quelli del libro. Il libro dice che il gruppo jazz suonava fuori dalla stazione della metro, subito dopo il parcheggio della bicicletta."
+  },
+  "in_the_book": {
+    "summary": "La protagonista compra una bicicletta e trova un parcheggio vicino alla stazione di Shinjuku. Un giorno, parcheggiando, sente un gruppo jazz fuori dalla stazione della metro e riconosce il fratello Carlo al sassofono. Per quasi due settimane, tornando a casa la sera, sente il suono del sassofono."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 20",
+      "textual_anchor_it": "Lo trovai vicino alla stazione di Shinjuku; era un po’ scomodo e costoso, ma non avevo alternative.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 20",
+      "textual_anchor_it": "Un giorno, parcheggiando la bici, fui attratta da un gruppo di ragazzi che suonava musica jazz fuori dalla stazione della metro, e con mio stupore riconobbi mio fratello Carlo intento e impacciato a suonare il sassofono.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 20",
+      "textual_anchor_it": "Non lo vedevo da anni, e alla fine andammo a bere una birra insieme.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 21",
+      "textual_anchor_it": "Per quasi due settimane, quando tornavo a casa la sera, sentivo il suono del sassofono.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 21",
+      "textual_anchor_it": "Non ebbi più il coraggio di fermarmi, ma il mio passo si allontanava lentamente, mentre cercavo di percepire fino in fondo la sua tristezza.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Stazione di Shinjuku",
+    "Shinjuku sassofono Ryokan",
+    "Carlo sassofono Ryokan Hara Rota",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "places/PlaceProfile_appartamento-shinjuku.json",
+      "relation": "related_place",
+      "description": "l'appartamento di Shinjuku, dove la protagonista torna ogni sera (pp. 20-21)"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Stazione di Shinjuku: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. La protagonista compra una bicicletta e trova un parcheggio vicino alla stazione di Shinjuku. Un giorno, parcheggiando, sente un gruppo jazz fuori dalla stazione della metro e riconosce il fratello Carlo al sassofono. Per quasi due settimane, tornando a casa la sera, sente il suono del sassofono."
+}
