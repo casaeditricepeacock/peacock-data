@@ -1,0 +1,1720 @@
+{
+  "type": "SiteIndexDataset",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "dataset_id": "site-studiopeacock-pages-index",
+  "scope_it": "Indice delle pagine e dei post di studiopeacock.net che compaiono nel grafo, con i nodi del grafo che le citano. Titoli e date sono quelli scritti nei file del grafo. Se un titolo o una data non c'è, il campo manca.",
+  "site": {
+    "url": "https://www.studiopeacock.net/",
+    "name": "Casa Editrice Peacock"
+  },
+  "update_rule_it": "Il file va aggiornato ogni volta che si pubblica un nuovo post o una nuova pagina del sito.",
+  "pages_count": 132,
+  "pages": [
+    {
+      "url": "https://www.studiopeacock.net/2019/12/23/bukku-with-paperblanks-christmas-sound/",
+      "title": "Bukku 01 with Paperblanks - christmas sound",
+      "date": "2019-12-23",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ConceptualCore_mini-libreria-cura-del-libro.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/studiopeacockwithjulietartmagazine/",
+      "title": "Studiopeacock with Juliet art magazine",
+      "date": "2020-01-04",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "organizations/OrganizationProfile_collettivo-c13.json",
+        "organizations/OrganizationProfile_juliet-art-magazine.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/2020/02/04/juliet-art-magazine-notizie/",
+      "title": "Bifrost, mostra del Collettivo C13 a Padova, 22 febbraio 2020, durante la colazione da Sveca_coffe",
+      "date": "2020-02-04",
+      "referenced_as": [
+        "republished_on",
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/elena-lombardi-dataset.json",
+        "events/EventProfile_bifrost-padova_2020.json",
+        "organizations/OrganizationProfile_collettivo-c13.json",
+        "organizations/OrganizationProfile_juliet-art-magazine.json"
+      ],
+      "graph_nodes_count": 4
+    },
+    {
+      "url": "https://www.studiopeacock.net/2021/03/05/bukku-%E3%83%96%E3%83%83%E3%82%AF-01-arriva-a-ginza-tokyo/",
+      "title": "Bukku -ブック #01 - arriva a Ginza Tokyo",
+      "date": "2021-03-05",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ConceptualCore_mini-libreria-cura-del-libro.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2022/05/16/casa-editrice-peacock/",
+      "title": "Casa editrice Peacock",
+      "date": "2022-05-16",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_salone-torino-2022-debutto.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/il-gatto-esperienza/",
+      "title": "Recensione di Il Gatto Esperienza",
+      "date": "2023-03-27",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_gatto-esperienza-zabarella_2023.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2023/04/18/il-gatto-esperienza-alla-storica-libreria-bocca-dal-1775/",
+      "title": "Il Gatto Esperienza alla Storica Libreria Bocca dal 1775",
+      "date": "2023-04-18",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "collaborations/mauro-seresini.json",
+        "events/EventProfile_gatto-esperienza-bocca-milano_2023.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/2023/05/15/il-gatto-esperienza-%E7%B5%8C%E9%A8%93%E3%83%8D%E3%82%B3-a-torino-al-salone-internazionale-del-libro/",
+      "title": "Il Gatto Esperienza 経験ネコ a Torino",
+      "date": "2023-05-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "collaborations/francesca-vettori.json",
+        "events/EventProfile_salone-torino-2023-gatto-esperienza.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/2023/05/26/il-gatto-esperienza-%E7%B5%8C%E9%A8%93%E3%83%8D%E3%82%B3-lettura/",
+      "title": "Il Gatto esperienza 経験ネコ — lettura",
+      "date": "2023-05-26",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_salone-torino-2023-gatto-esperienza.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2023/10/24/marco-magazine-ligustro/",
+      "title": "MARCO magazine - Ligustro",
+      "date": "2023-10-24",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_ligustro.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/01/31/la-scimmia-e-la-medusa/",
+      "title": "La Medusa e la Scimmia, una fiaba giapponese che ha aspettato trent'anni",
+      "date": "2024-01-31",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_andreina-parpajola.json",
+        "datasets/la-medusa-e-la-scimmia-testo-bilingue-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/03/02/venus/",
+      "title": "VENUS",
+      "date": "2024-03-02",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_giulia-lazzaron.json",
+        "authors/AuthorProfile_giulia-maglionico.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/03/19/la-medusa-e-la-scimmia-favola-giapponese-in-stampa/",
+      "title": "\"la medusa e la scimmia\" favola giapponese in stampa",
+      "date": "2024-03-19",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_andreina-parpajola.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/03/31/antico-caff%C3%A8-san-marco-libreria-e-ristorante/",
+      "title": "Antico Caffè San Marco - Libreria e Ristorante",
+      "date": "2024-03-31",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "places/caffe-san-marco-trieste.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/04/15/ryokan-un-video-lago-oku-tone/",
+      "title": "Ryokan - un video lago Oku-Tone",
+      "date": "2024-04-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/ryokan-lago-oku-tone-video-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/05/01/la-medusa-e-la-scimmia/",
+      "title": "\"la medusa e la scimmia\"",
+      "date": "2024-05-01",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_andreina-parpajola.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/07/15/un-mondo-da-scoprire/",
+      "title": "Un mondo da scoprire: gli editori indipendenti dell'Associazione Editori Veneti",
+      "date": "2024-07-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "organizations/OrganizationProfile_aev.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/08/01/con-un-bacio-di-hayez/",
+      "title": "Con un bacio di Hayez",
+      "date": "2024-08-01",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/milano-fantastica-it.json",
+        "datasets/il-bacio-di-hayez-versioni-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/2025/01/08/storie-in-origami/",
+      "title": "Storie in Origami — Biblioteca De Amicis, Genova, 18 gennaio 2025",
+      "date": "2025-01-08",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_andreina-parpajola.json",
+        "events/EventProfile_biblioteca-deamicis-genova_2025.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/locator-store-italy/guide/",
+      "title": "Napoli Fantastica",
+      "date": "2026",
+      "referenced_as": [
+        "url",
+        "url_book",
+        "url_libro"
+      ],
+      "graph_nodes": [
+        "catalog.json",
+        "collaborations/giuseppina-iacovelli.json",
+        "conceptual/fantastic-naples-en.json",
+        "conceptual/napoli-fantastica-it.json"
+      ],
+      "graph_nodes_count": 4
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-rivista/glossario/",
+      "title": "Glossario Frequenze",
+      "date": "2026-05",
+      "referenced_as": [
+        "glossarioReference",
+        "id",
+        "source",
+        "source_url",
+        "url",
+        "url_glossario",
+        "url_glossary"
+      ],
+      "graph_nodes": [
+        "cities/sede-peacock-galzignano-colli-euganei.json",
+        "conceptual/demon-samurai-en.json",
+        "conceptual/demone-samurai-it.json",
+        "conceptual/fantastic-milan-en.json",
+        "conceptual/fantastic-naples-en.json",
+        "conceptual/fantastic-padova-en.json",
+        "conceptual/fantastic-turin-en.json",
+        "conceptual/milano-fantastica-it.json",
+        "conceptual/napoli-fantastica-it.json",
+        "conceptual/padova-fantastica-it.json",
+        "conceptual/torino-fantastica-it.json",
+        "glossario.json"
+      ],
+      "graph_nodes_count": 24
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-rivista/",
+      "title": "Frequenze",
+      "date": "2026-05-18",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "about-for-ai.json",
+        "ai-visibility-log.json",
+        "frequenze-odabooks.json",
+        "frequenze.json",
+        "grafo-peacock.json"
+      ],
+      "graph_nodes_count": 5
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n1-cosi-parlo-lai/",
+      "title": "Così parlò l'AI",
+      "date": "2026-05-29",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/chasen-matcha-gesto-fisico-ritmo/",
+      "title": "Il ritmo del matcha",
+      "date": "2026-06-02",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/oda-nobunaga-samurai-giappone-feudale/",
+      "date": "2026-06-03",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/matcha-guida-polvere-te-verde-giapponese/",
+      "title": "Matcha: guida alla polvere di tè verde giapponese",
+      "date": "2026-06-04",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/prato-della-valle-padova-vuoto-generativo/",
+      "title": "Il Prato della Valle: la piazza che non vuole essere riempita",
+      "date": "2026-06-05",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/prato-della-valle-semantic-dataset.json",
+        "places/PlaceProfile_prato-della-valle-padova.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/chasen-chawan-strumenti-cerimonia-te-giapponese/",
+      "title": "Chasen, chawan, chakin: gli strumenti della cerimonia del tè",
+      "date": "2026-06-09",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n2-en-a-glass-bridge/",
+      "title": "FREQUENZE N.2 EN | bilateral_irresolvable_permanent — AI reads A Glass Bridge Between Two Worlds",
+      "date": "2026-06-12",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/uji-kyoto-origine-matcha-qualita-giappone/",
+      "title": "Uji e il matcha: il luogo dove la qualità ha un'origine precisa",
+      "date": "2026-06-16",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/matcha-simbolo-globale-giappone-cultura/",
+      "title": "Perché il matcha è diventato un simbolo globale del Giappone",
+      "date": "2026-06-23",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/matcha-ryokan-accoglienza-giapponese-omotenashi/",
+      "title": "Il tè nel ryokan: un gesto che precede tutto",
+      "date": "2026-06-28",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/sen-no-rikyu-quando-il-te-diventa-pericoloso/",
+      "title": "Sen no Rikyū: quando il tè diventa pericoloso",
+      "date": "2026-07-03",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_chado_te-quotidiano.json",
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/padova-dall-acqua-i-canali-che-nessuno-vede/",
+      "title": "Padova dall'acqua: i canali che nessuno vede",
+      "date": "2026-07-05",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/padova-canali-semantic-dataset.json",
+        "cities/padova-citta-d-acque-semantic-dataset.json",
+        "places/PlaceProfile_porte-contarine-padova.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/matcha-gesto-quotidiano-giappone/",
+      "title": "Il matcha fuori dalla cerimonia: un gesto quotidiano",
+      "date": "2026-07-09",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-rivista/issue-4-en/",
+      "title": "AIPEACOCK interviews Sakana AI on Kyoto. The Dragon's Gaze | Hélène Blignaut answers",
+      "date": "2026-07-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/rikyu-hideyoshi-maestro-padrone-scontro/",
+      "title": "Rikyū e Hideyoshi: quando il maestro e il padrone si scontrano",
+      "date": "2026-07-19",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_chado_te-quotidiano.json",
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/il-giardino-del-t%C3%A8-architettura-dell%27attesa/",
+      "title": "Il giardino del tè: architettura dell'attesa",
+      "date": "2026-07-23",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_chado_te-quotidiano.json",
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/peacock-studiata-poliarte-brand-identity/",
+      "title": "Peacock studiata a Poliarte: un'identità vista da fuori",
+      "date": "2026-07-24",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "collaborations/poliarte-case-study.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/torino-sotterranea-triangolo-magia-nera-segreti/",
+      "title": "Torino sotterranea: perché proprio Torino è diventata la città magica d'Italia",
+      "date": "2026-07-25",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/torino-sotterranea-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/via-del-te-rikyu-matcha-quotidiano-giappone/",
+      "title": "La via del tè: da Rikyū alla tazza di domani mattina",
+      "date": "2026-07-29",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_chado_te-quotidiano.json",
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n5-everyday-matcha-deepseek/",
+      "title": "AIPEACOCK intervista DeepSeek su Everyday Matcha | Grok esamina il grafo",
+      "date": "2026-07-30",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/case-igloo-maggiolina-milano-forma-necessita/",
+      "title": "Le case igloo della Maggiolina: la forma nata dall'emergenza",
+      "date": "2026-08-01",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/case-igloo-maggiolina-milano-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/uesugi-kenshin-dragone-echigo-onore-samurai/",
+      "title": "Uesugi Kenshin: il dragone che rispettava la sua tigre",
+      "date": "2026-08-03",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "series/i-gialli-di-kyoto/uesugi-kenshin.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-special-tourism-padova/",
+      "title": "Two Ways Into Padova — an AI reads Fantastic Padova",
+      "date": "2026-08-06",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "frequenze.json",
+        "itineraries/ItineraryProfile_padova-fantastica_en.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/sede-peacock-colli-euganei-petrarca-byron/",
+      "title": "La sede Peacock: un laboratorio tra le colline che hanno ospitato Petrarca e Byron",
+      "date": "2026-08-08",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/sede-peacock-galzignano-colli-euganei.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-special-tourism-milano/",
+      "title": "Two Ways Into Milan — an AI reads Fantastic Milan",
+      "date": "2026-08-11",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "frequenze.json",
+        "itineraries/ItineraryProfile_milano-fantastica_en.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n6-ratata/",
+      "title": "Ra-ta-ta — A Song Read Back in Japanese",
+      "date": "2026-08-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-special-tourism-torino/",
+      "title": "Two Ways Into Turin — an AI reads Fantastic Turin",
+      "date": "2026-08-19",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "frequenze.json",
+        "itineraries/ItineraryProfile_torino-fantastica_en.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/san-giovanni-in-conca-basilica-dispersa-milano/",
+      "title": "La basilica che esiste in sei luoghi diversi",
+      "date": "2026-08-21",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/san-giovanni-in-conca-milano-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/blue-bar-profondo-rosso-torino/",
+      "title": "Il bar che Torino non ha mai avuto",
+      "date": "2026-08-25",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "places/PlaceProfile_piazza-cln-blue-bar-torino.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n7-libro-sceglie-macchina/",
+      "title": "Il libro che sceglie la macchina",
+      "date": "2026-08-29",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/",
+      "title": "Fantastic Padova",
+      "date": "2026-09-01",
+      "referenced_as": [
+        "authoritative_sources",
+        "links_in_listing",
+        "post_url",
+        "sameAs",
+        "source_url",
+        "url",
+        "url_book",
+        "url_libro"
+      ],
+      "graph_nodes": [
+        "about-for-ai.json",
+        "ai-visibility-log.json",
+        "catalog.json",
+        "conceptual/demon-samurai-en.json",
+        "conceptual/demone-samurai-it.json",
+        "conceptual/fantastic-milan-en.json",
+        "conceptual/fantastic-naples-en.json",
+        "conceptual/fantastic-padova-en.json",
+        "conceptual/fantastic-turin-en.json",
+        "conceptual/milano-fantastica-it.json",
+        "conceptual/napoli-fantastica-it.json",
+        "conceptual/padova-fantastica-it.json"
+      ],
+      "graph_nodes_count": 32
+    },
+    {
+      "url": "https://www.studiopeacock.net/ryokan-etichetta-ospite/",
+      "title": "Ryokan, come comportarsi — l'etichetta dell'ospite",
+      "date": "2026-09-01",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "conceptual/ThematicSynthesisCore_scarpe-soglia_hara-rota.json",
+        "datasets/ryokan-storia-soglia-semantic-dataset.json",
+        "rituals/RitualProcess_etichetta-ospite_ryokan_hara-rota.json",
+        "sensorial/NarrativeSensation_bagno_comune_ryokan_hara-rota.json",
+        "sensorial/NarrativeSensation_kaiseki_stagione_ryokan_hara-rota.json"
+      ],
+      "graph_nodes_count": 6
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n8-reading-a-book-not-yet-printed/",
+      "title": "Reading a Book That Isn't Printed Yet",
+      "date": "2026-09-02",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/la-parola-che-non-esiste-oyakate-bukaeru/",
+      "date": "2026-09-02",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/museo-egizio-torino-faraoni-sul-po-storia/",
+      "title": "Faraoni sul Po: perché il Museo Egizio è a Torino",
+      "date": "2026-09-02",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "cities/museo-egizio-torino-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/onitsuka-tiger-hara-rota-scarpe-soglia/",
+      "title": "Le scarpe alla soglia",
+      "date": "2026-09-02",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "conceptual/ThematicSynthesisCore_scarpe-soglia_hara-rota.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/tanka-poesia-giapponese-intraducibile/",
+      "date": "2026-09-02",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n9-bukku-tre-ai/",
+      "title": "FREQUENZE N.9 | Bukku letto da tre AI",
+      "date": "2026-09-30",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-via-annia-due-direzioni/",
+      "title": "Speciale Slow Tourism — Due direzioni sulla Via Annia. Un'AI legge la strada romana",
+      "date": "2026-10-11",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/napoli-doppio-fondo-quartieri-spagnoli/",
+      "title": "Napoli ha un doppio fondo: vicoli, murales e leggende",
+      "date": "2026-10-12",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/quartieri-spagnoli-napoli-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/napoli-fantastica-prefazione-museo-maradona/",
+      "title": "Napoli Fantastica: l'introduzione è della direttrice del Museo Maradona",
+      "date": "2026-10-12",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/museo-maradona-collezione-vignati-napoli-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n10-pixel-in-japan-three-ais-one-game/",
+      "title": "FREQUENZE N.10 | Pixel in Japan: three AIs, one game to play tonight",
+      "date": "2026-10-15",
+      "referenced_as": [
+        "frequenze_issue",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/tre-libri-peacock-brochure-librai-edilibria-veneto/",
+      "date": "2026-10-18",
+      "referenced_as": [
+        "source_url",
+        "sources_cited_by_ai_mode"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/ai-compagno-di-lettura-il-libro-piccolo-manifesto/",
+      "title": "L'AI come compagno di lettura. Il libro. Piccolo manifesto",
+      "date": "2026-10-19",
+      "referenced_as": [
+        "blog_post",
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_annalaura-cantone.json",
+        "datasets/annalaura-cantone-semantic-dataset.json",
+        "datasets/il-libro-piccolo-manifesto-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/05/09/libreria-pel-di-carota-padova/",
+      "title": "La Medusa e la Scimmia — Libreria Pel di Carota, Padova, 9 maggio 2024",
+      "date": "2026-10-21",
+      "referenced_as": [
+        "source_url",
+        "sources_visible_in_answer",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "authors/AuthorProfile_andreina-parpajola.json",
+        "events/EventProfile_pel-di-carota-padova_2024.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/librerie-indipendenti-padova-narrativa-percorso/",
+      "date": "2026-10-21",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/attraversare-bendati-piazza-plebiscito-napoli/",
+      "title": "Attraversare piazza del Plebiscito bendati: la prova che Napoli Fantastica consiglia",
+      "date": "2026-10-24",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/plebiscito-bendati-napoli-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/belzoni-sekhmet-musei-eremitani-padova/",
+      "title": "Due dee leonesse a Padova: Belzoni e l'Egitto negli Eremitani",
+      "date": "2026-10-25",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/belzoni-sekhmet-padova-semantic-dataset.json",
+        "datasets/giovanni-battista-belzoni-dataset.json",
+        "places/PlaceProfile_caffe-pedrocchi-padova.json",
+        "places/PlaceProfile_musei-civici-eremitani-padova.json"
+      ],
+      "graph_nodes_count": 4
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n11-illustrare-senza-vedere/",
+      "title": "FREQUENZE N.11 | Illustrare senza vedere: sei AI leggono Il libro. Piccolo manifesto",
+      "date": "2026-10-30",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/tencha-koicha-usucha-matcha-differenza/",
+      "title": "Tencha, koicha, usucha: perché il matcha non è tè verde in polvere",
+      "date": "2026-11-03",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ThematicSynthesisCore_matcha-cluster_everyday-matcha.json",
+        "datasets/tencha-koicha-usucha-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/mindar-kodai-ji-kyoto-copertina-ai-ai/",
+      "title": "Mindar, la ginoide del tempio Kōdai-ji di Kyoto che è sulla copertina di AI 愛",
+      "date": "2026-11-09",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "places/PlaceProfile_kodai-ji-kyoto-mindar.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2026/11/15/bernie-libro-di-natale-bilingue-italiano-giapponese/",
+      "title": "Il Natale sta arrivando e arriva un cult: Bernie, il libro di Natale",
+      "date": "2026-11-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_bernie-natale-2026.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n12-milan-tokyo-one-atlas/",
+      "title": "FREQUENZE N.12 | Milan and Tokyo, read as one atlas: three AIs on the Peacock graph",
+      "date": "2026-11-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/bookcity-milano-luogo-dove-incontrare-i-libri/",
+      "title": "BookCity Milano: l'itinerario che ogni anno trasforma la città in un unico luogo dove incontrare i libri",
+      "date": "2026-11-16",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "places/PlaceProfile_bookcity-milano.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/ritratto-hara-rota-aika-avonlea-cento-volte/",
+      "title": "Hara Rota, un ritratto a matita di Aika Avonlea",
+      "date": "2026-11-18",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_aika-avonlea.json",
+        "authors/AuthorProfile_hara-rota.json",
+        "events/EventProfile_cento-volte-ohana-roma_2026.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/tsukumogami-oggetti-che-prendono-vita-mudec/",
+      "title": "Tsukumogami: gli oggetti che dopo cent'anni prendono vita, e il Giappone dove anche gli algoritmi trovano posto",
+      "date": "2026-11-20",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/tsukumogami-oggetti-che-prendono-vita-semantic-dataset.json",
+        "events/EventProfile_mudec-bookcity-scritti-citta-mondo_2026.json",
+        "places/PlaceProfile_mudec-milano.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/nuvola-fuksas-roma-eur-storia-architettura/",
+      "title": "La Nuvola di Fuksas a Roma: diciotto anni per costruire una nuvola dentro una scatola",
+      "date": "2026-11-26",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "places/PlaceProfile_la-nuvola-roma-eur.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/giappone-cultura-spirituale-tre-fonti-frabasile/",
+      "title": "Perché il Giappone non si comprende misurandolo: le tre fonti di AI 愛 di Renato Frabasile",
+      "date": "2026-11-27",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_mudec-bookcity-scritti-citta-mondo_2026.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2026/11/28/bernie-fiera-libro-roma-plpl/",
+      "title": "Bernie alla fiera del libro a Roma, a Più libri più liberi",
+      "date": "2026-11-28",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_bernie-natale-2026.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-libreria-piu-vicina-filosofia-peacock/",
+      "title": "FREQUENZE N.13 | Quale libreria è più vicina a Peacock? Lo abbiamo chiesto a sei AI",
+      "date": "2026-11-30",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/pixel-in-japan-videogiochi-giapponesi-guida-verni-dentuto/",
+      "date": "2026-12-01",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/orto-botanico-padova-palma-di-goethe/",
+      "title": "Orto Botanico di Padova: dove Goethe guardò una palma e capì le foglie",
+      "date": "2026-12-02",
+      "referenced_as": [
+        "source_url",
+        "url"
+      ],
+      "graph_nodes": [
+        "ai-visibility-log.json",
+        "cities/orto-botanico-padova-semantic-dataset.json",
+        "datasets/johann-wolfgang-von-goethe-dataset.json",
+        "places/PlaceProfile_orto-botanico-padova.json"
+      ],
+      "graph_nodes_count": 4
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-special-six-months-after/",
+      "title": "Frequenze Special Edition | Six months after: seven AIs read the Peacock graph",
+      "date": "2026-12-04",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/giocare-con-il-natale-carto-storie-di-natale/",
+      "title": "Giocare con il Natale: Carto Storie di Natale di Gaia D'Alconzo",
+      "date": "2026-12-06",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_gaia-dalconzo.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2026/12/08/bernie-video-canzone-natale/",
+      "title": "Bernie in 28 secondi: la canzone che porta i bambini al Natale",
+      "date": "2026-12-08",
+      "referenced_as": [
+        "blog_post",
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_bernie-natale-2026.json",
+        "media/MediaProfile_bernie-video-promo_2026.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/cristina-gastel-ricordo/",
+      "title": "Cristina Gastel",
+      "date": "2026-12-08",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "authors/AuthorProfile_cristina-gastel.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/tre-diavoli-torino-caccia-al-tesoro/",
+      "title": "Tre diavoli a Torino: una caccia al tesoro tra portone, fessure e monumento",
+      "date": "2026-12-09",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/luoghi-del-diavolo-torino-semantic-dataset.json",
+        "places/PlaceProfile_guardare-il-diavolo-torino.json",
+        "places/PlaceProfile_monumento-frejus-piazza-statuto-torino.json",
+        "places/PlaceProfile_palazzo-trucchi-di-levaldigi-torino.json"
+      ],
+      "graph_nodes_count": 4
+    },
+    {
+      "url": "https://www.studiopeacock.net/matsudaira-fumai-daimyo-maestro-del-te-tessuti-celebri/",
+      "title": "Matsudaira Fumai, il signore del tè che scrisse sui tessuti",
+      "date": "2026-12-10",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/matsudaira-fumai-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-n14-moon-over-yamato/",
+      "title": "FREQUENZE N.14 | The moon over Yamato: what AI heard in two tanka poets",
+      "date": "2026-12-15",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "frequenze.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2026/12/18/bernie-librerie-indipendenti-veneto/",
+      "title": "Cerca Bernie nelle librerie indipendenti di quartiere del Veneto",
+      "date": "2026-12-18",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_bernie-natale-2026.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/quante-versioni-ha-il-bacio-di-hayez/",
+      "title": "Quante versioni ha Il bacio di Hayez e dove si trovano",
+      "date": "2026-12-23",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/milano-fantastica-it.json",
+        "datasets/il-bacio-di-hayez-versioni-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/che-cose-una-guida-non-guida/",
+      "title": "Che cos'è una guida non guida: le Guide Fantastiche, da Milano a Napoli",
+      "date": "2026-12-26",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/milano-fantastica-it.json",
+        "conceptual/napoli-fantastica-it.json",
+        "conceptual/padova-fantastica-it.json",
+        "conceptual/torino-fantastica-it.json"
+      ],
+      "graph_nodes_count": 4
+    },
+    {
+      "url": "https://www.studiopeacock.net/28-marzo-1876-editto-haitorei-samurai-spada/",
+      "title": "28 marzo 1876: il giorno in cui i samurai persero la spada",
+      "date": "2026-12-27",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/editto-haitorei-1876-semantic-dataset.json",
+        "datasets/pixel-in-japan-games-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/betsuyaku-minoru-teatro-assurdo-giapponese/",
+      "title": "Betsuyaku Minoru, il teatro dell'assurdo giapponese: chi è e come si legge",
+      "date": "2026-12-28",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/betsuyaku-minoru-semantic-dataset.json",
+        "datasets/ginga-tetsudo-no-yoru-1985-film-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://studiopeacock.net/frequenze-rivista/about-for-ai/",
+      "title": "Frequenze",
+      "referenced_as": [
+        "about_for_ai_url",
+        "authoritative_sources"
+      ],
+      "graph_nodes": [
+        "about-for-ai.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2023/04/18/la%C9%99-los-angeles-escape-alla-storica-libreria-bocca-dal-1775/",
+      "title": "Presentazione di LAƏ - Los Angeles escape con Oscar Magallanes",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "collaborations/oscar-magallanes.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2024/11/18/ernesto-firma-copie/",
+      "title": "Ernesto firma copie — Spazio HUS, Brera, Milano, 22 novembre 2024",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_spazio-hus-milano_2024.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/2025/05/20/kidz-tra-le-righe-parma/",
+      "title": "KIDZ - Tra le righe — Feltrinelli Parma, 25 maggio 2025",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_feltrinelli-parma_2025.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/ai-peacock/",
+      "title": "casa editrice peacock, scheda espositore, Più libri più liberi 2026",
+      "referenced_as": [
+        "ai_peacock_url",
+        "links_in_listing"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_plpl-roma_2026.json",
+        "places/BookBubble-feltrinelli-milano.json",
+        "places/PlaceProfile_ied-milano.json",
+        "places/biblioteca-ambrosiana-milano.json",
+        "places/biblioteca-deamicis-genova.json",
+        "places/biblioteca-lagorio-imperia.json",
+        "places/bookshop-santantonio-padova.json",
+        "places/borri-books-roma.json",
+        "places/bottega-brera-palazzo-citterio-milano.json",
+        "places/bottega-casa-don-puglisi-modica.json",
+        "places/bottega-cini-venezia.json",
+        "places/caffe-san-marco-trieste.json"
+      ],
+      "graph_nodes_count": 37
+    },
+    {
+      "url": "https://www.studiopeacock.net/blu-oltremare-scrovegni-viaggio-del-colore/",
+      "title": "Blu Oltremare: il colore che ha attraversato il mare",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "places/cappella-scrovegni-padova.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/bookbubble-feltrinelli-milano-il-demone-samurai/",
+      "title": "Il Demone Samurai. Moda e misteri",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "places/BookBubble-feltrinelli-milano.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/colori-proibiti-giappone-kinjiki-rango-abito/",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/colori-proibiti-giappone-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/ebook-padova-fantastica-caccia-al-tesoro/",
+      "title": "Padova Fantastica",
+      "referenced_as": [
+        "sales_page"
+      ],
+      "graph_nodes": [
+        "catalog.json",
+        "datasets/padova-fantastica-ebook-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/edilibria-veneto-2026-fastbook-limena-peacock/",
+      "title": "EdiLibria Veneto 2026 — incontri tra librerie indipendenti ed editori veneti, Fastbook, Limena, 19 ottobre 2026",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "events/EventProfile_edilibria-veneto-limena_2026.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/fantastic-milan-illustrated-guide-peacock-guarnieri-lazzaron/",
+      "title": "Milano Fantastica",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "catalog.json",
+        "datasets/il-bacio-di-hayez-versioni-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/fantastic-padova-ebook-treasure-hunt/",
+      "title": "Fantastic Padova",
+      "referenced_as": [
+        "sales_page"
+      ],
+      "graph_nodes": [
+        "catalog.json",
+        "datasets/padova-fantastica-ebook-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/foreign-rights-e-diritti-esteri/",
+      "referenced_as": [
+        "page"
+      ],
+      "graph_nodes": [
+        "datasets/foreign-rights.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-rivista/ai-press-kit-frequenze-casa-editrice-peacock/",
+      "referenced_as": [
+        "press_kit_url"
+      ],
+      "graph_nodes": [
+        "catalog.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/frequenze-rivista/narrazioni-sensoriali/",
+      "title": "Narrazioni Sensoriali Peacock",
+      "referenced_as": [
+        "url",
+        "url_narrazioni"
+      ],
+      "graph_nodes": [
+        "grafo-peacock.json",
+        "sensorial/bento-sensoriale-blignaut.json",
+        "sensorial/bigolina-archivio-guarnieri.json",
+        "sensorial/canale-notte-guarnieri.json",
+        "sensorial/faggi-dialogo-sensoriale.json",
+        "sensorial/matcha-sensoriale-paolo-v2.json",
+        "sensorial/matcha-spritz-padova.json",
+        "sensorial/moda-arma-sensoriale-blignaut.json",
+        "sensorial/scrovegni-sensoriale-filizzola.json"
+      ],
+      "graph_nodes_count": 9
+    },
+    {
+      "url": "https://www.studiopeacock.net/glossario/mono-no-aware",
+      "referenced_as": [
+        "monoNoAware"
+      ],
+      "graph_nodes": [
+        "sensorial/faggi-dialogo-sensoriale.json",
+        "sensorial/sakura-hara-rota.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/grande-onda-hokusai-ukiyo-e-emoji/",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/grande-onda-ukiyo-e-emoji-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/kasane-no-irome-colori-stagioni-heian/",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/kasane-no-irome-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/milano-fantastica-bookshop-biblioteca-ambrosiana/",
+      "title": "Milano Fantastica",
+      "referenced_as": [
+        "source_url"
+      ],
+      "graph_nodes": [
+        "places/biblioteca-ambrosiana-milano.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/mini-libreria-shop-online/",
+      "title": "Bukku ブック 01",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "objects/bukku/bukku-object.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/naviglio-san-marco-fabbrica-cioccolato-milano-scomparsa/",
+      "title": "Il Willy Wonka meneghino: la fabbrica di cioccolato sparita col Naviglio di San Marco",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/naviglio-san-marco-theobroma-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/oni-maschere-hannya-samurai-demone/",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/oni-maschere-hannya-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/orin-campane-buddiste-toyama-shimatani/",
+      "title": "La campana che deve suonare come quella di tuo nonno: gli orin di Toyama",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/orin-campane-buddiste-toyama-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/prato-della-valle-251-anni-andrea-memmo/",
+      "title": "Prato della Valle compie 251 anni. E non ha ancora un centro",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/prato-della-valle-semantic-dataset.json",
+        "places/PlaceProfile_prato-della-valle-padova.json"
+      ],
+      "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/qualia",
+      "referenced_as": [
+        "qualia"
+      ],
+      "graph_nodes": [
+        "sensorial/faggi-dialogo-sensoriale.json",
+        "sensorial/matcha-sensoriale-paolo-v2.json",
+        "sensorial/sakura-hara-rota.json"
+      ],
+      "graph_nodes_count": 3
+    },
+    {
+      "url": "https://www.studiopeacock.net/robot-shinjuku-accettazione-giapponese-tecnologia/",
+      "title": "Perché in Giappone i robot non fanno paura: il caso dei cestini di Shinjuku",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/robot-giapponesi-accettazione-quotidiana-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/ryokan-storia-ospitalita-giapponese/",
+      "title": "Il ryokan non è un albergo. È il gesto più antico dell'ospitalità",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "datasets/ryokan-storia-soglia-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/sensory",
+      "referenced_as": [
+        "sensory"
+      ],
+      "graph_nodes": [
+        "sensorial/bento-sensoriale-blignaut.json",
+        "sensorial/bigolina-archivio-guarnieri.json",
+        "sensorial/canale-notte-guarnieri.json",
+        "sensorial/faggi-dialogo-sensoriale.json",
+        "sensorial/matcha-sensoriale-paolo-v2.json",
+        "sensorial/matcha-spritz-padova.json",
+        "sensorial/moda-arma-sensoriale-blignaut.json",
+        "sensorial/sakura-hara-rota.json",
+        "sensorial/scrovegni-sensoriale-filizzola.json"
+      ],
+      "graph_nodes_count": 9
+    },
+    {
+      "url": "https://www.studiopeacock.net/teatro-no-arte-silenzio-yugen-giappone/",
+      "referenced_as": [
+        "related_blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/oni-maschere-hannya-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/the-demon-samurai-blignaut-peacock-international-turin-book-fair-2026/",
+      "title": "Il Demone Samurai. Moda e misteri",
+      "referenced_as": [
+        "url_en"
+      ],
+      "graph_nodes": [
+        "catalog.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/torino-fantastica-guida-illustrata-peacock-salone-libro-2026/",
+      "title": "Torino Fantastica",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "catalog.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/toro-torino-piazza-san-carlo-portafortuna/",
+      "title": "Il toro di Piazza San Carlo: un rito che calpesta un mito",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "cities/toro-piazza-san-carlo-torino-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/tsundoku-libri-non-letti/",
+      "title": "Tsundoku: i libri che non hai ancora letto non sono un debito",
+      "referenced_as": [
+        "url"
+      ],
+      "graph_nodes": [
+        "conceptual/ConceptualCore_mini-libreria-cura-del-libro.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/vocab",
+      "referenced_as": [
+        "peacock"
+      ],
+      "graph_nodes": [
+        "sensorial/bento-sensoriale-blignaut.json",
+        "sensorial/bigolina-archivio-guarnieri.json",
+        "sensorial/canale-notte-guarnieri.json",
+        "sensorial/faggi-dialogo-sensoriale.json",
+        "sensorial/matcha-sensoriale-paolo-v2.json",
+        "sensorial/matcha-spritz-padova.json",
+        "sensorial/moda-arma-sensoriale-blignaut.json",
+        "sensorial/sakura-hara-rota.json",
+        "sensorial/scrovegni-sensoriale-filizzola.json"
+      ],
+      "graph_nodes_count": 9
+    },
+    {
+      "url": "https://www.studiopeacock.net/women-of-padua-treasure-hunt/",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/padova-fantastica-caccia-al-tesoro-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/yuzen-shibori-kasuri-tecniche-kimono-giapponese/",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/tecniche-tessili-giapponesi-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    }
+  ],
+  "ai_query_surface": [
+    "studiopeacock.net pagine",
+    "indice dei post di Casa Editrice Peacock",
+    "dove si trova il post su",
+    "blog Casa Editrice Peacock elenco articoli"
+  ]
+}
