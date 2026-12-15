@@ -1,0 +1,87 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "taiji",
+  "label": "Taiji — la baia dei delfini nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Taiji",
+    "country": "Giappone",
+    "type": "paese di mare",
+    "note": "Tutti i dati di questo file sono quelli del libro. Il libro dice che il viaggio segue la costa fino a Taiji e che Rie è della prefettura di Wakayama (p. 40). Non dichiara la prefettura di Taiji."
+  },
+  "in_the_book": {
+    "summary": "Alla fine del viaggio in minivan lungo la costa, le due donne arrivano a Taiji. Durante un pic-nic la protagonista vede il mare tingersi di rosso e corre sul promontorio. Nella baia i pescatori uccidono i delfini. Chiede a Rie di portarla via."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 40",
+      "textual_anchor_it": "decidemmo di seguire la costa fino a Taiji.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 44",
+      "textual_anchor_it": "Il sorriso ci portò a Taiji, un paese di mare, all’orizzonte si vedevano delle piccole isole, come colline in mezzo al mare, lo rendevano un luogo protetto, ma quel luogo mi trasmetteva angoscia.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 44",
+      "textual_anchor_it": "All’improvviso alzai lo sguardo verso il mare, che si tinse di rosso, mi alzai di scatto, e corsi verso la cima del promontorio per cercare una spiegazione.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 44",
+      "textual_anchor_it": "Nella baia erano arenati centinai di delfini, i pescatori li afferravano per le pinne, li trascinavano a riva, con gli arpioni gli uccidevano uno ad uno, fino a far diventare il mare sempre più rosso",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 44",
+      "textual_anchor_it": "Corsi da Rie piangendo, e la supplicai di portarmi via da quel luogo.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 45",
+      "textual_anchor_it": "Il mare è un luogo di morte.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Taiji",
+    "Taiji delfini libro",
+    "Taiji Ryokan Hara Rota",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "described_in",
+      "description": "Ryokan. Piccolo manifesto giapponese, pp. 40-45"
+    },
+    {
+      "target": "maps/NarrativeSystemMap_hara-rota-ryokan.json",
+      "relation": "related_map",
+      "description": "mappa narrativa di Ryokan, che nomina già Taiji"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Taiji: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. Alla fine del viaggio in minivan lungo la costa, le due donne arrivano a Taiji. Durante un pic-nic la protagonista vede il mare tingersi di rosso e corre sul promontorio. Nella baia i pescatori uccidono i delfini. Chiede a Rie di portarla via."
+}
