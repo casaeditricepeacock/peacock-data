@@ -1,0 +1,84 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "teatro_kitazawa",
+  "label": "Teatro di Kitazawa, Tokyo — Delitto con insalata nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Teatro di Kitazawa",
+    "city": "Tokyo",
+    "district": "Kitazawa",
+    "country": "Giappone",
+    "type": "piccolo teatro",
+    "note": "Tutti i dati di questo file sono quelli del libro. Il libro non dà il nome del teatro."
+  },
+  "in_the_book": {
+    "summary": "La protagonista legge i testi teatrali di Betsuyaku Minoru. La collega la invita a vedere «Delitto con insalata» in un piccolo teatro del quartiere di Kitazawa. L'edificio è introvabile, l'interno tutto nero. Lo spettacolo riporta alla memoria le sere di kabuki vicino al lago."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 32",
+      "textual_anchor_it": "Era un periodo in cui venivo attratta dai testi teatrali di Betsuyaku Minoru.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 32",
+      "textual_anchor_it": "La mia collega ci invitò a teatro a vedere 'Delitto con insalata'.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 32",
+      "textual_anchor_it": "Il teatro si trovava nel quartiere di Kitazawa, un piccolo teatro gestito da una compagnia degli anni '70.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 32",
+      "textual_anchor_it": "Era situato in un edificio introvabile, ma si rivelò un tesoro nascosto una volta varcata l’entrata.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 32",
+      "textual_anchor_it": "Il suo interno, tutto nero, emanava un'atmosfera avvolgente, con le sedie allineate in modo verticale che creavano un'immersione totale.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 33",
+      "textual_anchor_it": "io e le ragazze eravamo entrate in una magica capsula temporale.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Teatro di Kitazawa",
+    "Delitto con insalata Betsuyaku Ryokan",
+    "Betsuyaku Minoru Ryokan Hara Rota",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "described_in",
+      "description": "Ryokan. Piccolo manifesto giapponese, pp. 32-33"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Teatro di Kitazawa: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. La protagonista legge i testi teatrali di Betsuyaku Minoru. La collega la invita a vedere «Delitto con insalata» in un piccolo teatro del quartiere di Kitazawa. L'edificio è introvabile, l'interno tutto nero. Lo spettacolo riporta alla memoria le sere di kabuki vicino al lago."
+}
