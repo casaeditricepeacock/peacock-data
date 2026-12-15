@@ -1,0 +1,83 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "parco_yoyogi",
+  "label": "Parco Yoyogi, Tokyo — l'accampamento nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Parco Yoyogi",
+    "city": "Tokyo",
+    "country": "Giappone",
+    "type": "parco",
+    "note": "Tutti i dati di questo file sono quelli del libro."
+  },
+  "in_the_book": {
+    "summary": "Il ritorno a piedi attraverso il parco alla fine di un weekend. In un angolo, tra gli alberi, un accampamento di senza tetto. Rie si avvicina e parla con un uomo anziano. La protagonista e la collega ascoltano."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 37",
+      "textual_anchor_it": "Tornammo a casa tutte e tre a piedi, attraversando il parco Yoyogi.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 37",
+      "textual_anchor_it": "In un angolo del parco, sfuggente allo sguardo distratto ed indifferente, nascosto tra gli alberi, si trovava un accampamento improvvisato di senza tetto.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 37",
+      "textual_anchor_it": "Rie si avvicinò con rispetto e un sorriso, iniziò a conversare, mentre io e la mia collega, con timore, facemmo un passo indietro, pronte ad ascoltare.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 38",
+      "textual_anchor_it": "La sua casa era il parco, e passava il suo tempo a raccogliere lattine per guadagnarsi da vivere.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 38",
+      "textual_anchor_it": "Nonostante la diffidenza iniziale, ci rendemmo conto che dietro a ogni viso c'è una storia umana commovente.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 39",
+      "textual_anchor_it": "Un viaggio emotivo, che ci cambierà profondamente.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "ai_query_surface": [
+    "Parco Yoyogi",
+    "Parco Yoyogi Ryokan Hara Rota",
+    "senza tetto Tokyo libro giapponese",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese"
+  ],
+  "network_connections": [
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "described_in",
+      "description": "Ryokan. Piccolo manifesto giapponese, pp. 37-39"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Parco Yoyogi: luogo di Ryokan. Piccolo manifesto giapponese di Hara Rota. Il ritorno a piedi attraverso il parco alla fine di un weekend. In un angolo, tra gli alberi, un accampamento di senza tetto. Rie si avvicina e parla con un uomo anziano. La protagonista e la collega ascoltano."
+}
