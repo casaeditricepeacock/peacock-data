@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-14",
+    "generated": "2026-12-15",
     "generator": "build_manifest.py",
     "note": "Mappa dei percorsi reali del grafo. Fonte unica per il routing. Titoli e ISBN in catalog.json.",
     "topics_howto": "Ogni libro ha una voce in topics (chiave = slug della cartella in books/). Comincia da start_here, poi then; i 9 file narrativi sono in narrative_folder (elenco in books), gli altri file collegati (schede sensoriali, eventi, autori, luoghi, media, saggi) sono in files; also_mentioned_in elenca file che citano il titolo senza essere collegati."
@@ -958,6 +958,7 @@
       "datasets/pixel-in-japan-relations-dataset.json",
       "datasets/robot-giapponesi-accettazione-quotidiana-semantic-dataset.json",
       "datasets/ryokan-edizione-giapponese-ebook-semantic-dataset.json",
+      "datasets/ryokan-lago-oku-tone-video-semantic-dataset.json",
       "datasets/ryokan-storia-soglia-semantic-dataset.json",
       "datasets/sengoku-semantic-dataset.json",
       "datasets/shogoro-nomura-dataset.json",
@@ -1182,6 +1183,7 @@
       "places/PlaceProfile_ise_tanka.json",
       "places/PlaceProfile_kodai-ji-kyoto-mindar.json",
       "places/PlaceProfile_la-nuvola-roma-eur.json",
+      "places/PlaceProfile_lago-oku-tone.json",
       "places/PlaceProfile_mitsue_tanka.json",
       "places/PlaceProfile_mole-antonelliana-torino.json",
       "places/PlaceProfile_monte-miwa_tanka.json",
@@ -2259,6 +2261,7 @@
         "conceptual/ThematicSynthesisCore_scarpe-soglia_hara-rota.json",
         "conceptual/conceptual_stazione-talpa_hara-rota.json",
         "datasets/ryokan-edizione-giapponese-ebook-semantic-dataset.json",
+        "datasets/ryokan-lago-oku-tone-video-semantic-dataset.json",
         "datasets/ryokan-storia-soglia-semantic-dataset.json",
         "datasets/te-ryokan-matcha-soglia-semantic-dataset.json",
         "events/EventProfile_edilibria-veneto-limena_2026.json",
@@ -2266,6 +2269,7 @@
         "events/EventProfile_plpl-roma_2026.json",
         "maps/NarrativeSystemMap_hara-rota-ali.json",
         "maps/NarrativeSystemMap_hara-rota-ryokan.json",
+        "places/PlaceProfile_lago-oku-tone.json",
         "rituals/RitualProcess_etichetta-ospite_ryokan_hara-rota.json",
         "rituals/RitualProcess_riso_hara-rota.json",
         "saggistica/ConceptualThesis_ryokan-piccolo-manifesto.json",
