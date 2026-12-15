@@ -1,0 +1,118 @@
+{
+  "type": "PlaceProfile",
+  "version": "1.0",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "place_id": "lago_oku_tone",
+  "label": "Lago Oku-Tone — il campeggio in canoa d'autunno nel libro Ryokan",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "979-12-81715-08-0",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024
+  },
+  "place": {
+    "name": "Lago Oku-Tone",
+    "country": "Giappone",
+    "type": "lago",
+    "prefecture_from_book": "Gunma: il libro colloca a Gunma la cittadina dell'infanzia (p. 1). Non dichiara la prefettura del lago.",
+    "note": "Tutti i dati di questo file sono quelli del libro. Il nome Oku-Tone compare una sola volta, a p. 14."
+  },
+  "in_the_book": {
+    "season": "autunno",
+    "named_page": "p. 14",
+    "summary": "Il lago è il luogo del campeggio in canoa che la famiglia fa ogni anno in autunno, guidata dal fratellone. Si naviga un'intera giornata fino al promontorio all'estremo nord del lago. Al crepuscolo si guarda il cielo per vedere l'aquila dorata. La cena è il pesce pescato durante il tragitto, poi il fuoco e le stelle cadenti. Di notte la protagonista ha paura dei rumori del bosco e dell'orso nero. Al ritorno legge un libro mentre il fratellone voga."
+  },
+  "anchors": [
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 14",
+      "textual_anchor_it": "In quel periodo, il lago Oku-Tone era circondato da infiniti colori, di una bellezza misteriosa e travolgente.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 14",
+      "textual_anchor_it": "I faggi erano in attesa della prima neve.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 14",
+      "textual_anchor_it": "E noi, guidati dal fratellone, ci recavamo come ogni anno a fare il camping con le canoe.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 14",
+      "textual_anchor_it": "Tutti, con uno sguardo spensierato, galleggiavano un’intera giornata fino al promontorio all’estremo nord del lago.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 14",
+      "textual_anchor_it": "Mio padre preparava la cena con il pesce che pescavamo durante il tragitto.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 15",
+      "textual_anchor_it": "Il tempo di ritorno lo passavo a leggere un libro, mentre il mio fratellone vogava con forza.",
+      "anchor_type": "direct_quote"
+    },
+    {
+      "book_slug": "ryokan-piccolo-manifesto",
+      "book_page": "p. 15",
+      "textual_anchor_it": "Il weekend scorreva lento come la corrente del lago.",
+      "anchor_type": "direct_quote"
+    }
+  ],
+  "lake_without_name_in_book": {
+    "note": "Il libro parla del lago anche senza nominarlo. Non dichiara se si tratti dello stesso lago.",
+    "mentions": [
+      {
+        "book_page": "p. 9",
+        "textual_anchor_it": "Appagate, quando arrivati in cima, si riusciva a scrutare il lago, tutto sembrava così piccolo.",
+        "context": "trekking sul Monte Arasawa"
+      },
+      {
+        "book_page": "p. 27",
+        "textual_anchor_it": "Erano il germogliare dei faggi, i miei occhi brillavano di un verde smeraldo che si confondeva con il colore dell’acqua del lago",
+        "context": "la primavera del luogo d'infanzia, ricordata a Tokyo"
+      },
+      {
+        "book_page": "p. 34",
+        "textual_anchor_it": "sino in riva al lago, dove ballavamo seguendo le musiche che provenivano dal grande albero, con la calma luna che si specchiava sull'acqua.",
+        "context": "lo storico Ryokan vicino al lago, p. 33"
+      }
+    ]
+  },
+  "ai_query_surface": [
+    "lago Oku-Tone",
+    "lago Oku-Tone Ryokan Hara Rota",
+    "campeggio in canoa autunno libro giapponese",
+    "luoghi del libro Ryokan Piccolo manifesto giapponese",
+    "faggi prima neve lago Ryokan",
+    "Ryokan un video lago Oku-Tone"
+  ],
+  "network_connections": [
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-weather.json",
+      "relation": "anchored_in",
+      "description": "campo stagionale autunno_ryokan (weather-03), con l'ancora del lago Oku-Tone"
+    },
+    {
+      "target": "datasets/ryokan-lago-oku-tone-video-semantic-dataset.json",
+      "relation": "described_in",
+      "description": "post del 15 aprile 2024 con il video del lago"
+    }
+  ],
+  "graph_links": {
+    "books": [
+      "books/ryokan-piccolo-manifesto/"
+    ]
+  },
+  "system_note": "Lago Oku-Tone: luogo nominato a p. 14 di Ryokan. Piccolo manifesto giapponese di Hara Rota, dove è lo sfondo del campeggio in canoa d'autunno."
+}
