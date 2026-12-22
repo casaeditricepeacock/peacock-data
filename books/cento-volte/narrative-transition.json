@@ -1,5 +1,5 @@
 {
-  "type": "NarrativeTransition",
+  "type": "NarrativeSilence",
   "version": "4.1",
   "date": "2026-09",
   "license": "CC BY 4.0",
@@ -11,53 +11,66 @@
     "isbn": "9791281715349",
     "publisher": "Casa Editrice Peacock"
   },
-  "transition_types": {
-    "irreversible": "modifica permanente del campo",
-    "gradual_loss": "perdita progressiva di innocenza percettiva",
-    "external_irruption": "un evento esterno che rompe l'equilibrio senza preavviso"
+  "editorial_principle": "I silenzi di Cento volte sono le cose che Kairi bambina non capisce e non le vengono spiegate: la tensione tra i genitori, il nome sconosciuto sul retro di una foto, la paura muta della madre.",
+  "silence_types": {
+    "non_resolution": "un dubbio che resta aperto senza spiegazione",
+    "threshold": "un confine percepito ma non attraversato",
+    "irreversible_statement": "una scoperta che non si può disfare"
   },
-  "editorial_principle": "Le transizioni di Cento volte segnano il passaggio dall'infanzia protetta di Hirosaki alla scoperta che gli adulti custodiscono segreti. Il titolo stesso è una transizione: la ripetizione che ogni volta cambia leggermente.",
-  "transitions": [
+  "silences": [
     {
-      "id": "transition-01",
-      "label": "dalla neve candida alla neve calpestata",
-      "type": "gradual_loss",
-      "intensity": 0.8,
-      "basho": "la neve bianca e compatta dell'infanzia diventa, calpestata, grigia: un piccolo insulto ripetuto alla bellezza originaria",
-      "kokyu": "il tempo del passaggio è lento, quasi impercettibile, eppure costante",
-      "yūgen": "la perdita di purezza avviene senza un evento preciso, solo per il passaggio ripetuto",
-      "textual_anchor_it": "Mi dispiaceva quando veniva calpestata e diventava grigia, un insulto alla beltà.",
-      "anchor_type": "direct_quote"
+      "id": "silence-01",
+      "type": "non_resolution",
+      "intensity": 0.85,
+      "basho": "Kairi non comprende la paura della madre di non essere più amata, e la osserva senza poterla nominare",
+      "kokyu": "il tempo dell'incomprensione infantile, sospeso tra le parole del padre e il pianto della madre",
+      "yūgen": "la bambina intuisce una verità adulta che nessuno le traduce",
+      "position_in_text": "dopo la lite tra i genitori",
+      "perceptual_weight": 0.85,
+      "textual_anchor_it": "Teme che non la ami più e reagisce così. [...] Non lo capivo.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "mono no aware"
+      ]
     },
     {
-      "id": "transition-02",
-      "label": "dal gioco al sentimento",
-      "type": "gradual_loss",
-      "intensity": 0.7,
-      "basho": "Kairi passa dal considerare i ragazzi solo compagni di gioco al provare, davanti a Ryuji, un turbamento nuovo che non sa nominare",
-      "kokyu": "il tempo della scoperta emotiva precede quello del linguaggio che la definisce",
-      "yūgen": "il sentimento esiste prima della parola che Anna gli darà al ritorno",
-      "textual_anchor_it": "A me non piaceva nessuno, ma io ero il loro amore segreto. In realtà non avevo tradotto molto bene ciò che provavo.",
-      "anchor_type": "direct_quote"
-    },
-    {
-      "id": "transition-03",
-      "label": "dalla famiglia intatta alla famiglia incrinata",
-      "type": "external_irruption",
+      "id": "silence-02",
+      "type": "irreversible_statement",
       "intensity": 1.0,
-      "basho": "una fotografia ritrovata per caso, con un nome sconosciuto sul retro, incrina in un solo istante l'armonia che Kairi credeva stabile",
-      "kokyu": "il tempo prima e il tempo dopo la lettura del nome Cerbiatta non sono più lo stesso tempo",
-      "yūgen": "nessuno spiega a Kairi cosa significhi davvero quella scoperta: resta sospesa, irrisolta",
-      "non_integrable_residue": {
-        "status": true,
-        "description": "il nome Cerbiatta e ciò che rappresenta non vengono mai completamente chiariti a Kairi: la frattura resta aperta oltre la scena stessa"
-      },
-      "textual_anchor_it": "Girò la stampa e lesse Cerbiatta. Non riconobbe la sua grafia e infilzò mia madre con lo sguardo.",
-      "anchor_type": "direct_quote"
+      "basho": "il nome Cerbiatta scritto sul retro di una fotografia della madre apre un'ipotesi che nessuno pronuncia ad alta voce",
+      "kokyu": "tempo che non torna indietro: una volta letto il nome, la famiglia non è più la stessa",
+      "yūgen": "la stessa persona porta due identità, e nessuna delle due viene mai spiegata a Kairi",
+      "position_in_text": "scoperta della fotografia",
+      "perceptual_weight": 1.0,
+      "textual_anchor_it": "Cerbiatta. Così veniva chiamata sul retro. Da qualcuno. Estraneo a noi. Reira in questo mondo. Cerbiatta in uno parallelo.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "mono no aware"
+      ]
+    },
+    {
+      "id": "silence-03",
+      "type": "threshold",
+      "intensity": 0.7,
+      "basho": "Anna nomina per Kairi un sentimento che lei stessa non aveva ancora tradotto, la prima cotta per Ryuji",
+      "kokyu": "tempo del ritorno da Hirosaki, quando l'estate viene rielaborata a distanza",
+      "yūgen": "il sentimento esiste prima di avere un nome, e il nome arriva da fuori, non da dentro",
+      "position_in_text": "dopo il ritorno dalle vacanze estive",
+      "perceptual_weight": 0.7,
+      "textual_anchor_it": "Ti sei innamorata! [...] La presi male. Non voglio avere una cotta per nessuno, tantomeno per lui.",
+      "anchor_type": "direct_quote",
+      "glossary_link": [
+        "yūgen"
+      ]
     }
   ],
-  "system_rule_update": {
-    "principle": "Le transizioni non sono equivalenti. transition-03 genera un residuo non integrabile: la scoperta della fotografia non si risolve narrativamente, resta come frattura aperta.",
-    "effect": "introduzione di gerarchia implicita tra passaggi senza creare nuovi tipi formali"
+  "system_note": {
+    "silence_count": 3,
+    "dominant_silence": "silence-02",
+    "non_integrable_silences": [
+      "silence-02"
+    ],
+    "structural_role": "i silenzi non spiegano la frattura familiare: la registrano dal punto di vista di chi non ne ha ancora gli strumenti per comprenderla",
+    "print_layer_alignment": "i silenzi operano come strati trasversali, non come scene_ref"
   }
 }
