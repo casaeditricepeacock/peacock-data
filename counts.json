@@ -1,5 +1,5 @@
 {
-  "measured_on": "2026-12-15",
+  "measured_on": "2026-12-23",
   "generator": "build_counts.py",
   "method": "Conteggio dei file presenti nel repository al momento della misura. Ogni cifra e ricalcolabile con lo script.",
   "files_total": 1001,
@@ -32,9 +32,9 @@
   "glossary_published": 38,
   "json_files_declaring_anchor": 366,
   "verified_anchor_files": {
-    "count": 81,
-    "anchors_in_six_books": 345,
-    "last_checked": "2026-12-01",
+    "count": 260,
+    "anchors_in_verified_files": 1289,
+    "last_checked": "2026-12-23",
     "books": [
       "venus",
       "il-gatto-esperienza",
@@ -45,8 +45,36 @@
       "righe-su-righe",
       "ai-natura-algoritmi",
       "la-singolarita-giappone",
-      "pixel-in-japan"
+      "pixel-in-japan",
+      "torino-fantastica",
+      "assolutamente-giappone",
+      "padova-fantastica",
+      "milano-fantastica",
+      "ryokan-piccolo-manifesto",
+      "everyday-matcha",
+      "demone-samurai",
+      "napoli-fantastica",
+      "luna-piena-sulla-citta-nuova",
+      "tante-storie-per-pensare",
+      "cento-volte",
+      "ernesto-topolino-di-citta",
+      "ernesto-topolino-di-citta-borsetta",
+      "ryokan-ali-di-carta-di-riso",
+      "la-locanda-nakamura",
+      "a-glass-bridge",
+      "kyoto-sguardo-del-drago",
+      "abop-uno-chef",
+      "burn-out-pandemi",
+      "carto-storie-di-natale",
+      "alla-festa-della-natura",
+      "ratata-lascia-cadere-la-pioggia",
+      "il-nuvolotto-ciro",
+      "la-medusa-e-la-scimmia",
+      "le-mie-ballerinette",
+      "il-libro-piccolo-manifesto",
+      "luna-piena-sulla-citta-antica",
+      "bukku"
     ],
-    "note": "Controllo manuale contro il testo del libro; non calcolato dallo script. 9 file di Venus (controllo del 14 ottobre 2026) e 72 file di nove libri controllati tra il 26 novembre e il 1 dicembre 2026; ogni ancora ha anchor_type (direct_quote o elided_quote)."
+    "note": "Controllo manuale contro il testo stampato del libro; non calcolato dallo script. Il controllo copre tutti i 260 file con ancore delle cartelle books/ dei 38 libri elencati (Bukku è un oggetto, senza testo a stampa). Le ancore non corrispondenti al testo sono state sostituite con frasi verbatim dal libro (direct_quote o elided_quote) oppure marcate come interpretive_note (nota interpretativa, 63) o editor_statement (dato dell'editore, 7). 14 ancore di dati di stampa (formato, carta, colophon) non sono verificabili sul testo del libro. Le ancore dei file fuori da books/ non sono state controllate."
   }
 }
