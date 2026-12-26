@@ -1,0 +1,119 @@
+{
+  "dataset_id": "peacock-libri-usciti-2026",
+  "version": "1.0",
+  "date": "2026-12",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "central_topic": {
+    "name": "I libri usciti nel 2026",
+    "name_en": "Books published in 2026",
+    "summary": "Elenco dei sette libri pubblicati da Casa Editrice Peacock nel 2026, in ordine di uscita, con data di uscita, autore, ISBN e pagine dove il catalogo le registra.",
+    "books_count": 7
+  },
+  "blog_post": {
+    "url": "https://www.studiopeacock.net/i-libri-usciti-nel-2026/",
+    "date": "2026-12-17",
+    "language": "it",
+    "title": "I libri usciti nel 2026"
+  },
+  "books": [
+    {
+      "title": "Il Demone Samurai. Moda e misteri",
+      "author": "Hélène Blignaut",
+      "release_date": "2026-02-20",
+      "isbn": "9791281715356",
+      "isbn_formatted": "979-12-81715-35-6",
+      "language": [
+        "it",
+        "en"
+      ],
+      "pages": 150,
+      "series": "Nihon Monogatari",
+      "graph_path": "books/demone-samurai/",
+      "note": "Opera teatrale in quattro atti su Oda Nobunaga. Formato 148 per 210 millimetri, italiano e inglese."
+    },
+    {
+      "title": "AI 愛. Natura e algoritmi giapponesi",
+      "author": "Renato Frabasile",
+      "release_date": "2026-02-24",
+      "isbn": "9791281715196",
+      "isbn_formatted": "979-12-81715-19-6",
+      "language": [
+        "it"
+      ],
+      "pages": 250,
+      "graph_path": "books/ai-natura-algoritmi/",
+      "note": "Il 14 maggio 2026 Grok ha letto il libro per il numero 0 di Frequenze."
+    },
+    {
+      "title": "Everyday Matcha. Rituali e ricette per un tempo lento",
+      "author": "Il Signore del Tè",
+      "release_date": "2026-03-19",
+      "isbn": "9791281715189",
+      "isbn_formatted": "979-12-81715-18-9",
+      "language": [
+        "it"
+      ],
+      "pages": 128,
+      "graph_path": "books/everyday-matcha/",
+      "note": "Prefazione di Senyo Machida."
+    },
+    {
+      "title": "Kyoto. Lo Sguardo del Drago",
+      "author": "Hélène Blignaut",
+      "release_date": "2026-06-15",
+      "isbn": "9791281715202",
+      "isbn_formatted": "979-12-81715-20-2",
+      "language": [
+        "it",
+        "en"
+      ],
+      "series": "I Gialli di Kyoto",
+      "graph_path": "books/kyoto-sguardo-del-drago/",
+      "note": "Primo volume della serie I Gialli di Kyoto, con Carlo Carestiato come narratore esterno. Ebook italiano il 22 giugno 2026, ebook inglese Kyoto. The Dragon's Gaze il 23 giugno 2026."
+    },
+    {
+      "title": "Napoli Fantastica",
+      "author": "Francesco Ambrosio",
+      "release_date": "2026-08-24",
+      "isbn": "9791281715257",
+      "isbn_formatted": "979-12-81715-25-7",
+      "language": [
+        "it",
+        "en"
+      ],
+      "pages": 200,
+      "series": "Guide Fantastiche",
+      "graph_path": "books/napoli-fantastica/",
+      "note": "Illustrazioni di Giulia Lazzaron, introduzione di Giuseppina Iacovelli, direttrice del Museo Maradona. Quarta Guida Fantastica dopo Milano, Padova e Torino."
+    },
+    {
+      "title": "Il libro. Piccolo manifesto",
+      "author": "Marco Grosse",
+      "release_date": "2026-08-28",
+      "isbn": "9791281715288",
+      "isbn_formatted": "979-12-81715-28-8",
+      "language": [
+        "it",
+        "en"
+      ],
+      "pages": 48,
+      "graph_path": "books/il-libro-piccolo-manifesto/",
+      "note": "Illustrazioni di Anna Laura Cantone. Formato 185 per 125 millimetri."
+    },
+    {
+      "title": "Cento volte",
+      "author": "Aika Avonlea",
+      "release_date": "2026-09-22",
+      "isbn": "9791281715349",
+      "isbn_formatted": "979-12-81715-34-9",
+      "language": [
+        "it"
+      ],
+      "graph_path": "books/cento-volte/",
+      "note": "Debutto narrativo di Aika Avonlea, prefazione di Hara Rota. Ambientato a Hirosaki, nella prefettura di Aomori."
+    }
+  ],
+  "counting_note": "Il numero sette vale per i titoli con data di uscita nel 2026 registrata in catalog.json. Le edizioni ebook e le ristampe non sono contate come titoli a parte. Il catalogo non registra il numero di pagine di Kyoto. Lo sguardo del drago e di Cento volte."
+}
