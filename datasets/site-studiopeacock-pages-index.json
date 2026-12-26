@@ -11,7 +11,7 @@
     "name": "Casa Editrice Peacock"
   },
   "update_rule_it": "Il file va aggiornato ogni volta che si pubblica un nuovo post o una nuova pagina del sito.",
-  "pages_count": 133,
+  "pages_count": 134,
   "pages": [
     {
       "url": "https://www.studiopeacock.net/2019/12/23/bukku-with-paperblanks-christmas-sound/",
@@ -1722,6 +1722,18 @@
         "glossario/kehai.json"
       ],
       "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/i-libri-usciti-nel-2026/",
+      "title": "I libri usciti nel 2026",
+      "date": "2026-12-17",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/libri-usciti-2026.json"
+      ],
+      "graph_nodes_count": 1
     }
   ],
   "ai_query_surface": [
