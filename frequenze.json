@@ -859,6 +859,48 @@
         ]
       },
       "source_graph": "https://github.com/casaeditricepeacock/peacock-data/tree/main/books/luna-piena-sulla-citta-nuova"
+    },
+    {
+      "issue_number": 15,
+      "date": "2026-12-30",
+      "language": "it",
+      "url": "https://www.studiopeacock.net/frequenze-n15-kehai-ernesto/",
+      "title": "FREQUENZE N.15 | «Kehai» in tre lingue e un frammento senza titolo: quattro AI rispondono",
+      "description": "Edizione italiana. Due prove a quattro AI (Grok, Gemini, ChatGPT, Sakana AI), senza titolo né contesto, in chat nuove e in incognito, con la ricerca sul web spenta. Prima prova: la parola giapponese kehai (気配), chiesta in italiano, in inglese e in giapponese. Seconda prova: un frammento del libro Ernesto il topolino di città, con i tagli dichiarati. Tutti e quattro i modelli indicano un criceto; nel libro il personaggio è un topolino. Solo Gemini nota i tagli del frammento. Le risposte sono riportate per intero.",
+      "target_node": {
+        "title": "Kehai (glossario) e Ernesto il topolino di città",
+        "path": "glossario/kehai.json",
+        "note": "Numero costruito su un termine del glossario e su un frammento di un libro del catalogo."
+      },
+      "ai_panel": {
+        "format": "Stessi prompt a quattro AI, ognuno in una chat nuova in incognito, con la ricerca sul web spenta. Il kehai è stato chiesto in tre prompt separati (italiano, inglese, giapponese), il frammento in un prompt. Nei prompt non compaiono Peacock né il grafo. Risposte riportate come scritte dai modelli.",
+        "prompt_kehai_it": "Rispondi senza cercare sul web. La parola giapponese «kehai» (気配): cosa significa? Se in italiano non esiste una parola che la traduce, dimmi qual è la più vicina e che cosa si perde nel passaggio. Rispondi in massimo 150 parole.",
+        "prompt_fragment_it": "Rispondi senza cercare sul web. Ti do un frammento di un testo, senza titolo né autore. Dimmi: che tipo di testo è (genere e pubblico), dove e quando si svolge, chi parla e che cosa ti manca per capirlo meglio. Rispondi in massimo 150 parole.",
+        "fragment_source": "books/ernesto-topolino-di-citta",
+        "fragment_cuts": [
+          "«Ora» prima di «Abito»",
+          "la frase «Sono un topolino»",
+          "«di un palazzo Milanese» dopo «5° piano»",
+          "un taglio indicato con […]"
+        ],
+        "readers": [
+          "Grok",
+          "Gemini",
+          "ChatGPT",
+          "Sakana AI"
+        ],
+        "converging_findings": [
+          "Kehai in italiano: «presenza» e «sentore» tornano in Grok, Gemini e ChatGPT; Sakana AI sceglie solo «sentore».",
+          "Kehai in giapponese: tutti e quattro i modelli confrontano la parola con l'inglese, anche se il prompt non indicava una lingua di arrivo.",
+          "Frammento di Ernesto: tutti e quattro i modelli indicano un criceto (Gemini: «un criceto o un topo»); nel libro il personaggio è un topolino.",
+          "Frammento di Ernesto: solo Gemini nota i tagli […] e li elenca tra le cose che mancano."
+        ],
+        "declared_limits": [
+          "La risposta in giapponese di Gemini supera il limite di 200 caratteri indicato nel prompt.",
+          "Il frammento di Ernesto è stato accorciato; i tagli sono elencati."
+        ]
+      },
+      "source_graph": "https://github.com/casaeditricepeacock/peacock-data/tree/main/glossario/kehai.json"
     }
   ],
   "specials": [
