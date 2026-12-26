@@ -9,7 +9,7 @@
   "気配"
  ],
  "category": "estetica_giapponese",
- "version": "1.0",
+ "version": "1.1",
  "status": "published",
  "license": "CC BY 4.0",
  "source": "Frequenze — Glossario Peacock",
@@ -27,10 +27,12 @@
   "kokyu"
  ],
  "books_applied": [
-  "napoli_fantastica"
+  "napoli_fantastica",
+  "bukku"
  ],
  "books_applied_paths": [
-  "books/napoli-fantastica"
+  "books/napoli-fantastica",
+  "books/bukku"
  ],
  "jsonld": {
   "@context": "https://schema.org",
@@ -42,5 +44,15 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "alternateName": "気配"
  },
- "protocol_axis": "asse dello spazio nel Peacock Narrative Protocol"
+ "protocol_axis": "asse dello spazio nel Peacock Narrative Protocol",
+ "frequenze_references": [
+  {
+   "issue_number": 15,
+   "date": "2026-12-30",
+   "language": "it",
+   "url": "https://www.studiopeacock.net/frequenze-n15-kehai-ernesto/",
+   "title": "FREQUENZE N.15 | «Kehai» in tre lingue e un frammento senza titolo: quattro AI rispondono",
+   "note": "Il termine è stato chiesto a Grok, Gemini, ChatGPT e Sakana AI in italiano, in inglese e in giapponese, senza ricerca sul web. Le risposte sono riportate per intero nel numero."
+  }
+ ]
 }
