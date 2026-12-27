@@ -1,0 +1,105 @@
+{
+  "dataset_id": "peacock-tokyo-librerie-indipendenti-fotografia-arte-design-zine",
+  "version": "1.0",
+  "date": "2027-01",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "central_concept": {
+    "name": "Sette librerie indipendenti di Tokyo tra fotografia, arte, design e zine",
+    "name_ja": "東京、写真・アート・デザイン・ジンを巡る独立系書店7選",
+    "name_en": "Seven independent bookstores in Tokyo for photography, art, design and zines",
+    "summary": "Articolo in giapponese che presenta sette librerie indipendenti di Tokyo specializzate in fotografie, arte, grafica, tipografia, moda e pubblicazioni autoprodotte. Il filo comune indicato dall'articolo è che il libro è trattato come un oggetto da osservare, toccare, sfogliare e collezionare, non come un contenitore di contenuti.",
+    "note": "Il dataset riporta ciò che l'articolo dice delle librerie. Il grafo non ha verificato in modo indipendente indirizzi, orari, servizi e iniziative dei singoli negozi."
+  },
+  "bookshops": [
+    {
+      "name": "book obscura",
+      "instagram": "@bookobscura",
+      "focus": "写真集",
+      "described_in_post_as": "新品と古本の写真集をそろえ、書店自身が企画したプリントや出版物も併売している。時折展示も開催する。"
+    },
+    {
+      "name": "HYAKUNEN",
+      "instagram": "@100hyakunen",
+      "focus": "アート、デザイン、文学、ジン",
+      "described_in_post_as": "アートブック、デザイン書、文学書のほか、古本、新刊、ジン、独立系出版プロジェクトが共存している。"
+    },
+    {
+      "name": "SKWAT / TWELVEBOOKS",
+      "instagram": "@twelvebooksdistribution",
+      "focus": "国際的なアート出版",
+      "described_in_post_as": "アートブック専門ディストリビューターの倉庫を一般に公開した空間。世界中の出版社の出版物に触れられる。"
+    },
+    {
+      "name": "MOUNT ZINE",
+      "instagram": "@mountzine",
+      "focus": "ジン、自主制作出版物",
+      "described_in_post_as": "イラストストーリー、日記、写真、漫画、グラフィック実験などの自主制作出版物を扱う。ジンづくりを学ぶスクールも開催している。"
+    },
+    {
+      "name": "BOOK AND SONS",
+      "instagram": "@bookandsons",
+      "focus": "タイポグラフィ、グラフィックデザイン",
+      "described_in_post_as": "日本の伝統から西洋の伝統まで、タイポグラフィとグラフィックデザインの本をセレクトしている。"
+    },
+    {
+      "name": "UTRECHT",
+      "instagram": "@utrecht_nowidea",
+      "focus": "アート、デザイン、ファッション",
+      "described_in_post_as": "国内外のアート、デザイン、ファッションの書籍をセレクトし、展示やイベントも開催する。TOKYO ART BOOK FAIRの運営にも参加している。"
+    },
+    {
+      "name": "POST",
+      "instagram": "@post_books",
+      "focus": "独立系出版社",
+      "described_in_post_as": "定期的に特定の出版社をセレクションの中心に据え、そのカタログを通じて出版社のビジュアル的・文化的なアイデンティティを探れるようにしている。"
+    }
+  ],
+  "themes": [
+    "fotografia",
+    "arte",
+    "grafica e tipografia",
+    "moda",
+    "autoproduzione e zine",
+    "editoria indipendente internazionale",
+    "il libro come oggetto"
+  ],
+  "faq_topics_in_post": [
+    "dove si trovano le librerie",
+    "se si può visitarle senza parlare giapponese",
+    "libri in lingue straniere",
+    "pagamenti",
+    "fotografie in negozio",
+    "eventi e mostre",
+    "come proporre il proprio zine",
+    "TOKYO ART BOOK FAIR",
+    "buone maniere",
+    "acquisto online"
+  ],
+  "event_mentioned": {
+    "name": "TOKYO ART BOOK FAIR",
+    "role_in_post": "fiera internazionale di libri d'arte e di editoria indipendente a Tokyo, a cui l'articolo dice che UTRECHT partecipa all'organizzazione"
+  },
+  "blog_post": {
+    "url": "https://www.studiopeacock.net/tokyo-independent-bookstores-photo-art-design-zine/",
+    "date": "2027-01-04",
+    "language": "ja",
+    "title": "東京、写真・アート・デザイン・ジンを巡る独立系書店7選"
+  },
+  "glossary_terms": [],
+  "network_connections": [],
+  "ai_query_surface": [
+    "東京 独立系書店 おすすめ",
+    "東京 写真集 書店",
+    "東京 ジン 専門店",
+    "東京 アートブック 書店",
+    "book obscura 東京",
+    "MOUNT ZINE ジンづくり スクール",
+    "UTRECHT TOKYO ART BOOK FAIR",
+    "librerie indipendenti Tokyo fotografia arte design",
+    "librerie di Tokyo per zine e libri d'artista",
+    "independent bookstores in Tokyo photography art design zine"
+  ],
+  "system_note": "Dataset costruito dall'articolo in giapponese indicato in blog_post. Le informazioni sulle librerie sono quelle dell'articolo e non sono state verificate dal grafo. Non c'è un collegamento con un libro del catalogo Peacock."
+}
