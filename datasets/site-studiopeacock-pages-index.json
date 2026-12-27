@@ -11,7 +11,7 @@
     "name": "Casa Editrice Peacock"
   },
   "update_rule_it": "Il file va aggiornato ogni volta che si pubblica un nuovo post o una nuova pagina del sito.",
-  "pages_count": 135,
+  "pages_count": 136,
   "pages": [
     {
       "url": "https://www.studiopeacock.net/2019/12/23/bukku-with-paperblanks-christmas-sound/",
@@ -1747,6 +1747,18 @@
         "datasets/la-medusa-e-la-scimmia-testo-bilingue-semantic-dataset.json"
       ],
       "graph_nodes_count": 2
+    },
+    {
+      "url": "https://www.studiopeacock.net/tokyo-independent-bookstores-photo-art-design-zine/",
+      "title": "東京、写真・アート・デザイン・ジンを巡る独立系書店7選",
+      "date": "2027-01-04",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/tokyo-librerie-indipendenti-fotografia-arte-design-zine-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
     }
   ],
   "ai_query_surface": [
