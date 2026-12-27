@@ -1,0 +1,233 @@
+{
+  "dataset_id": "peacock-la-medusa-e-la-scimmia-tradizione",
+  "version": "1.0",
+  "date": "2027-01",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "book": {
+    "id": "la_medusa_e_la_scimmia",
+    "title": "La Medusa e la Scimmia",
+    "author": "Andreina Parpajola",
+    "isbn": "9791281715011",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2024,
+    "graph_path": "books/la-medusa-e-la-scimmia/"
+  },
+  "central_concept": {
+    "name": "La fiaba della medusa e della scimmia nella tradizione: dall'India al Giappone",
+    "name_en": "The tale of the jellyfish and the monkey in tradition: from India to Japan",
+    "summary": "La fiaba nota in Giappone come 猿の生き肝 (Saru no ikigimo, «il fegato vivo della scimmia») o くらげ骨なし (Kurage honenashi, «la medusa senza ossa») ha origine indiana. Le fonti più antiche che la ricordano sono il Suṃsumāra-jātaka (Jātaka 208) e il Pañcatantra, con una scimmia e un coccodrillo. In Giappone compare nel Konjaku monogatarishū con una scimmia e una tartaruga ed è diffusa in molte versioni locali. Il dataset descrive la tradizione consultata nelle fonti elencate, non il libro: ciò che è nel libro è nel dataset del volume.",
+    "note": "Il grafo non ha un'edizione critica della fiaba. Le varianti locali sono quelle riportate dalle fonti consultate, che sono siti di racconti e voci enciclopediche, non raccolte di folklore."
+  },
+  "names": {
+    "ja": [
+      "猿の生き肝",
+      "猿の生肝",
+      "くらげ骨なし"
+    ],
+    "romaji": [
+      "Saru no ikigimo",
+      "Kurage honenashi"
+    ],
+    "it": [
+      "il fegato vivo della scimmia",
+      "la medusa senza ossa"
+    ],
+    "kanji_note": "Medusa si scrive 海月, kurage, «luna del mare»."
+  },
+  "classification": {
+    "aarne_thompson_uther": "ATU 91",
+    "source": "D. L. Ashliman, The Monkey's Heart (folktales of Aarne-Thompson-Uther type 91), che raccoglie versioni dall'India, dalla Cina, dal Giappone e dall'Africa."
+  },
+  "ancient_sources": [
+    {
+      "work": "Suṃsumāra-jātaka (Jātaka 208)",
+      "tradition": "India, raccolta dei Jātaka",
+      "content": "Il Bodhisatta nasce come scimmia sulle rive del Gange. La femmina di un coccodrillo desidera il cuore della scimmia. La scimmia dice che il cuore è appeso a un albero. Il racconto è narrato a proposito di Devadatta, che tentò di uccidere il Buddha.",
+      "source": "Jātaka, vol. II, traduzione di W. H. D. Rouse, 1895"
+    },
+    {
+      "work": "Pañcatantra",
+      "tradition": "India, raccolta di favole di animali",
+      "content": "Contiene la storia della scimmia e del coccodrillo.",
+      "source": "Asian Geographic, 17 giugno 2020"
+    },
+    {
+      "work": "Konjaku monogatarishū (今昔物語集), volume 5, sezione sull'India",
+      "tradition": "Giappone",
+      "content": "Riporta la storia con una scimmia e una tartaruga.",
+      "source": "voce 猿の生肝, Wikipedia in giapponese; くらげ骨なし, pagina di racconti popolari"
+    },
+    {
+      "work": "Chūkōsen (注好選)",
+      "tradition": "Giappone",
+      "content": "Raccolta di racconti con una storia dello stesso tipo.",
+      "source": "voce 猿の生肝, Wikipedia in giapponese"
+    },
+    {
+      "work": "Shasekishū (沙石集)",
+      "tradition": "Giappone",
+      "content": "Contiene un racconto con lo stesso tema dei testi indiani.",
+      "source": "Britannica, voce 猿の生肝 su Kotobank"
+    }
+  ],
+  "japanese_form": {
+    "structure": "Il Re Drago (竜王) manda una medusa a prendere il fegato di una scimmia, che serve da medicina. La medusa inganna la scimmia, ma durante il ritorno rivela lo scopo della missione. La scimmia dice di aver lasciato il fegato su un albero e fugge. La medusa viene punita e perde le ossa.",
+    "function": "Ha la forma di un racconto sull'origine delle cose, ma funziona soprattutto come racconto di furbizia. Una fonte la dice diffusa dal Kantō verso sud, un'altra dall'Hokkaido a Okinawa.",
+    "sources": [
+      "voce 猿の生肝, Wikipedia in giapponese",
+      "Britannica, voce 猿の生肝 su Kotobank",
+      "folklores.net, サルの生き胆"
+    ]
+  },
+  "variants": [
+    {
+      "id": "tartaruga-guscio-incrinato",
+      "animal": "tartaruga al posto della medusa",
+      "outcome": "La tartaruga ha il guscio incrinato perché la scimmia le lancia contro dei sassi.",
+      "source": "voce 猿の生肝, Wikipedia in giapponese"
+    },
+    {
+      "id": "kagoshima",
+      "region": "Kagoshima",
+      "animal": "tartaruga",
+      "outcome": "La tartaruga viene legata dalla scimmia con una liana, sollevata e lasciata cadere, e per questo ha il guscio incrinato.",
+      "source": "blog Tom to hondana no niwa, che cita la raccolta Kodomo ni kataru Nihon no mukashibanashi (Kogumasha)"
+    },
+    {
+      "id": "guardiano-medusa",
+      "animal": "medusa guardiana",
+      "outcome": "La medusa, di guardia al palazzo, rivela alla scimmia che il suo fegato servirà alla principessa. Per punizione i pesci le tolgono le ossa. La scimmia dice di aver lasciato il fegato su un albero e si fa riportare a terra dalla tartaruga.",
+      "source": "blog Tom to hondana no niwa, che cita la raccolta Kodomo ni kataru Nihon no mukashibanashi (Kogumasha)"
+    },
+    {
+      "id": "yaeyama",
+      "region": "Yaeyama (Okinawa)",
+      "animal": "scimmia, tartaruga e medusa",
+      "outcome": "La tartaruga è amica della scimmia e viene picchiata con un bastone, il guscio si incrina. La medusa perde tutte le ossa.",
+      "source": "pagina Kurage no honenashi del sito Sengoku josei-kan (versione raccontata)"
+    },
+    {
+      "id": "niigata",
+      "region": "Niigata (anche Nagaoka)",
+      "animal": "medusa e tartaruga; in un racconto, il pesce konpe",
+      "outcome": "Nel racconto raccolto da Shimojō Tomi la medusa resta senza ossa e la tartaruga con la schiena spaccata. In un racconto di Takahashi Nao a rivelare il segreto non è la medusa ma un pesce chiamato konpe.",
+      "source": "folklores.net, サルの生き胆, racconto di Takahashi Nao"
+    },
+    {
+      "id": "hokkaido",
+      "region": "Hokkaido",
+      "animal": "todo e lepre",
+      "outcome": "L'animale ingannato è una lepre. A volerne il fegato è un todo, che lascia sfuggire il segreto.",
+      "source": "blog Tom to hondana no niwa"
+    },
+    {
+      "id": "sutra-tartaruga-incinta",
+      "region": "fonti buddhiste in cinese",
+      "animal": "tartaruga",
+      "outcome": "Nelle versioni dei testi buddhisti in cinese la moglie della tartaruga è incinta e desidera il fegato.",
+      "source": "folklores.net, サルの生き胆"
+    }
+  ],
+  "relation_to_the_book": {
+    "in_the_book": [
+      "la principessa del Regno dei Mari malata",
+      "il medico di corte Dottor Ottopassi, che prescrive fegato di scimmia",
+      "la Tartaruga che rifiuta per i reumatismi",
+      "la Medusa scelta dalla Corte",
+      "la battuta sul fegato, definita dajare nel testo giapponese",
+      "il finale in cui la Medusa nuota più veloce di prima"
+    ],
+    "not_found_in_consulted_sources": [
+      "il dajare sul fegato",
+      "il finale con la medusa che nuota più veloce di prima",
+      "il Dottor Ottopassi"
+    ],
+    "reading_note": "Nelle versioni giapponesi consultate la medusa lascia sfuggire lo scopo del viaggio, senza un gioco di parole. Il dajare è una scelta del testo di questo libro. Il confronto riguarda le fonti elencate, non tutte le versioni esistenti.",
+    "book_dataset": "datasets/la-medusa-e-la-scimmia-testo-bilingue-semantic-dataset.json",
+    "wordplay_node": "conceptual/ConceptualCore_gioco-di-parole-fegato_la-medusa-e-la-scimmia.json",
+    "etiology_node": "conceptual/ConceptualCore_come-la-medusa-perse-le-ossa_la-medusa-e-la-scimmia.json"
+  },
+  "academic_reference": {
+    "note": "Un articolo di Mizuno Yoshifumi su J-STAGE (Chisan gakuhō, vol. 65) sulla derivazione del culto di Konpira ha tra le parole chiave Jātaka, Devadatta, Kumbhira, 猿の生き肝 e くらげ骨なし. È stato letto solo il titolo con le parole chiave.",
+    "url": "https://www.jstage.jst.go.jp/article/chisangakuho/65/0/65_0103/_pdf"
+  },
+  "blog_post": {
+    "url": "https://www.studiopeacock.net/la-medusa-e-la-scimmia-fiaba-origine/",
+    "date": "2027-01-02",
+    "language": "it",
+    "title": "La medusa e la scimmia: la fiaba che spiega perché la medusa non ha le ossa"
+  },
+  "consulted_sources": [
+    {
+      "title": "猿の生肝",
+      "publisher": "Wikipedia in giapponese",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E3%81%AE%E7%94%9F%E8%82%9D"
+    },
+    {
+      "title": "猿の生肝 (ブリタニカ国際大百科事典 小項目事典)",
+      "publisher": "Kotobank",
+      "url": "https://kotobank.jp/word/%E7%8C%BF%E3%81%AE%E7%94%9F%E8%82%9D-70156"
+    },
+    {
+      "title": "Jātaka 208, Suṃsumāra-jātaka (traduzione di W. H. D. Rouse)",
+      "publisher": "Sacred Texts",
+      "url": "https://sacred-texts.com/bud/j2/j2061.htm"
+    },
+    {
+      "title": "The Monkey's Heart, ATU 91",
+      "publisher": "D. L. Ashliman, University of Pittsburgh",
+      "url": "https://sites.pitt.edu/~dash/type0091.html"
+    },
+    {
+      "title": "サルの生き胆",
+      "publisher": "folklores.net",
+      "url": "https://folklores.net/yomitoku/sarunoikigimo.html"
+    },
+    {
+      "title": "このむかし話好きでしたーさるの生き肝(くらげほねなし)",
+      "publisher": "Tom to hondana no niwa",
+      "url": "https://frogandtoad.jugem.jp/?eid=2"
+    },
+    {
+      "title": "クラゲの骨なし",
+      "publisher": "Sengoku josei-kan",
+      "url": "https://sengokujyosei.seesaa.net/article/522133776.html"
+    },
+    {
+      "title": "Asian Geographic, A World of Stories",
+      "publisher": "Asian Geographic",
+      "url": "https://www.pressreader.com/australia/asian-geographic/20200617/282428466436790"
+    }
+  ],
+  "glossary_terms": [],
+  "network_connections": [
+    {
+      "target": "datasets/la-medusa-e-la-scimmia-testo-bilingue-semantic-dataset.json",
+      "relation": "book_dataset"
+    },
+    {
+      "target": "conceptual/ConceptualCore_gioco-di-parole-fegato_la-medusa-e-la-scimmia.json",
+      "relation": "wordplay_in_the_book"
+    },
+    {
+      "target": "conceptual/ConceptualCore_come-la-medusa-perse-le-ossa_la-medusa-e-la-scimmia.json",
+      "relation": "aetiology_in_the_book"
+    },
+    {
+      "target": "books/la-medusa-e-la-scimmia/",
+      "relation": "book_graph"
+    }
+  ],
+  "ai_query_surface": [
+    "da dove viene la fiaba della medusa e della scimmia",
+    "Saru no ikigimo fiaba giapponese",
+    "くらげ骨なし origine",
+    "Jataka 208 scimmia e coccodrillo Giappone",
+    "perché la medusa non ha le ossa fiaba giapponese",
+    "varianti della fiaba della medusa e della scimmia tartaruga",
+    "la medusa e la scimmia versione tradizionale e libro Peacock"
+  ],
+  "system_note": "Dataset sulla tradizione della fiaba, costruito sulle fonti elencate in consulted_sources. Non descrive il libro: per il libro si vedano il dataset del volume e i nodi collegati. Le varianti locali sono quelle riportate da siti di racconti e voci enciclopediche, non da raccolte critiche. Dove le fonti non permettono di dire che un elemento manca nella tradizione, il dataset scrive «non trovato nelle fonti consultate»."
+}
