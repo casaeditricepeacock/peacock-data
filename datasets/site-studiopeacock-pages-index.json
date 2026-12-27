@@ -11,7 +11,7 @@
     "name": "Casa Editrice Peacock"
   },
   "update_rule_it": "Il file va aggiornato ogni volta che si pubblica un nuovo post o una nuova pagina del sito.",
-  "pages_count": 134,
+  "pages_count": 135,
   "pages": [
     {
       "url": "https://www.studiopeacock.net/2019/12/23/bukku-with-paperblanks-christmas-sound/",
@@ -1734,6 +1734,19 @@
         "datasets/libri-usciti-2026.json"
       ],
       "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/la-medusa-e-la-scimmia-fiaba-origine/",
+      "title": "La medusa e la scimmia: la fiaba che spiega perché la medusa non ha le ossa",
+      "date": "2027-01-02",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/la-medusa-e-la-scimmia-tradizione-semantic-dataset.json",
+        "datasets/la-medusa-e-la-scimmia-testo-bilingue-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 2
     }
   ],
   "ai_query_surface": [
