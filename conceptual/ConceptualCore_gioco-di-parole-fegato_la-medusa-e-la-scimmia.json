@@ -49,6 +49,10 @@
     {
       "target": "datasets/la-medusa-e-la-scimmia-testo-bilingue-semantic-dataset.json",
       "relation": "it_ja_correspondences"
+    },
+    {
+      "target": "datasets/la-medusa-e-la-scimmia-tradizione-semantic-dataset.json",
+      "relation": "tradition_comparison"
     }
   ],
   "glossary_terms": [
@@ -60,5 +64,5 @@
     "senza fiato senza fegato fiaba giapponese",
     "dajare nella fiaba della medusa e della scimmia"
   ],
-  "system_note": "Nodo costruito dal testo bilingue del volume. Non si afferma che la formulazione giapponese sia quella della versione folklorica: descrive solo il testo stampato in questo libro."
+  "system_note": "Nodo costruito dal testo bilingue del volume. Non si afferma che la formulazione giapponese sia quella della versione folklorica: descrive solo il testo stampato in questo libro. Nelle versioni giapponesi della fiaba consultate (dataset sulla tradizione) la medusa lascia sfuggire lo scopo del viaggio senza un gioco di parole: il dajare non è stato trovato in quelle fonti e il grafo non dice che manchi in tutte le versioni."
 }
