@@ -11,7 +11,7 @@
     "name": "Casa Editrice Peacock"
   },
   "update_rule_it": "Il file va aggiornato ogni volta che si pubblica un nuovo post o una nuova pagina del sito.",
-  "pages_count": 136,
+  "pages_count": 137,
   "pages": [
     {
       "url": "https://www.studiopeacock.net/2019/12/23/bukku-with-paperblanks-christmas-sound/",
@@ -1757,6 +1757,18 @@
       ],
       "graph_nodes": [
         "datasets/tokyo-librerie-indipendenti-fotografia-arte-design-zine-semantic-dataset.json"
+      ],
+      "graph_nodes_count": 1
+    },
+    {
+      "url": "https://www.studiopeacock.net/hojicha-te-verde-tostato-giappone/",
+      "title": "Hojicha: cos'è il tè verde giapponese tostato",
+      "date": "2027-01-06",
+      "referenced_as": [
+        "blog_post"
+      ],
+      "graph_nodes": [
+        "datasets/hojicha-te-verde-tostato-semantic-dataset.json"
       ],
       "graph_nodes_count": 1
     }
