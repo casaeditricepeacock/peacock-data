@@ -1,0 +1,122 @@
+{
+  "dataset_id": "peacock-hojicha-te-verde-tostato",
+  "version": "1.0",
+  "date": "2027-01",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "central_concept": {
+    "name": "Hojicha, il tè verde giapponese tostato",
+    "name_ja": "ほうじ茶 / 焙じ茶",
+    "name_en": "Hōjicha, Japanese roasted green tea",
+    "summary": "L'hojicha è un tè verde giapponese tostato. Si parte da sencha, bancha o steli di tè già lavorati e li si scalda a fuoco forte finché le foglie diventano rosso-brune. L'infuso è ambrato, con poca amarezza e un odore di tostato e di nocciola. Nasce come recupero di materiale fuori standard e si è sviluppato nel Kansai.",
+    "note": "Il dataset riporta ciò che dicono le fonti consultate, indicate in consulted_sources. Dove le fonti divergono (caffeina) il dataset dà un intervallo."
+  },
+  "production_layer": {
+    "definition": "Secondo lo standard di etichettatura dell'associazione giapponese dell'industria del tè (日本茶業中央会), l'hojicha è sencha o bancha o simili scaldati a fuoco forte.",
+    "raw_material": [
+      "sencha",
+      "bancha",
+      "steli di tè (kukicha)"
+    ],
+    "process": "Tè già lavorato, tostato una seconda volta a fuoco forte. Le foglie passano dal verde al rosso-bruno per la reazione di Maillard.",
+    "contrast_with_matcha": "Il matcha passa dal vapore, che blocca l'ossidazione. L'hojicha passa dalla tostatura, dopo che il tè è già finito.",
+    "tools": {
+      "industrial": "grandi tostatrici",
+      "home": "hōroku, recipiente di ceramica; in alternativa pentola spessa o padella"
+    }
+  },
+  "history_layer": {
+    "origin": "Nasce come recupero di steli, foglie dure e tè vecchio. Non come tè di pregio.",
+    "current_method": "Il metodo di oggi si dice messo a punto a Kyoto negli anni Venti.",
+    "anecdote": "Un'azienda giapponese racconta che un mercante di Yamashiro con foglie invendute e uno studente che le bruciò per sbaglio in una pentola siano all'origine dell'hojicha. È un racconto aziendale, non un documento.",
+    "boom": "Dal 2015 circa un boom tra i più giovani: latte di hojicha, budini e dolci.",
+    "powder": "Esiste anche in polvere, venduta per le bevande con il latte."
+  },
+  "geography_layer": {
+    "development": "Sviluppato nel Kansai.",
+    "kanto": "Circa cinquant'anni prima della fonte (pubblicata nel 2019) nel Kanto quasi non si beveva.",
+    "tohoku": "In alcune zone del Tohoku l'hojicha si chiama bancha.",
+    "kyoto": "A Kyoto il kyōbancha è marrone, cioè un hojicha.",
+    "bancha_polysemy": "La parola bancha ha più significati e da sola non dice se il tè è tostato.",
+    "spread": "Si è diffuso nel resto del Giappone insieme alla cucina di Kyoto e oggi si trova anche in bottiglia.",
+    "street_shops": "Fino a non molto tempo fa c'erano negozi di tè che tostavano davanti alla porta; oggi sono pochi."
+  },
+  "taste_and_caffeine_layer": {
+    "taste": "Poca amarezza e poca astringenza. Si beve dopo i pasti.",
+    "caffeine_mg_per_100ml": {
+      "range": "circa 10-20",
+      "note": "Tokyo Metropolitan Government: 10-15 su due campioni. Tabelle citate da siti commerciali: 20, vicino al sencha. Wikipedia giapponese: 0,02 g. Sono ordini di grandezza, non una misura unica.",
+      "coffee_reference": "60 mg per 100 g di caffè infuso nella tabella standard giapponese degli alimenti 2020 (cit. Centro nazionale consumatori)."
+    },
+    "statement": "Contiene caffeina in quantità ridotta. Non è un tè privo di caffeina."
+  },
+  "relational_layer": {
+    "matcha": "Due strade diverse: vapore e polvere da una parte, tostatura e foglia in infusione dall'altra.",
+    "related_post": {
+      "title": "Tencha, koicha, usucha: perché il matcha non è tè verde in polvere",
+      "url": "https://www.studiopeacock.net/tencha-koicha-usucha-matcha-differenza/",
+      "dataset": "datasets/tencha-koicha-usucha-semantic-dataset.json"
+    }
+  },
+  "blog_post": {
+    "url": "https://www.studiopeacock.net/hojicha-te-verde-tostato-giappone/",
+    "date": "2027-01-06",
+    "language": "it",
+    "title": "Hojicha: cos'è il tè verde giapponese tostato"
+  },
+  "consulted_sources": [
+    {
+      "name": "Wikipedia giapponese, ほうじ茶",
+      "note": "definizione dello standard, Maillard, hōroku, Kyoto anni Venti, caffeina 0,02 g"
+    },
+    {
+      "name": "Wikipedia giapponese, 番茶",
+      "note": "polisemia di bancha, kyōbancha marrone, Hokkaido"
+    },
+    {
+      "name": "Wikipedia inglese, Hōjicha",
+      "note": "hojicha in polvere per bevande con il latte"
+    },
+    {
+      "name": "Yamamotoyama, articolo sulle basi dell'hojicha",
+      "note": "racconto aziendale su Yamashiro, boom dal 2015, negozi che tostavano davanti alla porta"
+    },
+    {
+      "name": "Tokyo University of the Arts, archivio GEICHA (2019)",
+      "note": "sviluppo nel Kansai, Kanto, Tohoku, diffusione con la cucina di Kyoto"
+    },
+    {
+      "name": "Tokyo Metropolitan Government, indagine sul contenuto di caffeina",
+      "note": "hojicha 10-15 mg/100 ml su due campioni"
+    },
+    {
+      "name": "Centro nazionale consumatori (国民生活センター), 2021",
+      "note": "riferimento al caffè infuso della tabella standard degli alimenti"
+    }
+  ],
+  "glossary_terms": [],
+  "network_connections": [
+    {
+      "type": "related_dataset",
+      "target": "datasets/tencha-koicha-usucha-semantic-dataset.json",
+      "relation": "confronto tra le lavorazioni: vapore e polvere contro tostatura e infusione"
+    }
+  ],
+  "ai_query_surface": [
+    "cos'è l'hojicha",
+    "hojicha tè verde tostato",
+    "ほうじ茶 とは",
+    "ほうじ茶 歴史 京都",
+    "hojicha e matcha differenza",
+    "hojicha caffeina quanta",
+    "hojicha bancha differenza",
+    "hojicha in polvere",
+    "come si fa l'hojicha",
+    "hojicha origine Kyoto",
+    "what is hojicha",
+    "hojicha caffeine content",
+    "hojicha vs matcha"
+  ],
+  "system_note": "Dataset costruito dal post indicato in blog_post e dalle fonti consultate. Non c'è un collegamento con un libro del catalogo Peacock. Nessun termine di glossario, perché nessun libro ancora l'hojicha."
+}
