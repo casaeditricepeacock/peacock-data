@@ -1,0 +1,135 @@
+{
+  "dataset_id": "peacock-taiji-storia-caccia-balene",
+  "version": "1.0",
+  "date": "2027-01",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "central_concept": {
+    "name": "Taiji e la storia della caccia alle balene in Giappone",
+    "name_ja": "太地町の古式捕鯨",
+    "name_en": "Taiji and the history of whaling in Japan",
+    "summary": "Taiji è un paese di circa 2.800 abitanti sulla costa orientale della penisola di Kii, nella prefettura di Wakayama. In Giappone è indicato come il luogo dove la caccia organizzata alle balene ebbe inizio, nel 1606. Il dataset segue la storia fino al disastro del 1878 e registra che dopo di esso a Taiji l'attività si concentrò sui piccoli cetacei.",
+    "note": "Il dataset riporta ciò che dicono le fonti consultate, indicate in consulted_sources. Non descrive i metodi di caccia di oggi, non dà cifre di catture o quote e non prende posizione sul dibattito internazionale."
+  },
+  "history_layer": {
+    "origin_1606": {
+      "event": "Wada Chūbei Yorimoto, di una famiglia di notabili di Taiji, organizza una squadra di caccia con base a Taiji. Collaborano un pescatore di Owari (Morozaki) e un rōnin di Sakai.",
+      "technique": "arpione lanciato a mano da piccole barche (tsukitori)",
+      "sources_note": "Gyokou.or.jp (scheda 035 dei beni culturali dei villaggi di pescatori) e scheda turistica tabi-mag.jp. La Prefettura di Wakayama parla più in generale di caccia organizzata dal Seicento."
+    },
+    "net_method": {
+      "inventor": "Wada Kakuemon Yoriharu, nipote del fondatore",
+      "date": "1675 (Enpō 3) secondo Gyokou; 1677 secondo fonti inglesi",
+      "technique": "la balena viene chiusa in una rete e poi arpionata (amitori)",
+      "spread": "insegnata a Muroto, provincia di Tosa, intorno al 1683 (Gyokou)",
+      "duration": "in uso a Taiji per più di duecento anni"
+    },
+    "decline": {
+      "late_edo": "Le balene che passano al largo diminuiscono. Gyokou lo lega alla caccia occidentale nelle acque giapponesi. La Prefettura di Wakayama parla di più fattori."
+    },
+    "semi_nagare_1878": {
+      "date": "24 dicembre 1878",
+      "event": "I cacciatori di Taiji inseguono una grande balena franca con il suo piccolo. Più di cento persone scompaiono.",
+      "name": "Semi-nagare (背美流れ); alcune fonti scrivono Ōsemi-nagare (大背美流れ)",
+      "consequence": "Segna la fine della caccia organizzata alle grandi balene con i metodi antichi (Gyokou).",
+      "monument": "Sulla strada del porto verso Tōmyōzaki c'è un monumento dedicato alla spedizione (Japan Times, 2015)."
+    },
+    "after_1878": {
+      "small_cetaceans": "Secondo la Prefettura di Wakayama, a Taiji gli sforzi si spostano sui piccoli cetacei. Arpioni a mano e reti erano già usati su di essi in parallelo; da quei metodi si svilupparono in seguito la caccia costiera con barche a motore e arpioni e la pesca con reti a spinta (Minpaku, SER97).",
+      "museum": "Il Museo della Balena di Taiji apre nell'aprile 1969.",
+      "present": "La Prefettura di Wakayama dichiara che a Taiji la caccia a balene e delfini continua, regolata da permessi del governatore."
+    }
+  },
+  "geography_layer": {
+    "location": "costa orientale della penisola di Kii, mare di Kumano, prefettura di Wakayama",
+    "inhabitants": "circa 2.800 (Prefettura di Wakayama)",
+    "lookouts": {
+      "kajitorizaki": "promontorio con posto di vedetta; quando si avvistava una balena si accendeva un fuoco (MLIT, scheda Kajitorizaki e Tōmyōzaki)",
+      "tomyozaki": "promontorio vicino, a sua volta sede di una vedetta; il fumo di Kajitorizaki si vedeva da lì. Il segnale veniva rilanciato lungo la costa (tabi-mag.jp)."
+    }
+  },
+  "cultural_layer": {
+    "proverb": "Si dice a Taiji che una balena fa prosperare sette villaggi (鯨一頭で七浦が潤う).",
+    "proverb_source": "scheda MLIT; la riporta come detto degli abitanti"
+  },
+  "book_link": {
+    "book": {
+      "title": "Ryokan. Piccolo manifesto giapponese",
+      "author": "Hara Rota",
+      "isbn": "979-12-81715-08-0",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2024
+    },
+    "in_the_book": "Taiji compare nei frammenti 44-46 (pp. 40-45): la protagonista e Rie arrivano a Taiji con un minivan; il mare si tinge di rosso; la protagonista scrive «Il mare è un luogo di morte.» (p. 45).",
+    "limits": "Il libro non dichiara la prefettura di Taiji e racconta la scena dal punto di vista della protagonista. I fatti storici di questo dataset vengono dalle fonti consultate, non dal libro. Il post cita il libro solo nell'ultima sezione.",
+    "place_profile": "places/PlaceProfile_taiji.json"
+  },
+  "blog_post": {
+    "url": "https://www.studiopeacock.net/taiji-storia-caccia-balene-giappone/",
+    "date": "2027-01-08",
+    "language": "it",
+    "title": "Taiji, il paese dove è nata la caccia alle balene in Giappone"
+  },
+  "consulted_sources": [
+    {
+      "name": "Gyokou.or.jp, 100 beni culturali dei villaggi di pescatori, scheda 035 (太地町捕鯨歴史文化財)",
+      "note": "1606, Wada Chūbei Yorimoto, rete 1675, Muroto 1683, 24 dicembre 1878"
+    },
+    {
+      "name": "Prefettura di Wakayama, posizione ufficiale sulla pesca ai delfini a Taiji",
+      "note": "caccia organizzata dal Seicento, Semi-nagare 1878, passaggio ai piccoli cetacei, permessi del governatore, circa 2.800 abitanti"
+    },
+    {
+      "name": "MLIT, scheda Kajitorizaki e Tōmyōzaki",
+      "note": "fuochi di segnalazione, detto dei sette villaggi"
+    },
+    {
+      "name": "tabi-mag.jp, rovine del posto di segnalazione di Kajitorizaki",
+      "note": "Wada Yorimoto, nipote, rilancio del segnale"
+    },
+    {
+      "name": "Minpaku, SER97",
+      "note": "piccoli cetacei, arpioni a mano e reti, sviluppi successivi"
+    },
+    {
+      "name": "Università Kanagawa, relazione sul Museo della Balena di Taiji",
+      "note": "apertura nell'aprile 1969"
+    },
+    {
+      "name": "Japan Times, 2015",
+      "note": "monumento del 1878 sulla strada del porto"
+    },
+    {
+      "name": "Wikipedia inglese, Taiji, Wakayama",
+      "note": "rete 1677, evento del 1878"
+    }
+  ],
+  "glossary_terms": [],
+  "network_connections": [
+    {
+      "type": "related_place",
+      "target": "places/PlaceProfile_taiji.json",
+      "relation": "Taiji come luogo del libro Ryokan"
+    },
+    {
+      "type": "related_book",
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "il libro nomina Taiji ai frammenti 44-46"
+    }
+  ],
+  "ai_query_surface": [
+    "Taiji storia caccia alle balene",
+    "Taiji Wakayama balene storia",
+    "Wada Yorimoto 1606",
+    "caccia alle balene Giappone origine",
+    "Semi-nagare 1878",
+    "太地町 古式捕鯨",
+    "背美流れ 1878",
+    "和田頼元 捕鯨 1606",
+    "Taiji whaling history",
+    "Wada Yorimoto Taiji 1606 whaling",
+    "Taiji Ryokan Hara Rota"
+  ],
+  "system_note": "Dataset costruito dal post indicato in blog_post e dalle fonti consultate. Il collegamento con Ryokan riguarda solo la presenza di Taiji nel libro. Nessun termine di glossario."
+}
