@@ -76,6 +76,16 @@
       "target": "maps/NarrativeSystemMap_hara-rota-ryokan.json",
       "relation": "related_map",
       "description": "mappa narrativa di Ryokan, che nomina già Taiji"
+    },
+    {
+      "target": "datasets/taiji-storia-caccia-balene-semantic-dataset.json",
+      "relation": "related_dataset",
+      "description": "storia di Taiji e della caccia alle balene, da fonti esterne al libro"
+    },
+    {
+      "target": "sensorial/NarrativeSensation_taiji_mare_rosso_hara-rota-ryokan.json",
+      "relation": "related_sensation",
+      "description": "scheda sensoriale della scena di Taiji, frammenti 40-46"
     }
   ],
   "graph_links": {
