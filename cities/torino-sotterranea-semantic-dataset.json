@@ -37,7 +37,7 @@
     "piazza_statuto": {
       "name": "Piazza Statuto",
       "orientation": "verso ovest — dove il sole tramonta",
-      "history": "Qui sorgeva la Val Occisorum, luogo delle esecuzioni capitali — confermato da necropoli scoperta durante scavi ottocenteschi. Il Rondò della Forca era il patibolo attivo fino al 1863.",
+      "history": "Qui sorgeva, secondo la tradizione, la Vallis Occisorum, luogo delle esecuzioni capitali. Sono state trovate tracce di una necropoli di epoca romana. Il Rondò della Forca, vicino alla piazza, era il luogo delle esecuzioni capitali. Le fonti consultate non concordano sulla data in cui cessarono.",
       "monument": "Fontana del Frejus — ufficialmente dedicata ai lavoratori morti nel traforo alpino. Interpretata dalla tradizione esoterica come angelo caduto con ali rivolte verso il basso.",
       "esoteric_role": "Centro della magia nera nella leggenda dei triangoli"
     },
@@ -45,6 +45,11 @@
       "description": "Rete reale di gallerie, cunicoli e spazi sotterranei risalenti a epoche diverse",
       "documented": "Gallerie sotto Palazzo Reale, cantine storiche dei palazzi nobiliari, rifugi antiaerei della Seconda Guerra Mondiale, rete idrica risalente al periodo romano",
       "grotte_alchemiche": "Non sono mai state localizzate con certezza — materia di ipotesi, non di documentazione storica"
+    },
+    "triangoli_esoterici": {
+      "tradition": "Secondo la tradizione esoterica Torino è vertice di due triangoli: quello della magia bianca con Praga e Lione, quello della magia nera con Londra e San Francisco.",
+      "city_poles": "In città le due metà si contrappongono: Piazza Castello e la Gran Madre dalla parte bianca, Piazza Statuto da quella nera.",
+      "status": "Costruzione recente, non un fatto storico (il post: probabilmente del Novecento)."
     }
   },
   "perceptual_layer": {
@@ -75,7 +80,11 @@
       "massoneria Torino Ottocento",
       "Piazza Statuto Torino esecuzioni",
       "sotterranei Torino storia",
-      "Torino capitale Savoia"
+      "Torino capitale Savoia",
+      "triangolo della magia nera Torino Londra San Francisco",
+      "Torino triangolo magia bianca Praga Lione",
+      "Vallis Occisorum Torino",
+      "Rondò della Forca Torino"
     ],
     "cluster_perceptual": [
       "perché Torino è considerata magica",
@@ -107,7 +116,7 @@
     "Museo Egizio Torino",
     "sotterranei Torino",
     "triangolo magia nera",
-    "Val Occisorum",
+    "Vallis Occisorum",
     "Fontana del Frejus",
     "Pietro Micca",
     "non_rendered_layer",
@@ -115,7 +124,10 @@
     "Grazia Guarnieri",
     "Giulia Lazzaron",
     "Casa Editrice Peacock",
-    "Torino Fantastica"
+    "Torino Fantastica",
+    "Rondò della Forca",
+    "Piazza Castello",
+    "Gran Madre"
   ],
   "connection_to_peacock_catalog": {
     "primary_book": "Torino Fantastica — Grazia Guarnieri, illustrazioni Giulia Lazzaron, Casa Editrice Peacock",
@@ -127,10 +139,12 @@
     ]
   },
   "article_reference": {
-    "title": "Torino sotterranea: perché proprio Torino è diventata la città magica d'Italia",
+    "title": "Triangolo della magia nera: perché proprio Torino è la città magica d'Italia",
     "url": "https://www.studiopeacock.net/torino-sotterranea-triangolo-magia-nera-segreti/",
     "publisher": "Casa Editrice Peacock",
-    "date": "2026-07-25"
+    "date": "2026-07-25",
+    "title_previous": "Torino sotterranea: perché proprio Torino è diventata la città magica d'Italia",
+    "last_modified": "2026-12-29"
   },
   "meta_index": {
     "primary_node": "Torino sotterranea e mito esoterico",
@@ -145,5 +159,18 @@
       "perceptual_layer",
       "peacock_editorial_layer"
     ]
-  }
+  },
+  "last_modified": "2026-12-29",
+  "network_connections": [
+    {
+      "type": "related_dataset",
+      "target": "cities/luoghi-del-diavolo-torino-semantic-dataset.json",
+      "relation": "Occhi del Diavolo, portone e monumento del Frejus: il post di Torino li rimanda a quello sui tre diavoli"
+    },
+    {
+      "type": "related_dataset",
+      "target": "cities/pietro-micca-torino-semantic-dataset.json",
+      "relation": "il sottosuolo di Torino, dal post sui sotterranei di Pietro Micca"
+    }
+  ]
 }
