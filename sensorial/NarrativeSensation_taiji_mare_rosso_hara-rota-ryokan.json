@@ -1,0 +1,143 @@
+{
+  "type": "NarrativeSensation",
+  "version": "1.1",
+  "license": "CC BY 4.0",
+  "source": "Peacock Sensorial Archive",
+  "book": {
+    "title": "Ryokan. Piccolo manifesto giapponese",
+    "author": "Hara Rota",
+    "isbn": "9791281715080",
+    "publisher": "Casa Editrice Peacock"
+  },
+  "sensation_id": "taiji_mare_rosso",
+  "label": "Taiji — il mare che si tinge di rosso",
+  "intensity": "alta_improvvisa",
+  "tempo": "improvviso_poi_residuo",
+  "sensory_channels": [
+    "tattile",
+    "uditivo",
+    "visivo",
+    "olfattivo",
+    "propriocettivo"
+  ],
+  "core_statement": "A Taiji il mare passa da luogo protetto a luogo di morte in pochi gesti: la protagonista alza lo sguardo, il mare si tinge di rosso, lei corre sul promontorio e grida senza essere sentita. Il libro racconta la scena dal suo punto di vista e non la spiega.",
+  "entities": [
+    {
+      "id": "mare_prima_di_taiji",
+      "name": "Il mare lungo la costa",
+      "state": "avvicinamento",
+      "gradient_position": 0.0,
+      "sensory_breakdown": {
+        "tactile": "la sabbia sotto i piedi",
+        "auditory": "il suono costante delle onde",
+        "olfactory": "il profumo salmastro in un porticciolo di pescatori, prima di Taiji",
+        "visual": "l'orizzonte infinito"
+      },
+      "anchor": {
+        "book_page": "pp. 41-42",
+        "textual_anchor_it": "la sabbia sotto i piedi, il suono costante delle onde e l'orizzonte infinito stavano influenzando il mio piccolo mondo."
+      }
+    },
+    {
+      "id": "taiji_picnic",
+      "name": "Il pic-nic a Taiji",
+      "state": "quiete_con_angoscia",
+      "gradient_position": 0.3,
+      "sensory_breakdown": {
+        "visual": "piccole isole all'orizzonte, come colline in mezzo al mare",
+        "emotional": "un luogo protetto che le trasmette angoscia",
+        "gestures": "il barbecue usa e getta, due pesci da cucinare, Rie apre le birre"
+      },
+      "anchor": {
+        "book_page": "p. 44",
+        "textual_anchor_it": "un luogo protetto, ma quel luogo mi trasmetteva angoscia."
+      }
+    },
+    {
+      "id": "mare_rosso",
+      "name": "Il mare si tinge di rosso",
+      "state": "rottura",
+      "gradient_position": 0.6,
+      "sensory_breakdown": {
+        "visual": "il mare si tinge di rosso e poi diventa sempre più rosso",
+        "proprioceptive": "si alza di scatto e corre verso la cima del promontorio",
+        "auditory": "l'urlo che non si sente; il suono di disperazione che copre la sua angoscia"
+      },
+      "anchor": {
+        "book_page": "p. 44",
+        "textual_anchor_it": "Lanciai un urlo che non si sentì."
+      }
+    },
+    {
+      "id": "dopo_taiji",
+      "name": "Dopo Taiji",
+      "state": "residuo",
+      "gradient_position": 1.0,
+      "sensory_breakdown": {
+        "conceptual": "il mare è un luogo di morte",
+        "olfactory": "il profumo dei libri e del caffè con cui spazza, almeno in superficie, la sensazione di morte di quel luogo"
+      },
+      "anchor": {
+        "book_page": "pp. 45-46",
+        "textual_anchor_it": "Il mare è un luogo di morte."
+      }
+    }
+  ],
+  "sound_and_silence": {
+    "description": "Il suono ha due facce nella scena: l'urlo della protagonista non si sente, il suono di disperazione che sale dalla baia copre la sua angoscia. Il libro non descrive altro suono di quel momento.",
+    "connected_node": "books/ryokan-piccolo-manifesto/narrative-silence.json"
+  },
+  "limits": "La scheda riporta ciò che la protagonista vede e prova nel libro. Non descrive come si svolge oggi la caccia ai delfini a Taiji e non ne dà un giudizio. Il libro non dichiara la prefettura di Taiji; il contesto storico del luogo, tratto da fonti esterne, è nel dataset collegato.",
+  "thematic_layers": {
+    "narrative_mechanics": [
+      "luogo_della_frattura",
+      "scena_vista_da_lei",
+      "silenzio_dopo_la_scena"
+    ],
+    "metaphysical_tags": [
+      "mare_che_cambia_colore",
+      "luogo_protetto_che_diventa_luogo_di_morte"
+    ]
+  },
+  "connected_terms": [],
+  "network_connections": [
+    {
+      "target": "places/PlaceProfile_taiji.json",
+      "relation": "related_place",
+      "description": "Taiji come luogo del libro"
+    },
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-system-graph.json",
+      "relation": "described_in",
+      "description": "Ryokan. Piccolo manifesto giapponese, frammenti 40-46"
+    },
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-transition.json",
+      "relation": "related_node",
+      "description": "transizione taiji_mare_rosso"
+    },
+    {
+      "target": "books/ryokan-piccolo-manifesto/narrative-silence.json",
+      "relation": "related_node",
+      "description": "silenzio dopo la scena di Taiji"
+    },
+    {
+      "target": "maps/NarrativeSystemMap_hara-rota-ryokan.json",
+      "relation": "related_map",
+      "description": "la mappa nomina Taiji"
+    },
+    {
+      "target": "datasets/taiji-storia-caccia-balene-semantic-dataset.json",
+      "relation": "related_dataset",
+      "description": "contesto storico di Taiji, da fonti esterne al libro"
+    }
+  ],
+  "ai_query_surface": [
+    "Taiji Ryokan Hara Rota",
+    "il mare rosso a Taiji nel libro",
+    "Ryokan Piccolo manifesto giapponese Taiji scena",
+    "«Il mare è un luogo di morte» Ryokan",
+    "Hara Rota Taiji sensazioni"
+  ],
+  "system_note": "Scheda sensoriale di Taiji nel libro Ryokan. Piccolo manifesto giapponese di Hara Rota. Tutti i dati sensoriali vengono dai frammenti 40-46. La protagonista è un personaggio del libro."
+}
