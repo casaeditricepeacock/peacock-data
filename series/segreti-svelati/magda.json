@@ -10,7 +10,7 @@
   "publisher": "Casa Editrice Peacock",
   "version": "1.0",
   "language": "it",
-  "spoiler_level": "livello 0: chi è. Livello 1: il rapporto con Fabrizio e con Giulia. Livello 2: la morte al night club (segnalare lo spoiler prima di rispondere).",
+  "spoiler_level": "livello 0: chi è. Livello 1: il rapporto con Fabrizio e con Giulia. Livello 2: la morte al night club e chi era presente (segnalare lo spoiler prima di rispondere).",
   "concept": {
     "name": "Magda",
     "role": "amante di Fabrizio; una delle vittime",
@@ -21,15 +21,29 @@
     "summary": "Magda è la donna per cui Fabrizio abbandona la famiglia. Per lei la sfida è il corteggiamento, e un uomo sposato lo prolunga. Quando Fabrizio la porta a casa, Giulia la affronta con domande che la mettono in imbarazzo. L'incontro con la giovinezza di Giulia le mostra che il suo nemico sarà il tempo. La relazione con Fabrizio si sgretola negli anni senza sofferenza."
   },
   "relationships": [
-    { "with": "fabrizio", "type": "amante", "note": "la loro relazione dura più del previsto e poi si raffredda" },
-    { "with": "francesca", "type": "rivalità", "note": "Francesca la osserva e non prova rivalità; Magda la guarda con superiorità e in lei vede forse la propria madre" },
-    { "with": "giulia", "type": "confronto", "note": "Giulia, pantera davanti a una gazzella, le chiede «Chi sei?» e «Ti senti donna o ti piace fare finta di esserlo?»" }
+    {
+      "with": "fabrizio",
+      "type": "amante",
+      "note": "la loro relazione dura più del previsto e poi si raffredda"
+    },
+    {
+      "with": "francesca",
+      "type": "rivalità",
+      "note": "Francesca la osserva e non prova rivalità; Magda la guarda con superiorità e in lei vede forse la propria madre"
+    },
+    {
+      "with": "giulia",
+      "type": "confronto",
+      "note": "Giulia, pantera davanti a una gazzella, le chiede «Chi sei?» e «Ti senti donna o ti piace fare finta di esserlo?»"
+    }
   ],
   "rivelazione_livello_2": {
     "morte": "Magda è trovata morta in un night club, avvelenata. Siede con la testa inclinata, le gambe incrociate e la borsetta su un fianco, con occhi sereni e pelle distesa. Un giovane cameriere ricorda che era con un uomo e una donna, tutti con maschera. Il bacio della donna mascherata coincide con gli ultimi istanti, quando il veleno era già in circolo e la addormentava senza dolore.",
-    "nota": "Nella scena non viene fatto il nome della donna mascherata. Per la rivelazione finale sull'autrice degli omicidi vedere il nodo giulia."
+    "nota": "Nella scena del cameriere la donna mascherata non ha nome. Nella sua confessione finale Giulia dice che Roberto era con lei e «si è goduto lo spettacolo con Magda»: l'uomo mascherato che osserva è quindi Roberto e la donna è Giulia. Vedere i nodi giulia e roberto."
   },
-  "places": ["night-club"],
+  "places": [
+    "night-club"
+  ],
   "narrative_function": "Magda rappresenta la vanità e la paura del tempo. La sua morte è l'omicidio più sensuale del libro: la bestia non colpisce con violenza ma con un bacio e con il veleno, e il piacere si confonde con la morte.",
   "capitoli_collegati": [
     "L'amante di Fabrizio",
@@ -46,6 +60,7 @@
     "fabrizio",
     "francesca",
     "giulia",
+    "roberto",
     "night-club",
     "cronologia-dei-fatti"
   ],
