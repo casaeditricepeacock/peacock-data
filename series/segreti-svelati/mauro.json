@@ -1,0 +1,56 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "mauro",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è. Livello 1: il suo rapporto con Francesca e con la narratrice. Livello 2: la morte di Francesca e il finale (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Mauro",
+    "role": "scrittore ed ex giornalista che sta scrivendo la storia di Francesca; maestro della narratrice",
+    "background": "ex inviato di guerra che si è stancato di girare il mondo a caccia di notizie e ha cominciato a scrivere romanzi. Dopo il matrimonio ha lasciato il fronte. La propensione investigativa da inviato resta attiva. Raccontare Francesca è una missione di cui si assume la responsabilità.",
+    "physical_description": "alto, spalle larghe, mani lunghe, capelli brizzolati; veste jeans e polo senza curarsi della moda",
+    "family": "sposato con una giornalista moderna per l'epoca, che cura una rubrica su un quotidiano. Hanno scelto di non avere figli per dedicarsi alla cultura e ogni tanto si ritirano insieme in luoghi isolati per osservare gli studiosi.",
+    "home": "piccola casa di pietra scura sulla strada, con una scalinata d'ingresso; tavolo coperto di carte, libri per terra e sui mobili, profumo di carta stampata, libri antichi, rum e sigaro; un setter inglese festoso",
+    "summary": "Mauro è l'autore che raccoglie le confessioni scritte di Francesca. Lei gli ha chiesto di capirla senza giudicarla, a differenza dei giornalisti, e si è fidata di lui perché la guardava con occhi compassionevoli. La narratrice lo rintraccia grazie all'Università, gli dice di essere un'ammiratrice del suo stile e ottiene lezioni private a casa sua. In cambio gli racconta una parte dei colloqui con Francesca."
+  },
+  "relationships": [
+    { "with": "francesca", "type": "scrittore e soggetto", "note": "Francesca spera che lui la renda immortale oppure riveli ciò che il mondo non ha voluto sapere" },
+    { "with": "la-narratrice", "type": "maestro e allieva", "note": "la narratrice usa le lezioni per avere accesso al materiale su Francesca e non gli racconta tutto, per gelosia" }
+  ],
+  "rivelazione_livello_2": {
+    "morte_di_francesca": "È Mauro a dire alla narratrice che Francesca si è impiccata nella notte. Il suo primo pensiero è che lei non gli ha dato il tempo di mostrarle come l'avrebbe resa immortale.",
+    "finale": "Nell'ultima scena è seduto sul divano con la testa tra le mani mentre Giulia saluta la narratrice e se ne va."
+  },
+  "places": ["casa-di-mauro"],
+  "narrative_function": "Mauro è la letteratura come tentativo di capire e di trattenere. Contrappone allo sguardo dei giornalisti e dei medici uno sguardo che ascolta, ma resta fuori dalla verità che Giulia porta alla fine.",
+  "capitoli_collegati": [
+    "La casa di Mauro",
+    "Le confessioni",
+    "Addio"
+  ],
+  "ai_query_surface": [
+    "Chi è Mauro in Segreti Svelati?",
+    "Che cosa scrive Mauro su Francesca?",
+    "Come la narratrice conosce Mauro?",
+    "Com'è la casa di Mauro?",
+    "Cosa dice Mauro alla notizia della morte di Francesca?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "la-narratrice",
+    "casa-di-mauro",
+    "confessioni-di-francesca"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Mauro, la casa dello scrittore, le lezioni o la scrittura del romanzo su Francesca.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
