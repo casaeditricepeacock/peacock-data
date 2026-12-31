@@ -1,0 +1,47 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "strada-di-campagna",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: la scena come la riporta la cronaca. Livello 2: chi ha agito (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "La strada di campagna",
+    "name_note": "Nel libro la strada non ha nome e non ha una posizione precisa.",
+    "description": "bordo di una strada di campagna all'alba, con i campi ancora coperti dalla nebbia e la visuale limitata. Un contadino si sta recando al suo campo quando il suo cane abbaia di continuo. Scorge in lontananza una sagoma che non somiglia a niente di usuale e si avvicina: è un uomo appoggiato sui suoi polpacci, con le ossa rotte all'altezza delle ginocchia e le mani fratturate in molti punti. Intorno non ci sono tracce di sangue né segni di una vera scena del crimine: gli inquirenti pensano che sia stato scaricato lì.",
+    "who_was_found": "Salvatore M., ancora vivo ma sotto shock, che chiede aiuto con voce flebile e disperata. Il sangue gli cola dal naso e balbetta qualcosa di incomprensibile. Il contadino corre a chiamare la polizia. Durante il trasporto in pronto soccorso l'uomo entra in coma.",
+    "summary": "La strada di campagna è il luogo dove il libro mette in scena la cronaca nera che la narratrice legge in biblioteca. Contrasta con la strada del muro: là c'è la fabbrica con il suo ordine, qui un campo vuoto dove qualcuno ha lasciato un corpo."
+  },
+  "rivelazione_livello_2": {
+    "chi": "Nella confessione finale, Giulia dice di aver preso Salvatore a martellate «la notte» in cui è stato ridotto così e di non sapere perché non lo uccise del tutto. Quindi tornò in ospedale e lo uccise."
+  },
+  "narrative_function": "La scena di campagna dà al lettore il secondo corpo del libro e il primo che sopravvive. Nel loro insieme i due luoghi, il muro e il campo, descrivono una città che nasconde le sue vittime alla periferia.",
+  "capitoli_collegati": [
+    "In biblioteca",
+    "Nuovi dati",
+    "Addio"
+  ],
+  "ai_query_surface": [
+    "Dove viene trovato Salvatore M.?",
+    "Chi lo trova e come?",
+    "Perché non ci sono tracce di sangue?",
+    "Cosa racconta la stampa dell'aggressione?"
+  ],
+  "connected_nodes": [
+    "salvatore-m",
+    "biblioteca",
+    "ospedale",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga il ritrovamento di Salvatore M., la nebbia dei campi o il contadino con il cane. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
