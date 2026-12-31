@@ -20,12 +20,30 @@
     "summary": "Fabrizio è l'uomo che Francesca ama a 19 anni e sposa poco prima dei 21. Per un periodo il loro amore sembra indivisibile. Poi lui comincia a tradirla: Francesca ne ha la certezza e prova a darsi la colpa. Si cerca nuove emozioni e il rapporto con la moglie si logora. Dopo la separazione porta a casa Magda, la sua amante, davanti a Giulia."
   },
   "relationships": [
-    { "with": "francesca", "type": "marito, poi ex marito", "note": "amore giovanile, tradimenti, separazione; lei non prova più attrazione fisica ma resta il padre di Giulia" },
-    { "with": "giulia", "type": "padre", "note": "Giulia lo guarda in modo ironico e gli parla con dolcezza finta quando lui porta Magda a casa" },
-    { "with": "magda", "type": "amante", "note": "la loro relazione si sgretola negli anni senza sofferenza di nessuno dei due" },
-    { "with": "salvatore-m", "type": "padre", "note": "Fabrizio somiglia sempre di più a lui; quando Francesca gli racconta cosa il suocero le ha fatto da giovane, lui ride, la insulta e la spintona" }
+    {
+      "with": "francesca",
+      "type": "marito, poi ex marito",
+      "note": "amore giovanile, tradimenti, separazione; lei non prova più attrazione fisica ma resta il padre di Giulia"
+    },
+    {
+      "with": "giulia",
+      "type": "padre",
+      "note": "Giulia lo guarda in modo ironico e gli parla con dolcezza finta quando lui porta Magda a casa"
+    },
+    {
+      "with": "magda",
+      "type": "amante",
+      "note": "la loro relazione si sgretola negli anni senza sofferenza di nessuno dei due"
+    },
+    {
+      "with": "salvatore-m",
+      "type": "padre",
+      "note": "Fabrizio somiglia sempre di più a lui; quando Francesca gli racconta cosa il suocero le ha fatto da giovane, lui ride, la insulta e la spintona"
+    }
   ],
-  "places": ["officina", "quartiere-popolare"],
+  "places": [
+    "quartiere-popolare"
+  ],
   "narrative_function": "Fabrizio incarna la normalità maschile che il libro mette sotto accusa: non è un mostro, è un uomo che tradisce, minimizza e non ascolta. La sua incredulità davanti alla rivelazione di Francesca chiude l'ultima possibilità di dirsi la verità nella famiglia.",
   "capitoli_collegati": [
     "Notizia del fidanzamento",
@@ -45,7 +63,6 @@
     "giulia",
     "magda",
     "salvatore-m",
-    "officina",
     "quartiere-popolare"
   ],
   "glossario_peacock": [],
