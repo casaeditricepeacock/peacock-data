@@ -31,13 +31,37 @@
     "usa il racconto della propria utilità (volontariato, lezioni) per ottenere accesso"
   ],
   "relationships": [
-    { "with": "francesca", "type": "ossessione e ascolto", "note": "siede accanto a lei, la guarda, ascolta le sue confidenze" },
-    { "with": "giulia", "type": "attrazione e addio", "note": "alla fine Giulia le dice che non era nella sua storia, ma in quella della madre" },
-    { "with": "mauro", "type": "maestro e complice", "note": "lui le dà lezioni private; lei gli porta parte dei colloqui con Francesca" },
-    { "with": "padre", "type": "famiglia", "note": "con la sua influenza ottiene i permessi per le visite" },
-    { "with": "madre", "type": "famiglia", "note": "la madre incarna il mondo di apparenze dal quale la narratrice cerca di evadere" }
+    {
+      "with": "francesca",
+      "type": "ossessione e ascolto",
+      "note": "siede accanto a lei, la guarda, ascolta le sue confidenze"
+    },
+    {
+      "with": "giulia",
+      "type": "attrazione e addio",
+      "note": "alla fine Giulia le dice che non era nella sua storia, ma in quella della madre"
+    },
+    {
+      "with": "mauro",
+      "type": "maestro e complice",
+      "note": "lui le dà lezioni private; lei gli porta parte dei colloqui con Francesca"
+    },
+    {
+      "with": "famiglia-della-narratrice",
+      "type": "famiglia",
+      "note": "con la sua influenza ottiene i permessi per le visite"
+    },
+    {
+      "with": "famiglia-della-narratrice",
+      "type": "famiglia",
+      "note": "la madre incarna il mondo di apparenze dal quale la narratrice cerca di evadere"
+    }
   ],
-  "places": ["casa-di-cura", "biblioteca", "casa-di-mauro", "casa-borghese"],
+  "places": [
+    "casa-di-cura",
+    "biblioteca",
+    "casa-di-mauro"
+  ],
   "finale_livello_2": "Quando Giulia le rivela la verità, la narratrice capisce che la soluzione era sotto gli occhi di tutti: «come avevo fatto a non capire niente?». Giulia la bacia e va via in moto. La narratrice si butta in ginocchio guardando il cielo di Milano, limpido e azzurro, e lancia un grido liberatorio.",
   "narrative_function": "La narratrice è il filtro del lettore: vede ciò che il suo ambiente le ha insegnato a vedere. Il suo errore di giudizio e il suo desiderio di verità portano la storia di Francesca fuori dalla casa di cura e dentro la città.",
   "capitoli_collegati": [
@@ -62,7 +86,7 @@
     "casa-di-cura",
     "biblioteca",
     "casa-di-mauro",
-    "casa-borghese"
+    "famiglia-della-narratrice"
   ],
   "glossario_peacock": [],
   "system_note": {
