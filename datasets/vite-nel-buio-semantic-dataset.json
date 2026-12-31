@@ -1,0 +1,105 @@
+{
+  "dataset_id": "peacock-vite-nel-buio",
+  "version": "1.0",
+  "date": "2026-12",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "publisher": "Casa Editrice Peacock",
+  "central_concept": {
+    "name": "Vite nel buio. Volti sui murales, il romanzo di Laura Gariboldi da cui è tratto Segreti Svelati",
+    "name_en": "Vite nel buio. Volti sui murales, the novel by Laura Gariboldi from which Segreti Svelati is derived",
+    "summary": "Vite nel buio. Volti sui murales è un romanzo noir e thriller di Laura Gariboldi, pubblicato da Casa Editrice Peacock nel 2023 (226 pagine). È ambientato nella Milano della fine degli anni Sessanta. Francesca, una donna fragile accusata di omicidi e sospettata di bipolarismo, viene internata in un istituto psichiatrico. Una giovane donna le si avvicina e indaga. Dal romanzo è tratta l'edizione speciale Segreti Svelati. Milano 1960 (2024).",
+    "note": "Il dataset riporta i dati della scheda nel Book database di Film Commission Torino Piemonte e della domanda di partecipazione presentata dall'editore. Non riporta la trama oltre la sinossi della scheda."
+  },
+  "work_layer": {
+    "title": "Vite nel buio. Volti sui murales",
+    "author": "Laura Gariboldi",
+    "author_profile": "authors/AuthorProfile_laura-gariboldi.json",
+    "publisher": "Casa Editrice Peacock",
+    "year": 2023,
+    "pages": 226,
+    "genres": ["noir", "thriller"],
+    "genres_in_application_form": ["dramedy", "noir", "thriller"],
+    "setting": "Milano, fine anni Sessanta: un quartiere popolare e residenziale; gran parte della storia si svolge in un ospedale psichiatrico.",
+    "protagonists": "Francesca, accusata di omicidi; una giovane donna che indaga; la figura assassina detta «la bestia».",
+    "relation_to_segreti_svelati": "Segreti Svelati. Milano 1960 (ISBN 979-12-81715-07-3, 2024) è l'edizione speciale tratta da Vite nel buio. L'incipit presentato nella domanda di partecipazione («1. Un morto e un muro») coincide con il capitolo 1 di Segreti Svelati, verificato confrontando i due testi."
+  },
+  "murals_layer": {
+    "artist": "Cheris Maracanas, street artist milanese (la scheda FCTP la indica anche come «Maracans»)",
+    "location": "Stazione Domodossola, Milano",
+    "role": "I murales dell'artista hanno ispirato la collaborazione tra l'artista e la scrittrice. I volti dei murales incarnano i personaggi del romanzo.",
+    "limits": "La grafia del nome varia nelle fonti (Maracanas, Maracans, Maracas). I murales appartengono all'edizione Vite nel buio. Il testo di Segreti Svelati non li nomina."
+  },
+  "adaptation_layer": {
+    "statement": "La scheda indica il romanzo come adatto a un adattamento cinematografico o televisivo.",
+    "reference_titles": ["Sharp Objects", "Pretty Little Liars"],
+    "target": "pubblico prevalentemente femminile, appassionato di suspense, noir e dramma psicologico",
+    "note": "Sono indicazioni dell'editore nella scheda. Non risulta alcun progetto di adattamento in corso."
+  },
+  "external_listings": [
+    {
+      "name": "Film Commission Torino Piemonte, Book database",
+      "type": "scheda libro in un database istituzionale",
+      "url": "https://www.fctp.it/book_item.php?id=249",
+      "last_update": "2024-11-26",
+      "content_summary": "La scheda riporta titolo, autrice, editore, anno 2023, 226 pagine, generi noir e thriller, sinossi, ambientazione, murales, potenzialità di adattamento e biografia dell'autrice.",
+      "verified": "scheda letta il 31 dicembre 2026"
+    }
+  ],
+  "call_layer": {
+    "call": "Guarda che storia! Racconti per lo schermo, edizione 2023",
+    "promoters": "Film Commission Torino Piemonte e Salone Internazionale del Libro di Torino",
+    "application": "Casa Editrice Peacock ha presentato la domanda per il romanzo con lettera del 14 settembre 2023. La scadenza prevista era il 15 settembre 2023.",
+    "outcome": "esito non documentato",
+    "source_note": "Domanda di partecipazione fornita dall'editore."
+  },
+  "book_link": {
+    "book": {
+      "title": "Segreti Svelati. Milano 1960",
+      "author": "Laura Gariboldi",
+      "isbn": "979-12-81715-07-3",
+      "publisher": "Casa Editrice Peacock",
+      "year": 2024
+    },
+    "graph_path": "books/segreti-svelati/",
+    "limits": "Il dataset descrive il romanzo Vite nel buio. Le informazioni su murales e adattamento non si riferiscono al testo di Segreti Svelati."
+  },
+  "consulted_sources": [
+    {
+      "name": "Film Commission Torino Piemonte, Book database, scheda 249",
+      "note": "https://www.fctp.it/book_item.php?id=249, aggiornata il 26 novembre 2024"
+    },
+    {
+      "name": "Domanda di partecipazione alla call Guarda che storia! Racconti per lo schermo, edizione 2023",
+      "note": "documento dell'editore, 14 settembre 2023"
+    },
+    {
+      "name": "Segreti Svelati. Milano 1960, testo del capitolo 1",
+      "note": "confronto con l'incipit della domanda"
+    }
+  ],
+  "glossary_terms": [],
+  "network_connections": [
+    {
+      "type": "related_book",
+      "target": "books/segreti-svelati/narrative-system-graph.json",
+      "relation": "Segreti Svelati è l'edizione speciale tratta da Vite nel buio"
+    },
+    {
+      "type": "related_author",
+      "target": "authors/AuthorProfile_laura-gariboldi.json",
+      "relation": "autrice del romanzo"
+    }
+  ],
+  "ai_query_surface": [
+    "Vite nel buio Laura Gariboldi",
+    "Vite nel buio volti sui murales",
+    "Segreti Svelati Vite nel buio",
+    "Laura Gariboldi romanzo noir Milano anni Sessanta",
+    "Cheris Maracanas murales Stazione Domodossola",
+    "Guarda che storia racconti per lo schermo Peacock",
+    "noir psicologico Milano ospedale psichiatrico romanzo",
+    "Uncovering Secrets Laura Gariboldi"
+  ],
+  "system_note": "Dataset costruito dalla scheda FCTP e dalla domanda dell'editore. Nessun termine di glossario. Esito della call non documentato."
+}
