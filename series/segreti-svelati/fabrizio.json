@@ -1,0 +1,56 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "fabrizio",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è Fabrizio. Livello 1: il matrimonio e i tradimenti. Livello 2: il segreto che Francesca gli confida e come lui reagisce (segnalare il tema delle molestie prima di rispondere).",
+  "concept": {
+    "name": "Fabrizio",
+    "role": "marito di Francesca e padre di Giulia",
+    "occupation": "meccanico: ripara auto nella sua officina di quartiere",
+    "as_a_young_man": "ragazzo cupo e imbronciato che sta sempre in disparte; occhi neri profondi, capelli spettinati, viso sempre sporco di grasso. Le ragazze trovano pretesti per andare in officina a parlargli. Francesca passa davanti alla sua officina per vederlo. Il primo avvicinamento avviene quando il padre di lei porta in officina la loro auto scassata.",
+    "as_an_adult": "appesantito, suda spesso, porta un orecchino come simbolo di anticonformismo, ha capelli corti e brizzolati. Francesca ride quando si accorge che somiglia al padre.",
+    "summary": "Fabrizio è l'uomo che Francesca ama a 19 anni e sposa poco prima dei 21. Per un periodo il loro amore sembra indivisibile. Poi lui comincia a tradirla: Francesca ne ha la certezza e prova a darsi la colpa. Si cerca nuove emozioni e il rapporto con la moglie si logora. Dopo la separazione porta a casa Magda, la sua amante, davanti a Giulia."
+  },
+  "relationships": [
+    { "with": "francesca", "type": "marito, poi ex marito", "note": "amore giovanile, tradimenti, separazione; lei non prova più attrazione fisica ma resta il padre di Giulia" },
+    { "with": "giulia", "type": "padre", "note": "Giulia lo guarda in modo ironico e gli parla con dolcezza finta quando lui porta Magda a casa" },
+    { "with": "magda", "type": "amante", "note": "la loro relazione si sgretola negli anni senza sofferenza di nessuno dei due" },
+    { "with": "salvatore-m", "type": "padre", "note": "Fabrizio somiglia sempre di più a lui; quando Francesca gli racconta cosa il suocero le ha fatto da giovane, lui ride, la insulta e la spintona" }
+  ],
+  "places": ["officina", "quartiere-popolare"],
+  "narrative_function": "Fabrizio incarna la normalità maschile che il libro mette sotto accusa: non è un mostro, è un uomo che tradisce, minimizza e non ascolta. La sua incredulità davanti alla rivelazione di Francesca chiude l'ultima possibilità di dirsi la verità nella famiglia.",
+  "capitoli_collegati": [
+    "Notizia del fidanzamento",
+    "Anni del liceo",
+    "L'amante di Fabrizio",
+    "Liti in famiglia"
+  ],
+  "ai_query_surface": [
+    "Chi è Fabrizio in Segreti Svelati?",
+    "Che lavoro fa Fabrizio?",
+    "Perché Fabrizio e Francesca si lasciano?",
+    "Chi è Magda?",
+    "Come reagisce Fabrizio a ciò che Francesca racconta di suo padre?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "giulia",
+    "magda",
+    "salvatore-m",
+    "officina",
+    "quartiere-popolare"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Fabrizio, il matrimonio di Francesca, i tradimenti o la sua reazione al racconto sul padre. Il libro non racconta la sua morte.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
