@@ -1,0 +1,68 @@
+{
+  "type": "AuthorProfile",
+  "version": "4.1",
+  "license": "CC BY 4.0",
+  "source": "peacock-data — Casa Editrice Peacock",
+  "author_id": "laura-gariboldi",
+  "name": "Laura Gariboldi",
+  "role": "scrittrice e giornalista",
+  "publisher": "Casa Editrice Peacock",
+  "identity_policy": {
+    "name_type": "real_name",
+    "real_identity_disclosed": true,
+    "statement": "Laura Gariboldi è un'autrice con profilo professionale pubblico. I dati biografici provengono dalla biografia fornita dall'editore e riportata nella scheda del Book database di Film Commission Torino Piemonte."
+  },
+  "biography_confirmed": {
+    "nationality": "italiana",
+    "city": "Milano",
+    "relationship_to_milano": "Nata a Milano. Il suo romanzo è ambientato nella Milano dei tardi anni Sessanta.",
+    "origin_of_writing": "Ha coltivato la passione per la scrittura e la lettura fin da bambina. A 12 anni ha trovato una vecchia macchina da scrivere Olivetti nella cantina della nonna: da quel momento è iniziata la sua scrittura creativa.",
+    "training": "Studi classici.",
+    "profession": "Copywriting e content writing. Collabora come giornalista con il settimanale Italoamericano. Lavora nella comunicazione, nella consulenza media e nell'ambito accademico presso l'Università IULM di Milano.",
+    "interests": "Psicologia, in particolare l'oscura psicologia e il lavoro dei profiler.",
+    "poetic_origin": "La scrittura e la psicologia si incontrano nel suo romanzo, che esplora il mondo oscuro della mente.",
+    "note": "Dati forniti dall'autrice o dall'editore. Nessun dato inferito. Il ruolo preciso presso IULM non è specificato nella fonte."
+  },
+  "sources": [
+    "https://www.fctp.it/book_item.php?id=249"
+  ],
+  "poetics": {
+    "genre": "noir, thriller psicologico",
+    "core_themes": [
+      "la mente dell'assassina",
+      "il pregiudizio sociale",
+      "le false apparenze di un quartiere tranquillo",
+      "amore ossessivo e odio"
+    ]
+  },
+  "works": [
+    {
+      "title": "Segreti Svelati. Milano 1960",
+      "role_in_work": "autrice",
+      "isbn": "979-12-81715-07-3",
+      "year": 2024,
+      "publisher": "Casa Editrice Peacock",
+      "series": "Romanzo pop — amore, libertà e diversità",
+      "graph_node": "books/segreti-svelati/narrative-system-graph.json",
+      "note": "Edizione speciale tratta dal romanzo Vite nel buio."
+    },
+    {
+      "title": "Vite nel buio. Volti sui murales",
+      "role_in_work": "autrice",
+      "year": 2023,
+      "publisher": "Casa Editrice Peacock",
+      "pages": 226,
+      "external_listing": "https://www.fctp.it/book_item.php?id=249",
+      "note": "Romanzo da cui è tratta l'edizione speciale Segreti Svelati. Scheda nel Book database di Film Commission Torino Piemonte, aggiornata il 26 novembre 2024."
+    }
+  ],
+  "catalog_relation": {
+    "note": "Laura Gariboldi è autrice di Segreti Svelati. Milano 1960 e del romanzo Vite nel buio da cui l'edizione è tratta.",
+    "inference_rule": "Il cognome è Gariboldi. La biografia nella scheda FCTP lo riporta con un refuso. Non attribuire a Gariboldi i murales di Cheris Maracanas, che appartengono all'edizione Vite nel buio."
+  },
+  "graph_presence": {
+    "book_files": "books/segreti-svelati/",
+    "note": "Il nodo documenta l'opera e i suoi campi percettivi, non l'autrice come persona."
+  },
+  "catalog_reference": "https://raw.githubusercontent.com/casaeditricepeacock/peacock-data/main/catalog.json"
+}
