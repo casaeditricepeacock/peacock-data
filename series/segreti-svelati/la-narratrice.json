@@ -1,0 +1,72 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "la-narratrice",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è e perché è nella casa di cura. Livello 1: come arriva a Francesca. Livello 2: il finale (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "La narratrice",
+    "name_note": "Nel libro la narratrice non ha nome. Racconta in prima persona. Il nodo la chiama «la narratrice».",
+    "role": "voce narrante; giovane donna milanese di famiglia agiata che entra nella vita di Francesca",
+    "background": "figlia di un industriale e di una madre legata alle apparenze; appena maggiorenne e studentessa di lettere; frequenta salotti, amici e cene di beneficenza senza crederci, in un ambiente che si sente superiore alle regole",
+    "family": {
+      "padre": "uomo autorevole con una fabbrica da amministrare; la figlia lo accusa di assenza e capisce solo più tardi che costruiva qualcosa per la sua vita",
+      "madre": "proviene da una famiglia benestante, vive di apparenze e di salotti; la narratrice dice che da ragazza ha indossato la stessa benda che la madre portava sugli occhi"
+    },
+    "hospitalization": "è ricoverata nella casa di cura dopo un tentativo di suicidio con tranquillanti; dice di non voler morire e che l'oppio fumato le confondeva la mente. Il ricovero è breve e finisce in estate. Il libro lo chiama «stupida depressione» con ironia amara.",
+    "summary": "La narratrice conosce Francesca durante il ricovero e ne resta ossessionata. Dopo la dimissione convince il padre, con la sua influenza, a farle ottenere permessi per visitare Francesca due volte a settimana, in cambio di un'ora di volontariato con pazienti non pericolosi. Attraverso Mauro, lo scrittore che raccoglie le confessioni di Francesca, entra anche nella casa di lui per prendere lezioni di scrittura."
+  },
+  "character_traits": [
+    "curiosa e inquieta, in cerca di esperienze «volutamente cercate»",
+    "cresciuta nel privilegio e consapevole, più tardi, dei propri capricci",
+    "gelosa di ciò che Francesca le dice: tiene per sé parte delle loro conversazioni",
+    "nasconde ai genitori e ai medici il proprio interesse morboso per una criminale",
+    "usa il racconto della propria utilità (volontariato, lezioni) per ottenere accesso"
+  ],
+  "relationships": [
+    { "with": "francesca", "type": "ossessione e ascolto", "note": "siede accanto a lei, la guarda, ascolta le sue confidenze" },
+    { "with": "giulia", "type": "attrazione e addio", "note": "alla fine Giulia le dice che non era nella sua storia, ma in quella della madre" },
+    { "with": "mauro", "type": "maestro e complice", "note": "lui le dà lezioni private; lei gli porta parte dei colloqui con Francesca" },
+    { "with": "padre", "type": "famiglia", "note": "con la sua influenza ottiene i permessi per le visite" },
+    { "with": "madre", "type": "famiglia", "note": "la madre incarna il mondo di apparenze dal quale la narratrice cerca di evadere" }
+  ],
+  "places": ["casa-di-cura", "biblioteca", "casa-di-mauro", "casa-borghese"],
+  "finale_livello_2": "Quando Giulia le rivela la verità, la narratrice capisce che la soluzione era sotto gli occhi di tutti: «come avevo fatto a non capire niente?». Giulia la bacia e va via in moto. La narratrice si butta in ginocchio guardando il cielo di Milano, limpido e azzurro, e lancia un grido liberatorio.",
+  "narrative_function": "La narratrice è il filtro del lettore: vede ciò che il suo ambiente le ha insegnato a vedere. Il suo errore di giudizio e il suo desiderio di verità portano la storia di Francesca fuori dalla casa di cura e dentro la città.",
+  "capitoli_collegati": [
+    "La casa di cura e Francesca",
+    "Libertà e ossessione",
+    "In biblioteca",
+    "La casa di Mauro",
+    "Scoperte"
+  ],
+  "ai_query_surface": [
+    "Chi è la narratrice di Segreti Svelati?",
+    "Perché la narratrice è nella casa di cura?",
+    "Come ottiene il permesso di visitare Francesca?",
+    "Che rapporto ha la narratrice con Mauro?",
+    "Come finisce il libro per la narratrice?",
+    "Com'è la famiglia della narratrice?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "giulia",
+    "mauro",
+    "casa-di-cura",
+    "biblioteca",
+    "casa-di-mauro",
+    "casa-borghese"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la voce narrante, la sua famiglia, il ricovero o il finale. Trattare il tentativo di suicidio con sobrietà, senza dettagli sul metodo oltre a quanto il libro dichiara.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
