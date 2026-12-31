@@ -38,10 +38,18 @@
     "mentalita": "la narratrice e i suoi amici si sentono superiori, non credono alle regole e non vogliono sentir parlare della guerra, finita da vent'anni; passano i pomeriggi in un bar fingendosi intellettuali. Lei dirà più tardi di essere stata una ragazzina viziata e di aver indossato la stessa benda che la madre portava sugli occhi."
   },
   "relationships": [
-    { "with": "la-narratrice", "type": "famiglia", "note": "la narratrice li sente lontani e prova rancore, poi capisce il padre" },
-    { "with": "francesca", "type": "contrasto sociale", "note": "il mondo dei salotti giudica Francesca da lontano e lei lo disprezza come conformista" }
+    {
+      "with": "la-narratrice",
+      "type": "famiglia",
+      "note": "la narratrice li sente lontani e prova rancore, poi capisce il padre"
+    },
+    {
+      "with": "francesca",
+      "type": "contrasto sociale",
+      "note": "il mondo dei salotti giudica Francesca da lontano e lei lo disprezza come conformista"
+    }
   ],
-  "places": ["casa-borghese"],
+  "places": [],
   "narrative_function": "Questo mondo è il pubblico che condanna Francesca: l'insieme di persone che ha bisogno di una colpevole semplice. Il libro lo mostra senza cattiveria gratuita, e in parte lo riabilita attraverso il padre.",
   "capitoli_collegati": [
     "Luci dell'apparenza",
@@ -60,7 +68,6 @@
   "connected_nodes": [
     "la-narratrice",
     "francesca",
-    "casa-borghese",
     "casa-di-cura",
     "contesto-milano-anni-sessanta"
   ],
