@@ -1,0 +1,59 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "confessioni-di-francesca",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: l'oggetto. Livello 1: il contenuto delle pagine. Livello 2: ciò che le confessioni nascondono (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Le confessioni di Francesca",
+    "type": "oggetto narrativo: plico di fogli scritti a mano",
+    "description": "Francesca scrive pagine di getto, a mano, nella casa di cura. La scrittura è irregolare: dove tonda e leggibile, dove come «un elettrocardiogramma impazzito». Alcune pagine sono piene di disegni e scarabocchi. Il plico arriva a Mauro, che lo conserva sul tavolino di casa. Alla narratrice, dopo il suo consenso, Mauro lo mostra senza dire niente.",
+    "why_written": "Francesca le scrive perché le serve raccontare la verità e razionalizzare. Mauro le ha detto che l'avrebbe resa immortale. La narratrice vuole leggerle perché racchiudono le emozioni che Francesca non esprime nei colloqui.",
+    "what_is_inside": [
+      "la dichiarazione che «la bestia non sono io» e che la società cerca un capro espiatorio",
+      "la gioia che la figlia sia libera, senza la prigione che Francesca ha vissuto",
+      "una notte in cui le alette delle mosche di Giulia sembrano tappezzare il soffitto",
+      "la domanda «Mi chiedono come sia comparsa la bestia?» e il racconto del giorno in treno: faceva un caldo micidiale, chiede a una signora di cederle il posto e lei rifiuta con aria stizzita, Giulia le sussurra che la ruota gira per tutti; in Francesca cresce la rabbia, e racconta che la bestia è spuntata dal buio proprio da quella situazione",
+      "Anna, il taxista, Fabrizio, il suocero, Magda: le vite che la bestia ha incrociato"
+    ],
+    "warning_from_mauro": "Mauro raccomanda alla narratrice di guardare con occhio disincantato ciò che legge: «per te questa storia è importante, ma non è la tua storia. Noi siamo qui per raccontarla e non viverla».",
+    "summary": "Le confessioni sono la voce di Francesca fuori dai colloqui. Danno al libro il materiale per la sua parte centrale e fanno della narratrice una lettrice delle sue stesse domande."
+  },
+  "rivelazione_livello_2": {
+    "assenza": "Nelle confessioni Francesca non racconta in prima persona gli omicidi: ne parla come della bestia, una figura separata da lei. Nel finale la narratrice capisce che questo accadeva perché gli omicidi erano opera di Giulia e Francesca non voleva rivelarlo né che la figlia fosse arrestata al suo posto."
+  },
+  "narrative_function": "Le confessioni sono il documento che il lettore crede di avere davanti alla verità: pagine in prima persona, spontanee, scritte da chi non ha più niente da perdere. Il libro le mostra e ne mostra il limite.",
+  "capitoli_collegati": [
+    "Le confessioni",
+    "Anna",
+    "La bestia",
+    "Le paure di Francesca"
+  ],
+  "ai_query_surface": [
+    "Cosa sono le confessioni di Francesca?",
+    "Cosa scrive Francesca nelle sue pagine?",
+    "Come comparve la bestia?",
+    "Perché Francesca non parla degli omicidi in prima persona?",
+    "Chi legge le confessioni?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "mauro",
+    "la-narratrice",
+    "giulia",
+    "casa-di-mauro",
+    "ali-di-mosca"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga le pagine scritte da Francesca, la bestia, il treno o Mauro come custode delle confessioni. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
