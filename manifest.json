@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-29",
+    "generated": "2026-12-31",
     "generator": "build_manifest.py",
     "note": "Mappa dei percorsi reali del grafo. Fonte unica per il routing. Titoli e ISBN in catalog.json.",
     "topics_howto": "Ogni libro ha una voce in topics (chiave = slug della cartella in books/). Comincia da start_here, poi then; i 9 file narrativi sono in narrative_folder (elenco in books), gli altri file collegati (schede sensoriali, eventi, autori, luoghi, media, saggi) sono in files; also_mentioned_in elenca file che citano il titolo senza essere collegati."
@@ -1115,6 +1115,7 @@
       "authors/AuthorProfile_hara-rota.json",
       "authors/AuthorProfile_helene-blignaut.json",
       "authors/AuthorProfile_hiroko-yoshimoto.json",
+      "authors/AuthorProfile_laura-gariboldi.json",
       "authors/AuthorProfile_ligustro.json",
       "authors/AuthorProfile_marco-grosse.json",
       "authors/AuthorProfile_massimo-ruotolo.json",
@@ -2339,6 +2340,7 @@
       "then": "books/segreti-svelati/narrative-scene.json",
       "narrative_folder": "books/segreti-svelati/",
       "files": [
+        "authors/AuthorProfile_laura-gariboldi.json",
         "datasets/foreign-rights.json",
         "events/EventProfile_plpl-roma_2024.json"
       ]
