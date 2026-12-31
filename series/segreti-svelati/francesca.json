@@ -1,0 +1,70 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "francesca",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: personaggio e situazione. Livello 1: vita prima della casa di cura. Livello 2: la fine e il significato dell'ultima scelta (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Francesca",
+    "role": "co-protagonista; donna accusata di una serie di omicidi e rinchiusa in una casa di cura psichiatrica",
+    "physical_description": "occhi azzurri grandi, pelle bianca come la porcellana, capelli lunghi e arruffati, occhiaie che accentuano l'azzurro dell'iride",
+    "background": "cresce in un quartiere popolare di Milano; madre molto rigida che la vestiva a festa e la temeva perduta; adolescente, guarda Fabrizio, un ragazzo cupo e in disparte",
+    "timeline_personale": {
+      "19_anni": "si innamora di Fabrizio",
+      "quasi_21_anni": "lo sposa",
+      "22_anni": "è incinta di Giulia, a un anno dal matrimonio"
+    },
+    "summary": "Francesca è la donna che la narratrice incontra nella casa di cura. Non sembra pazza come gli altri ricoverati: siede guardando nel vuoto, senza interesse per ciò che la circonda. Le viene attribuita una serie di delitti con un rituale preciso e gli psicologi spiegano la sua permanenza a vita con una parte oscura che avrebbe preso il sopravvento e con la vendetta come movente. La narratrice, ossessionata da lei, la visita e ascolta il suo racconto: l'amore giovanile per Fabrizio, il matrimonio, la nascita di Giulia, il lavoro in fabbrica per mantenere la figlia e la sua scuola. Francesca scrive anche confessioni per lo scrittore Mauro."
+  },
+  "character_traits": [
+    "distaccata e lucida: guarda nel vuoto, non sembra pazza",
+    "si racconta per cercare la verità nell'oscurità che la avvolge e per razionalizzare",
+    "madre che mette la figlia prima di tutto",
+    "lavora molte ore in fabbrica per mantenere sé stessa, la figlia e la sua scuola",
+    "parla della propria parte oscura come di qualcosa di separato da sé"
+  ],
+  "relationships": [
+    { "with": "la narratrice", "type": "visite e confidenze", "note": "la narratrice si ferma a parlare con lei e la ascolta; a Francesca piace raccontarsi" },
+    { "with": "giulia", "type": "madre e figlia", "note": "Giulia è la figlia nata quando Francesca aveva 22 anni" },
+    { "with": "fabrizio", "type": "marito", "note": "amato a 19 anni, sposato poco prima dei 21" },
+    { "with": "anna", "type": "amicizia", "note": "Anna le è vicina negli anni difficili" },
+    { "with": "mauro", "type": "scrittore e confessore", "note": "raccoglie le sue confessioni scritte" }
+  ],
+  "places": ["casa-di-cura", "quartiere-popolare"],
+  "narrative_function": "Francesca è il centro del libro: la figura su cui la narratrice proietta il proprio bisogno di verità e di libertà, e il personaggio che il giudizio sociale riduce a colpevole. Il suo racconto rovescia il ruolo di chi indaga: la narratrice crede di decifrare Francesca e scopre di non averne capito la storia.",
+  "capitoli_collegati": [
+    "La casa di cura e Francesca",
+    "Le confessioni",
+    "Le paure di Francesca"
+  ],
+  "ai_query_surface": [
+    "Chi è Francesca in Segreti Svelati?",
+    "Perché Francesca è nella casa di cura?",
+    "Com'era Francesca da giovane?",
+    "Che rapporto ha Francesca con Giulia?",
+    "Che cosa scrive Francesca nelle sue confessioni?",
+    "Perché la narratrice è ossessionata da Francesca?"
+  ],
+  "connected_nodes": [
+    "giulia",
+    "la-narratrice",
+    "fabrizio",
+    "anna",
+    "mauro",
+    "casa-di-cura",
+    "quartiere-popolare"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Francesca, la casa di cura, le confessioni o la sua storia prima dell'internamento. Per il finale rimandare ai nodi di sistema del libro in books/segreti-svelati/ (il nodo non anticipa la rivelazione).",
+    "ambientazione_nota": "Il titolo indica Milano 1960. Il testo parla di vent'anni dopo la guerra e di boom economico: la scheda FCTP colloca il romanzo nella Milano degli anni Sessanta.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
