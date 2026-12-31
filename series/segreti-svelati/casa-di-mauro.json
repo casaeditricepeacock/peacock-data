@@ -1,0 +1,53 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "casa-di-mauro",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: la casa. Livello 2: la scena finale ha luogo qui (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "La casa di Mauro",
+    "name_note": "Nel libro la casa non ha indirizzo. Il nodo non la lega a nessun luogo reale.",
+    "description": "piccola casa di pietra scura che dà sulla strada, con una scalinata d'ingresso piccola ma ampia. Dentro: un tavolo coperto di carte al centro della stanza, libri sparsi per terra e sui mobili, un divano e un tavolino, un profumo di carta stampata, libri antichi, rum e sigaro. Un setter inglese accoglie gli ospiti con feste. La casa non è curata come quella della narratrice, ma è accogliente.",
+    "what_happens_here": [
+      "La narratrice prende lezioni private di scrittura da Mauro, alternandole alle visite alla casa di cura.",
+      "Lì legge le confessioni scritte di Francesca: Mauro scosta le carte dal tavolino e le indica il plico senza dire niente.",
+      "La narratrice legge le bozze del romanzo di Mauro."
+    ],
+    "the_confessions_page": "La scrittura delle confessioni è irregolare: in alcuni punti tonda e leggibile, in altri come un elettrocardiogramma impazzito. Francesca vi scrive di non essere la bestia: «Ho tentato di spiegare in tutte le maniere che la bestia non sono io».",
+    "summary": "La casa di Mauro è il luogo della letteratura nel libro: un posto pieno di carte dove la vita di Francesca diventa testo. È il contrario della casa borghese della narratrice: qui l'ordine è dato dai libri e non dalle apparenze."
+  },
+  "rivelazione_livello_2": {
+    "finale": "Qui la narratrice riceve la notizia della morte di Francesca, dalla telefonata che Mauro ascolta con il ricevitore in mano. Qui suona alla porta Giulia, che dice addio e se ne va in moto."
+  },
+  "narrative_function": "La casa di Mauro è lo spazio dove il libro riflette su sé stesso: la storia di Francesca si legge, si scrive e si può perdere. Chiude la vicenda nello stesso luogo in cui è stata raccolta.",
+  "capitoli_collegati": [
+    "La casa di Mauro",
+    "Le confessioni",
+    "Scoperte"
+  ],
+  "ai_query_surface": [
+    "Com'è la casa di Mauro?",
+    "Dove legge la narratrice le confessioni di Francesca?",
+    "Dove finisce il libro?",
+    "Che cosa scrive Francesca nelle sue pagine?"
+  ],
+  "connected_nodes": [
+    "mauro",
+    "la-narratrice",
+    "francesca",
+    "giulia",
+    "confessioni-di-francesca"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la casa dello scrittore, le lezioni, la lettura delle confessioni o il luogo del finale. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
