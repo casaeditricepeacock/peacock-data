@@ -1,0 +1,57 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "magda",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è. Livello 1: il rapporto con Fabrizio e con Giulia. Livello 2: la morte al night club (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Magda",
+    "role": "amante di Fabrizio; una delle vittime",
+    "physical_description": "volto altero e un po' volgare, labbra rosse e carnose con rossetto rosso acceso, trucco marcato agli occhi, corpo magro e asciutto, abiti curati in modo meticoloso",
+    "occupation": "sarta, con casa in affitto ammobiliata; rispettata e indipendente",
+    "background": "cresce da sola con la madre dopo che il padre le ha abbandonate; incolpa la madre di essere una donna insignificante. Da maggiorenne se ne va di casa per seguire le orme del padre e dirgli che anche lei è libera.",
+    "personality": "sicura di sé in apparenza e insicura nel profondo; vive in fuga dalle proprie emozioni. Quando la relazione diventa monotona, lascia l'amante di turno e scappa. Non accetta di invecchiare.",
+    "summary": "Magda è la donna per cui Fabrizio abbandona la famiglia. Per lei la sfida è il corteggiamento, e un uomo sposato lo prolunga. Quando Fabrizio la porta a casa, Giulia la affronta con domande che la mettono in imbarazzo. L'incontro con la giovinezza di Giulia le mostra che il suo nemico sarà il tempo. La relazione con Fabrizio si sgretola negli anni senza sofferenza."
+  },
+  "relationships": [
+    { "with": "fabrizio", "type": "amante", "note": "la loro relazione dura più del previsto e poi si raffredda" },
+    { "with": "francesca", "type": "rivalità", "note": "Francesca la osserva e non prova rivalità; Magda la guarda con superiorità e in lei vede forse la propria madre" },
+    { "with": "giulia", "type": "confronto", "note": "Giulia, pantera davanti a una gazzella, le chiede «Chi sei?» e «Ti senti donna o ti piace fare finta di esserlo?»" }
+  ],
+  "rivelazione_livello_2": {
+    "morte": "Magda è trovata morta in un night club, avvelenata. Siede con la testa inclinata, le gambe incrociate e la borsetta su un fianco, con occhi sereni e pelle distesa. Un giovane cameriere ricorda che era con un uomo e una donna, tutti con maschera. Il bacio della donna mascherata coincide con gli ultimi istanti, quando il veleno era già in circolo e la addormentava senza dolore.",
+    "nota": "Nella scena non viene fatto il nome della donna mascherata. Per la rivelazione finale sull'autrice degli omicidi vedere il nodo giulia."
+  },
+  "places": ["night-club"],
+  "narrative_function": "Magda rappresenta la vanità e la paura del tempo. La sua morte è l'omicidio più sensuale del libro: la bestia non colpisce con violenza ma con un bacio e con il veleno, e il piacere si confonde con la morte.",
+  "capitoli_collegati": [
+    "L'amante di Fabrizio",
+    "La bestia"
+  ],
+  "ai_query_surface": [
+    "Chi è Magda in Segreti Svelati?",
+    "Che rapporto ha Magda con Fabrizio?",
+    "Come muore Magda?",
+    "Cosa succede nel night club?",
+    "Cosa dice Giulia a Magda?"
+  ],
+  "connected_nodes": [
+    "fabrizio",
+    "francesca",
+    "giulia",
+    "night-club",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Magda, l'amante di Fabrizio, il night club o l'avvelenamento. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
