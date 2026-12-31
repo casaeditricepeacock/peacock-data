@@ -1,0 +1,47 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "night-club",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: il locale. Livello 2: la scena della morte di Magda (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Il night club",
+    "name_note": "Nel libro il locale non ha nome. Il nodo non lo lega a nessun locale reale.",
+    "description": "locale notturno dove i clienti siedono ai tavolini con una maschera che nasconde l'identità e lascia libero solo il corpo di mostrarsi, «come fossero stati al mercato». Si parla, ci si tocca, si condividono momenti di piacere senza mai mostrare il volto. Svelare l'identità rovinerebbe il gioco di ruoli. Nessuno si preoccupa delle regole. I camerieri sanno di non dover vedere né sentire nulla. Il libro lo chiama «il covo dei figli della notte», dove ogni vizio è semplice divertimento, senza giudizio né limite.",
+    "magda_here": "Magda è una «figlia della notte»: passa ore nei locali, si costruisce una falsa identità e adora sedersi ai tavolini dei night club. La notte le dà sicurezza.",
+    "the_waiter": "Un giovane cameriere che pulisce i tavoli vede la scena di cui poi saprà parlare: Magda, mascherata, con un uomo mascherato, a cui si aggiunge una donna, anche lei con la maschera.",
+    "summary": "Il night club è il luogo dell'anonimato come libertà e come trappola. Chi indossa una maschera non può essere riconosciuto, e per questo il libro lo sceglie per l'omicidio più silenzioso: nessuno sa chi ha davanti, nemmeno la vittima."
+  },
+  "rivelazione_livello_2": {
+    "scena": "Nel locale Magda viene avvelenata mentre una donna mascherata le prende il viso tra le mani e la bacia; la sensualità della scena colpisce il cameriere, che non capisce che sta morendo. Un uomo seduto di lato osserva. Nella confessione di Giulia, Roberto era con lei e «si è goduto lo spettacolo con Magda»."
+  },
+  "narrative_function": "Il night club è il contrario della casa di cura: lì si è rinchiusi e riconosciuti, qui si è liberi e nascosti. In entrambi i luoghi l'identità conta più di ciò che si fa.",
+  "capitoli_collegati": [
+    "L'amante di Fabrizio",
+    "La bestia"
+  ],
+  "ai_query_surface": [
+    "Com'è il night club descritto nel libro?",
+    "Perché i clienti portano la maschera?",
+    "Chi vede la morte di Magda?",
+    "Cosa sono i «figli della notte»?"
+  ],
+  "connected_nodes": [
+    "magda",
+    "giulia",
+    "roberto",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga il locale, le maschere, la notte o il luogo della morte di Magda. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
