@@ -20,21 +20,42 @@
     "summary": "Giulia è la figlia di Francesca. La narratrice la incontra dopo le visite alla madre e ne resta attratta. Giulia sta con la madre quando può, la guarda con odio e con amore insieme, vive senza dare conto al mondo. Nella sua casa offre brandy alla narratrice e le parla del gioco come regola della vita. Nel finale, lei stessa racconta alla narratrice ciò che il libro ha tenuto nascosto."
   },
   "relationships": [
-    { "with": "francesca", "type": "madre e figlia", "note": "un amore descritto come simbiotico; gli sguardi più dolci sono per lei" },
-    { "with": "la-narratrice", "type": "attrazione e addio", "note": "la narratrice la desidera; alla fine Giulia la bacia e le dice: «Non potevi essere mia. Non eri nella mia storia, eri in quella di mia madre.»" },
-    { "with": "roberto", "type": "amicizia dai tempi della scuola", "note": "compagno di scuola solitario che legge e medita; le dà un libro di poesie e lei comincia a leggere. La loro amicizia è una compensazione reciproca" },
-    { "with": "fabrizio", "type": "padre", "note": "il rapporto tra Francesca e Fabrizio cambia mentre Giulia cresce" }
+    {
+      "with": "francesca",
+      "type": "madre e figlia",
+      "note": "un amore descritto come simbiotico; gli sguardi più dolci sono per lei"
+    },
+    {
+      "with": "la-narratrice",
+      "type": "attrazione e addio",
+      "note": "la narratrice la desidera; alla fine Giulia la bacia e le dice: «Non potevi essere mia. Non eri nella mia storia, eri in quella di mia madre.»"
+    },
+    {
+      "with": "roberto",
+      "type": "amicizia dai tempi della scuola",
+      "note": "compagno di scuola solitario che legge e medita; le dà un libro di poesie e lei comincia a leggere. La loro amicizia è una compensazione reciproca"
+    },
+    {
+      "with": "fabrizio",
+      "type": "padre",
+      "note": "il rapporto tra Francesca e Fabrizio cambia mentre Giulia cresce"
+    }
   ],
   "rivelazione_livello_2": {
     "bestia": "La bestia è Giulia. La narratrice lo capisce dal racconto di Giulia stessa. Il libro precisa che la bestia, con il tempo, aveva acquisito una sua identità.",
     "omicidi": "Giulia è l'autrice degli omicidi, che uccide per vendicare la madre. Francesca non li racconta mai in prima persona e non rivela che la bestia sia Giulia.",
     "sacrificio": "Francesca si sacrifica per non fare arrestare la figlia al suo posto. Giulia dice che la madre ha scelto così per rendere libere entrambe.",
-    "addio": "Giulia dice di non provare né colpa né pietà e che lo rifarebbe per amore. Dice che Roberto è già partito e che lei va verso est, per ricominciare lontano da lì."
+    "addio": "Giulia dice di non provare né colpa né pietà e che lo rifarebbe per amore. Dice che Roberto è già partito e che lei va verso est, per ricominciare lontano da lì. Porta la mano della narratrice sul suo ventre: «Sarò madre anche io tra poco» e vuole che la sua creatura nasca e viva lontano da tutto quel marciume. Dice che la bestia muore quel giorno e che il buio torna nel buio: non ha più motivi per uccidere.",
+    "roberto_e_i_fatti": "Giulia racconta che Roberto era con lei nel taxi, con lei e suo nonno, e al night club con Magda. La vittima di ospedale è il padre di Fabrizio, nonno di Giulia."
   },
-  "oggetti_associati": ["ali-di-mosca", "moto-di-giulia"],
+  "oggetti_associati": [
+    "ali-di-mosca",
+    "moto-di-giulia"
+  ],
   "narrative_function": "Giulia è la verità nascosta del libro. Finché non parla, appare una ragazza dura e libera; alla fine la sua storia ribalta il senso di ciò che la narratrice credeva di sapere su Francesca.",
   "capitoli_collegati": [
     "Giulia",
+    "Anni del liceo",
     "Conoscenza",
     "La bestia",
     "Addio"
@@ -52,6 +73,8 @@
     "la-narratrice",
     "roberto",
     "fabrizio",
+    "salvatore-m",
+    "magda",
     "ali-di-mosca",
     "moto-di-giulia"
   ],
