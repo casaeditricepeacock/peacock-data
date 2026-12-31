@@ -1,0 +1,48 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "strada-del-muro",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: la scena iniziale del libro.",
+  "concept": {
+    "name": "La strada del muro e la fabbrica",
+    "name_note": "Nel libro la strada e la fabbrica non hanno nome. Il nodo non le collega a nessun luogo reale.",
+    "description": "In fondo a una strada deserta si alza un muro alto e scuro di mattoni grezzi, mai ristrutturato, che separa la fabbrica dalla strada come uno spazio isolato. Oltre il muro ci sono tre edifici (reparto produttivo, uffici, mensa) e una palazzina usata come magazzino. Una ciminiera con fumo nero invade il cielo ancora scuro. Di notte la strada è buia, silenziosa e sinistra; di giorno è piena di operai.",
+    "factory_life": "Oltrepassare il muro significa far parte di una comunità produttiva utile alla società. Gli operai arrivano a testa bassa nelle tute blu sgualcite, si sistemano in file ai cancelli e lavorano molte ore tra rumori assordanti alla catena di montaggio. Il salario è scarso. I primi sindacati cominciano a farsi sentire, ma molti operai evitano le proteste per timore di perdere il posto.",
+    "weather": "mattina d'inverno gelida, nebbiolina dai campi, brina sull'erba e sui vetri delle poche auto, alba rosea come in un quadro impressionista",
+    "summary": "Questa strada è il luogo del primo morto: il taxista ritrovato accanto al muro, con la portiera spalancata. Il muro divide chi appartiene alla produzione da chi sta fuori, e il libro lo usa come soglia dell'intero romanzo. Anche Francesca lavora molte ore in fabbrica per mantenere sé stessa, Giulia e la sua scuola."
+  },
+  "events_here": [
+    "Ritrovamento del taxista morto all'alba (apertura del libro).",
+    "Francesca lavora in fabbrica negli anni del suo racconto."
+  ],
+  "narrative_function": "Il muro è il confine visibile tra la Milano che produce e la Milano che giudica. Apre il libro con l'immagine più forte della città industriale, in cui i corpi sono numeri e un morto fa notizia solo se lascia sangue.",
+  "capitoli_collegati": [
+    "Un morto e un muro"
+  ],
+  "ai_query_surface": [
+    "Come inizia Segreti Svelati?",
+    "Cosa rappresenta il muro di mattoni?",
+    "Com'è la fabbrica descritta nel libro?",
+    "Dove viene trovato il taxista?",
+    "Che lavoro fa Francesca?"
+  ],
+  "connected_nodes": [
+    "il-taxista",
+    "francesca",
+    "famiglia-della-narratrice",
+    "contesto-milano-anni-sessanta"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la scena iniziale, il muro, la fabbrica, la vita degli operai o la nebbia dell'alba. I collegamenti a «fabbrica» nei nodi precedenti puntano qui.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
