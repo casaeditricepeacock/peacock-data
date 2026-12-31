@@ -18,12 +18,24 @@
     "background": "vedova di guerra: genitori, fratelli e marito sono morti in guerra, e lei era la più piccola della famiglia. Con grande forza d'animo mette insieme il denaro per un appartamento di due stanze, che arreda con cura. Sopra un mobile tiene le fotografie di tutti i suoi cari.",
     "home": "salotto in stile vittoriano con centrini di pizzo sui mobili antichi, profumo di rose, poltroncine di velluto verde, tè nel pomeriggio",
     "personality": "mite, dolce, riservata e un po' schiva; vive in un suo mondo come per proteggersi. Crede che tutto debba essere perfetto intorno a lei per rimediare al brutto del mondo.",
-    "summary": "Anna è la donna che accompagna Francesca in ospedale quando il taxista l'abbandona in strada durante il parto. Francesca la visita ogni settimana dopo la nascita di Giulia; a Giulia piace parlare con lei e le due donne si rispettano. Il salotto di Anna è per Francesca il luogo dei pomeriggi sereni, che ricorda nella casa di cura."
+    "summary": "Anna è la donna che soccorre Francesca quando il taxista la abbandona in strada durante il travaglio: la vede dalla finestra, scende con una coperta, chiama un'ambulanza e resta con lei tenendole la mano. Francesca la visita ogni settimana dopo la nascita di Giulia; a Giulia piace parlare con lei e le due donne si rispettano. Il salotto di Anna è per Francesca il luogo dei pomeriggi sereni, che ricorda nella casa di cura."
   },
   "relationships": [
-    { "with": "francesca", "type": "amicizia fraterna", "note": "Anna le è stata vicina «come se fossi la sorella più piccola che non ho avuto»" },
-    { "with": "giulia", "type": "legame di rispetto", "note": "le due donne, molto diverse, si parlano con piacere" },
-    { "with": "mario-taxista", "type": "soccorso", "note": "quando il taxista abbandona Francesca in travaglio, Anna la porta in ospedale" }
+    {
+      "with": "francesca",
+      "type": "amicizia fraterna",
+      "note": "Anna le è stata vicina «come se fossi la sorella più piccola che non ho avuto»"
+    },
+    {
+      "with": "giulia",
+      "type": "legame di rispetto",
+      "note": "le due donne, molto diverse, si parlano con piacere"
+    },
+    {
+      "with": "il-taxista",
+      "type": "soccorso",
+      "note": "dopo l'abbandono del taxista, Anna porta aiuto a Francesca"
+    }
   ],
   "rivelazione_livello_2": {
     "malattia": "Anna ha un tumore metastatico. Il corpo sembra rimpicciolire e gli occhi si fanno grandi.",
@@ -31,7 +43,9 @@
     "morte": "La bestia stringe il collo di Anna mentre lei sorride. Nel racconto di Francesca la bestia soffre per la prima volta nell'uccidere, perché uccide per amore e non per odio. Francesca scrive che le mani sulla gola di Anna erano le sue mani.",
     "nota": "Il libro lascia che Francesca racconti la scena nel suo modo, con la bestia come figura che la sdoppia. Per ciò che il finale rivela sull'identità della bestia vedere il nodo giulia."
   },
-  "places": ["casa-di-anna"],
+  "places": [
+    "casa-di-anna"
+  ],
   "narrative_function": "Anna è la tenerezza del libro e il suo unico omicidio per amore. La sua morte distingue la bestia vendicativa dalla bestia che dà un ultimo gesto di cura.",
   "capitoli_collegati": [
     "Anna",
@@ -47,7 +61,7 @@
   "connected_nodes": [
     "francesca",
     "giulia",
-    "mario-taxista",
+    "il-taxista",
     "casa-di-anna",
     "cronologia-dei-fatti"
   ],
