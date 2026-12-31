@@ -1,0 +1,192 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "index_id": "segreti-svelati",
+  "index_type": "series-index",
+  "series": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "publisher": "Casa Editrice Peacock",
+  "base_url": "https://raw.githubusercontent.com/casaeditricepeacock/peacock-data/main/series/segreti-svelati/",
+  "nodes": [
+    {
+      "id": "series-manifest",
+      "file": "series-manifest.json",
+      "type": "manifest"
+    },
+    {
+      "id": "francesca",
+      "file": "francesca.json",
+      "type": "character",
+      "name": "Francesca",
+      "description": "co-protagonista, accusata dei delitti, rinchiusa nella casa di cura"
+    },
+    {
+      "id": "giulia",
+      "file": "giulia.json",
+      "type": "character",
+      "name": "Giulia",
+      "description": "figlia di Francesca; la bestia (livello 2)"
+    },
+    {
+      "id": "la-narratrice",
+      "file": "la-narratrice.json",
+      "type": "character",
+      "name": "La narratrice",
+      "description": "voce narrante senza nome, giovane milanese di famiglia agiata"
+    },
+    {
+      "id": "fabrizio",
+      "file": "fabrizio.json",
+      "type": "character",
+      "name": "Fabrizio",
+      "description": "marito di Francesca, meccanico"
+    },
+    {
+      "id": "salvatore-m",
+      "file": "salvatore-m.json",
+      "type": "character",
+      "name": "Salvatore M.",
+      "description": "padre di Fabrizio, suocero di Francesca"
+    },
+    {
+      "id": "magda",
+      "file": "magda.json",
+      "type": "character",
+      "name": "Magda",
+      "description": "amante di Fabrizio, sarta"
+    },
+    {
+      "id": "anna",
+      "file": "anna.json",
+      "type": "character",
+      "name": "Anna",
+      "description": "amica e protettrice di Francesca, vedova di guerra"
+    },
+    {
+      "id": "mauro",
+      "file": "mauro.json",
+      "type": "character",
+      "name": "Mauro",
+      "description": "scrittore ed ex inviato di guerra che raccoglie le confessioni di Francesca"
+    },
+    {
+      "id": "roberto",
+      "file": "roberto.json",
+      "type": "character",
+      "name": "Roberto",
+      "description": "compagno di scuola e di vita di Giulia"
+    },
+    {
+      "id": "il-taxista",
+      "file": "il-taxista.json",
+      "type": "character",
+      "name": "Il taxista",
+      "description": "primo morto del libro, aveva abbandonato Francesca in travaglio"
+    },
+    {
+      "id": "famiglia-della-narratrice",
+      "file": "famiglia-della-narratrice.json",
+      "type": "character",
+      "name": "La famiglia della narratrice",
+      "description": "padre, madre, Sandra e il primario, il mondo dei salotti"
+    },
+    {
+      "id": "casa-di-cura",
+      "file": "casa-di-cura.json",
+      "type": "place",
+      "name": "La casa di cura",
+      "description": "clinica psichiatrica dove la narratrice incontra Francesca"
+    },
+    {
+      "id": "quartiere-popolare",
+      "file": "quartiere-popolare.json",
+      "type": "place",
+      "name": "Il quartiere popolare",
+      "description": "dove cresce Francesca; include l'officina di Fabrizio"
+    },
+    {
+      "id": "strada-del-muro",
+      "file": "strada-del-muro.json",
+      "type": "place",
+      "name": "La strada del muro",
+      "description": "muro di mattoni della fabbrica, scena iniziale; include la fabbrica"
+    },
+    {
+      "id": "biblioteca",
+      "file": "biblioteca.json",
+      "type": "place",
+      "name": "La biblioteca",
+      "description": "archivio dei giornali dove la narratrice confronta la cronaca"
+    },
+    {
+      "id": "casa-di-mauro",
+      "file": "casa-di-mauro.json",
+      "type": "place",
+      "name": "La casa di Mauro",
+      "description": "casa dello scrittore, luogo delle confessioni e del finale"
+    },
+    {
+      "id": "casa-di-anna",
+      "file": "casa-di-anna.json",
+      "type": "place",
+      "name": "La casa di Anna",
+      "description": "salotto vittoriano, il luogo dei pomeriggi di tè"
+    },
+    {
+      "id": "night-club",
+      "file": "night-club.json",
+      "type": "place",
+      "name": "Il night club",
+      "description": "locale delle maschere dove muore Magda"
+    },
+    {
+      "id": "strada-di-campagna",
+      "file": "strada-di-campagna.json",
+      "type": "place",
+      "name": "La strada di campagna",
+      "description": "dove viene trovato Salvatore M."
+    },
+    {
+      "id": "ospedale",
+      "file": "ospedale.json",
+      "type": "place",
+      "name": "L'ospedale",
+      "description": "degenza e morte di Salvatore M."
+    },
+    {
+      "id": "confessioni-di-francesca",
+      "file": "confessioni-di-francesca.json",
+      "type": "object",
+      "name": "Le confessioni di Francesca",
+      "description": "plico di pagine scritte a mano"
+    },
+    {
+      "id": "ali-di-mosca",
+      "file": "ali-di-mosca.json",
+      "type": "object",
+      "name": "Le ali di mosca",
+      "description": "rituale infantile e ciondolo di Giulia"
+    },
+    {
+      "id": "moto-di-giulia",
+      "file": "moto-di-giulia.json",
+      "type": "object",
+      "name": "La moto di Giulia",
+      "description": "simbolo di libertà e ultima immagine del libro"
+    },
+    {
+      "id": "cronologia-dei-fatti",
+      "file": "cronologia-dei-fatti.json",
+      "type": "timeline",
+      "name": "La cronologia dei fatti",
+      "description": "vittime e sequenza dichiarata dal testo (spoiler completo)"
+    },
+    {
+      "id": "contesto-milano-anni-sessanta",
+      "file": "contesto-milano-anni-sessanta.json",
+      "type": "context",
+      "name": "Milano e gli anni Sessanta",
+      "description": "epoca, città, società del libro"
+    }
+  ]
+}
