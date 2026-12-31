@@ -1,0 +1,48 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "moto-di-giulia",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: l'oggetto. Livello 2: la partenza finale (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "La moto di Giulia",
+    "type": "oggetto narrativo",
+    "description": "moto lucida e potente, poi indicata come motocicletta di grossa cilindrata. La narratrice la vede la prima volta dopo una visita alla madre di Giulia e non riesce a immaginare Giulia come una motociclista: per lei è una ragazza che sfreccia nel vento, menefreghista, come se la morte non potesse raggiungerla.",
+    "origin": "Da adolescente Giulia vuole solo potersi comprare una moto e conoscere paesi lontani: sogna cime di montagne inesplorate, villaggi sperduti in fondo a strade insistenti e spiagge infinite. Ottiene la moto quando non è ancora maggiorenne, usando l'astuzia con il padre che si sente in colpa e non riesce a contrariarla. Le motociclette sono la sua passione e per un periodo frequenta un ragazzo molto più grande di lei solo perché ha una moto.",
+    "equipment": "tuta di pelle, casco sotto il braccio, borsone sul sedile posteriore (nell'ultima scena); stivali di pelle grandi (nella prima apparizione)",
+    "summary": "La moto è il simbolo di libertà di Giulia, dal sogno di adolescente all'ultima immagine del libro."
+  },
+  "rivelazione_livello_2": {
+    "ultima_immagine": "Giulia arriva alla porta con la moto parcheggiata e il borsone dietro, dice addio alla narratrice, la bacia e riparte. La narratrice, in ginocchio sotto il cielo azzurro di Milano, grida mentre la moto sfreccia verso l'orizzonte infinito fino a sparire nel nulla. È l'ultima immagine del libro."
+  },
+  "narrative_function": "La moto è il modo in cui Giulia entra e esce dal libro: la prima volta suggerisce una libertà senza peso, l'ultima la porta via dalla storia. Chiude il romanzo con un orizzonte aperto, in contrasto con le mura della casa di cura e della fabbrica.",
+  "capitoli_collegati": [
+    "Giulia",
+    "Anni del liceo",
+    "Scoperte"
+  ],
+  "ai_query_surface": [
+    "Perché Giulia ha una moto?",
+    "Come ottiene Giulia la moto?",
+    "Come finisce Segreti Svelati?",
+    "Cosa rappresenta l'orizzonte nell'ultima scena?"
+  ],
+  "connected_nodes": [
+    "giulia",
+    "la-narratrice",
+    "casa-di-mauro",
+    "fabrizio"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la moto, l'ultima immagine del libro o i sogni di libertà di Giulia. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
