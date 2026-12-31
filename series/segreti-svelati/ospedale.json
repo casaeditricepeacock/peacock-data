@@ -1,0 +1,47 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "ospedale",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: l'ospedale. Livello 2: la scena della morte di Salvatore M. (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "L'ospedale",
+    "name_note": "Nel libro l'ospedale non ha nome. Il nodo non lo lega a nessun ospedale reale.",
+    "description": "ospedale dove Salvatore M. viene portato dopo il ritrovamento in campagna. Vi resta in coma e poi attaccato a un respiratore. Nel libro compare in due momenti: come luogo della degenza di Salvatore e come luogo dell'ultimo atto di Giulia. Il libro non dice se sia lo stesso ospedale in cui nasce Giulia.",
+    "visit_of_francesca": "Francesca va a trovare il suocero. Quando lo vede, lui volta lo sguardo e le urla con voce sprezzante «Puttana! Io racconto tutto e ti rovino come tu hai rovinato me». Ha gli occhi iniettati di sangue e testimonia alla polizia che è stata lei a ridurlo così.",
+    "summary": "L'ospedale è dove la colpa diventa pubblica. La testimonianza di Salvatore trasforma Francesca nell'unica colpevole: da quel momento le vengono attribuiti anche gli altri omicidi."
+  },
+  "rivelazione_livello_2": {
+    "ultima_notte": "Nei corridoi bui e silenziosi dell'ospedale, Giulia raggiunge Salvatore ancora attaccato al respiratore, lo sveglia e gli dice che entrambi stanno per partire per un lungo viaggio. Gli stacca il respiratore. Il libro la chiama «morte per soffocamento»."
+  },
+  "narrative_function": "L'ospedale è il luogo dove la colpa diventa pubblica e poi privata: prima l'accusa di Salvatore a Francesca, poi la risposta di Giulia. È il posto dove il corpo viene curato e dove, nel libro, può anche essere fatto tacere.",
+  "capitoli_collegati": [
+    "Nuovi dati",
+    "L'odio",
+    "Addio"
+  ],
+  "ai_query_surface": [
+    "Cosa succede a Salvatore M. in ospedale?",
+    "Perché Salvatore accusa Francesca?",
+    "Come muore Salvatore?"
+  ],
+  "connected_nodes": [
+    "salvatore-m",
+    "francesca",
+    "giulia",
+    "strada-di-campagna",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga l'ospedale, la degenza di Salvatore M., l'accusa a Francesca o l'ultima scena di Giulia con il suocero di Francesca. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
