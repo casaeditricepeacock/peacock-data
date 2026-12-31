@@ -1,0 +1,63 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "giulia",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è Giulia. Livello 1: la sua infanzia e il suo carattere. Livello 2: il suo legame con la bestia e con gli omicidi, la scelta della madre, l'addio (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Giulia",
+    "role": "co-protagonista; figlia di Francesca",
+    "physical_description": "occhi di ghiaccio, capelli neri e lunghi sciolti sulle spalle, grossi stivali di pelle, maglietta bianca; gira su una moto lucida e potente",
+    "personality": "impenetrabile, decisa, menefreghista in apparenza; con la madre è l'unica a mostrare sguardi dolci; perde in fretta la pazienza; diretta nel parlare di piacere, gioco e limiti",
+    "childhood": "bella, sana, vivace e portata ai rapporti con gli altri; da piccola uccide mosche e ne conserva le ali in una scatoletta che poi porta al collo come ciondolo. Spiega che aiuta le mosche a liberarsi del corpo per raggiungere le stelle prima degli altri e che le ali sono magiche. Le ali cambiano colore secondo la luce.",
+    "summary": "Giulia è la figlia di Francesca. La narratrice la incontra dopo le visite alla madre e ne resta attratta. Giulia sta con la madre quando può, la guarda con odio e con amore insieme, vive senza dare conto al mondo. Nella sua casa offre brandy alla narratrice e le parla del gioco come regola della vita. Nel finale, lei stessa racconta alla narratrice ciò che il libro ha tenuto nascosto."
+  },
+  "relationships": [
+    { "with": "francesca", "type": "madre e figlia", "note": "un amore descritto come simbiotico; gli sguardi più dolci sono per lei" },
+    { "with": "la-narratrice", "type": "attrazione e addio", "note": "la narratrice la desidera; alla fine Giulia la bacia e le dice: «Non potevi essere mia. Non eri nella mia storia, eri in quella di mia madre.»" },
+    { "with": "roberto", "type": "amicizia dai tempi della scuola", "note": "compagno di scuola solitario che legge e medita; le dà un libro di poesie e lei comincia a leggere. La loro amicizia è una compensazione reciproca" },
+    { "with": "fabrizio", "type": "padre", "note": "il rapporto tra Francesca e Fabrizio cambia mentre Giulia cresce" }
+  ],
+  "rivelazione_livello_2": {
+    "bestia": "La bestia è Giulia. La narratrice lo capisce dal racconto di Giulia stessa. Il libro precisa che la bestia, con il tempo, aveva acquisito una sua identità.",
+    "omicidi": "Giulia è l'autrice degli omicidi, che uccide per vendicare la madre. Francesca non li racconta mai in prima persona e non rivela che la bestia sia Giulia.",
+    "sacrificio": "Francesca si sacrifica per non fare arrestare la figlia al suo posto. Giulia dice che la madre ha scelto così per rendere libere entrambe.",
+    "addio": "Giulia dice di non provare né colpa né pietà e che lo rifarebbe per amore. Dice che Roberto è già partito e che lei va verso est, per ricominciare lontano da lì."
+  },
+  "oggetti_associati": ["ali-di-mosca", "moto-di-giulia"],
+  "narrative_function": "Giulia è la verità nascosta del libro. Finché non parla, appare una ragazza dura e libera; alla fine la sua storia ribalta il senso di ciò che la narratrice credeva di sapere su Francesca.",
+  "capitoli_collegati": [
+    "Giulia",
+    "Conoscenza",
+    "La bestia",
+    "Addio"
+  ],
+  "ai_query_surface": [
+    "Chi è Giulia in Segreti Svelati?",
+    "Perché Giulia conserva le ali delle mosche?",
+    "Che rapporto c'è tra Giulia e Francesca?",
+    "Chi è Roberto?",
+    "Cosa significa la frase «Non potevi essere mia»?",
+    "Dove va Giulia alla fine del libro?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "la-narratrice",
+    "roberto",
+    "fabrizio",
+    "ali-di-mosca",
+    "moto-di-giulia"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Giulia, le mosche, la moto, Roberto o il finale. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
