@@ -1,0 +1,72 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "famiglia-della-narratrice",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: nessuno spoiler.",
+  "concept": {
+    "name": "La famiglia e il mondo della narratrice",
+    "summary": "La narratrice appartiene all'alta borghesia milanese. Il padre amministra una fabbrica, la madre frequenta i salotti, e intorno a loro un piccolo mondo di conoscenze decide cosa è decoroso. Il libro contrappone questo mondo a quello di Francesca, nato in un quartiere popolare.",
+    "members": [
+      {
+        "name": "Il padre",
+        "description": "uomo autorevole, sempre occupato con la fabbrica da amministrare e con gli affari. La figlia lo accusa di essere assente e capisce solo più tardi che costruiva qualcosa per la sua vita. Ha provato l'orrore della guerra da giovane e le ha confessato che senza quell'esperienza sarebbe diventato un droghiere, tra spezie e barattoli di vetro. Con la sua influenza e le sue conoscenze ottiene i permessi speciali perché la figlia visiti Francesca due volte a settimana."
+      },
+      {
+        "name": "La madre",
+        "description": "proviene da una famiglia benestante che durante la guerra si trasferì in una casa sul lago, lontano dagli orrori; continuò lì a vivere di incontri e feste. È legata alle apparenze e alla materialità. Frequenta i salotti delle signore, parla di argomenti frivoli e partecipa a cene di beneficenza che per la narratrice servono a lavarsi la coscienza e a dare materia ai pettegolezzi."
+      },
+      {
+        "name": "Sandra",
+        "description": "una delle amiche più assidue del circolo della madre, creato per dilettare donne ricche e annoiate. Accoglie la narratrice, dopo la cura, con un largo sorriso e denti rifatti, e le chiede come sta."
+      },
+      {
+        "name": "Il primario",
+        "description": "dottore integerrimo e intimo conoscente del padre. Propone il soggiorno nella casa di cura in cui lavora, per allontanare ogni dubbio su una ricaduta. Riceve i rapporti sui progressi della narratrice."
+      }
+    ]
+  },
+  "ambiente": {
+    "salotto": "sala arredata di tutto punto con divani in broccato giallo che si accostano al color crema della parete; vasi preziosi su mensole in ciliegio; amiche del circolo che starnazzano come galline in un pollaio; abiti curati e profumi intensi",
+    "mentalita": "la narratrice e i suoi amici si sentono superiori, non credono alle regole e non vogliono sentir parlare della guerra, finita da vent'anni; passano i pomeriggi in un bar fingendosi intellettuali. Lei dirà più tardi di essere stata una ragazzina viziata e di aver indossato la stessa benda che la madre portava sugli occhi."
+  },
+  "relationships": [
+    { "with": "la-narratrice", "type": "famiglia", "note": "la narratrice li sente lontani e prova rancore, poi capisce il padre" },
+    { "with": "francesca", "type": "contrasto sociale", "note": "il mondo dei salotti giudica Francesca da lontano e lei lo disprezza come conformista" }
+  ],
+  "places": ["casa-borghese"],
+  "narrative_function": "Questo mondo è il pubblico che condanna Francesca: l'insieme di persone che ha bisogno di una colpevole semplice. Il libro lo mostra senza cattiveria gratuita, e in parte lo riabilita attraverso il padre.",
+  "capitoli_collegati": [
+    "Luci dell'apparenza",
+    "La Famiglia",
+    "La madre",
+    "Liti in famiglia"
+  ],
+  "ai_query_surface": [
+    "Com'è la famiglia della narratrice?",
+    "Che lavoro fa il padre della narratrice?",
+    "Chi è Sandra?",
+    "Che cosa pensa la narratrice di sua madre?",
+    "Perché il padre aiuta la narratrice a vedere Francesca?",
+    "Com'è la società milanese descritta nel libro?"
+  ],
+  "connected_nodes": [
+    "la-narratrice",
+    "francesca",
+    "casa-borghese",
+    "casa-di-cura",
+    "contesto-milano-anni-sessanta"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga i genitori della narratrice, Sandra, il primario, i salotti, la società milanese o il confronto tra le classi.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
