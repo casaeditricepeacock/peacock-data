@@ -1,0 +1,47 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "casa-di-anna",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: la casa. Livello 2: la scena della morte (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "La casa di Anna",
+    "name_note": "Nel libro la casa non ha indirizzo. Il nodo non la lega a nessun luogo reale.",
+    "description": "appartamento di due stanze ampie e decorose, arredato con gusto e cura. Il salotto è in stile vittoriano: centrini di pizzo sui mobili antichi, profumo di rose, poltroncine di velluto verde. Sopra un mobile Anna conserva le fotografie di tutti i suoi cari, che «sembravano sorriderle col loro spirito».",
+    "rituals": "I pomeriggi con Francesca passano con un tè, a raccontarsi sogni, ricette di torte e il canto degli uccellini sugli alberi in fiore in primavera. Francesca ricorda quei pomeriggi dalla casa di cura e dice che qui non sente più gli uccelli cinguettare.",
+    "meaning": "Anna ha costruito quell'angolo di mondo con la propria forza d'animo contro le brutture vissute. Dice che tutto deve essere perfetto intorno a lei per rimediare al brutto e all'imperfetto del mondo.",
+    "summary": "La casa di Anna è il luogo più protetto del libro: un salotto dove le persone si parlano senza difendersi. Francesca vi si raggomitola sulle poltroncine «per sentire il calore umano»."
+  },
+  "rivelazione_livello_2": {
+    "ultimo_pomeriggio": "Tornata da Anna dopo qualche giorno, Francesca la trova distesa sul letto, malata. Qui Anna le chiede di aiutarla a morire e qui avviene la scena che Francesca racconta nelle sue confessioni (vedere il nodo anna)."
+  },
+  "narrative_function": "La casa di Anna è il rovescio della casa di cura e della casa borghese: ordine come tenerezza, non come apparenza. Il libro la mette accanto alla morte di Anna perché l'ultimo gesto di cura avvenga dove la cura era sempre stata possibile.",
+  "capitoli_collegati": [
+    "Anna",
+    "La morte di Anna"
+  ],
+  "ai_query_surface": [
+    "Com'è la casa di Anna?",
+    "Cosa facevano Francesca e Anna nel salotto?",
+    "Perché Francesca ricorda la casa di Anna?",
+    "Cos'è lo stile vittoriano nel libro?"
+  ],
+  "connected_nodes": [
+    "anna",
+    "francesca",
+    "casa-di-cura",
+    "famiglia-della-narratrice"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga l'ambiente di Anna, il salotto vittoriano, i pomeriggi di tè o il luogo della sua morte. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
