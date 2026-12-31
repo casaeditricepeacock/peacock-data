@@ -1,0 +1,52 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "roberto",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è. Livello 1: il legame con Giulia. Livello 2: il suo ruolo accanto a Giulia negli omicidi (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Roberto",
+    "role": "compagno di scuola e compagno di vita di Giulia",
+    "personality": "solitario e intelligente; gli piace leggere e meditare per ore; non è apprezzato dai coetanei e la cosa non lo interessa. È calmo e non si lascia turbare da Giulia. Per la narratrice non è bello né il tipo d'uomo per cui lei avrebbe provato attrazione a diciassette anni.",
+    "meeting": "Giulia gli toglie di mano il libro che sta leggendo e gli chiede perché sta sempre solo. Lui risponde «Perché non dovrei?» e le dice di tenere il libro e di scoprire la poesia, un'arte che racchiude in poche parole emozioni capaci di scuotere l'anima.",
+    "summary": "Roberto è il legame di Giulia al di fuori della madre. La loro amicizia diventa una relazione simbiotica e intima: lei gli trasmette il fascino del superamento dei limiti, lui tocca le sue corde più profonde. Giulia ha altre storie, ma torna sempre da lui. Lui la accetta così com'è, senza cambiarla né giudicarla."
+  },
+  "relationships": [
+    { "with": "giulia", "type": "compagno", "note": "«l'unica persona al mondo che io abbia voluto conoscere oltre a mia madre»; «Il vero elemento forte nella coppia era lui per la razionalità»" },
+    { "with": "la-narratrice", "type": "conoscenza fugace", "note": "Giulia lo presenta alla narratrice; lui dice a Giulia «Sei stata molto cattiva oggi»" }
+  ],
+  "rivelazione_livello_2": {
+    "ruolo": "Nel racconto di Giulia, Roberto la ascolta e la sostiene mentre il buio cresce dentro di lei: «Era con me nel taxi, era con me e mio nonno, si è goduto lo spettacolo con Magda».",
+    "partenza": "Alla fine Giulia dice che Roberto è già partito e che tocca a lei andare."
+  },
+  "narrative_function": "Roberto è la ragione che accompagna l'istinto di Giulia. Come lei vive di due amori, la madre e lui, e li protegge da tutto il resto.",
+  "capitoli_collegati": [
+    "Anni del liceo",
+    "Giulia",
+    "Addio"
+  ],
+  "ai_query_surface": [
+    "Chi è Roberto in Segreti Svelati?",
+    "Come si sono conosciuti Giulia e Roberto?",
+    "Che ruolo ha Roberto accanto a Giulia?",
+    "Perché Roberto è già partito?"
+  ],
+  "connected_nodes": [
+    "giulia",
+    "francesca",
+    "magda",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Roberto, i legami di Giulia o il suo ruolo nei fatti. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
