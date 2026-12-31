@@ -1,0 +1,44 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "biblioteca",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: nessuno spoiler.",
+  "concept": {
+    "name": "La biblioteca",
+    "name_note": "Nel libro la biblioteca non ha nome. Il nodo non la lega a nessuna biblioteca reale.",
+    "description": "biblioteca dove sono conservati i testi dei più importanti quotidiani. La narratrice la frequenta per approfondire ciò che Francesca le racconta: capire frasi chiare per lei e non per sé, e leggere ciò che la cronaca ha divulgato, cioè «una donna che era diventata un mostro».",
+    "what_she_reads": "Gli articoli sull'aggressione a Salvatore M.: un contadino trova all'alba, nella nebbia, un uomo con gambe e braccia spezzate sul bordo di una strada di campagna, senza tracce di sangue intorno. Il movente resta «avvolto nel mistero». Per i giornali è una vittima, buon padre di famiglia.",
+    "what_she_notices": "La narratrice nota che la cronaca scrive per richiamare l'attenzione e vendere giornali, non per capire perché qualcuno commetta un gesto così efferato. Collegando l'articolo al racconto di Francesca, non è d'accordo con l'immagine della persona gradevole: il buon padre di famiglia le sembra una facciata per nascondere un lato perverso. Le ambiguità della vittima sono state del tutto cancellate dalla cronaca.",
+    "summary": "La biblioteca è il luogo in cui la narratrice smette di ascoltare soltanto Francesca e comincia a confrontare le versioni. È anche il primo punto in cui il libro dice apertamente che le notizie semplificano: una vittima, un carnefice, nessun ruolo da ridefinire."
+  },
+  "narrative_function": "La biblioteca rappresenta il lavoro di verifica. Mette in tensione la voce di Francesca e la voce dei giornali, e prepara il lettore a dubitare della versione ufficiale.",
+  "capitoli_collegati": [
+    "In biblioteca",
+    "Nuovi dati"
+  ],
+  "ai_query_surface": [
+    "Cosa legge la narratrice in biblioteca?",
+    "Cosa dicono i giornali di Salvatore M.?",
+    "Perché la narratrice non crede alla cronaca?",
+    "Come viene descritta Francesca dalla stampa?"
+  ],
+  "connected_nodes": [
+    "la-narratrice",
+    "francesca",
+    "salvatore-m",
+    "strada-di-campagna"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la stampa nel libro, gli articoli di cronaca, la biblioteca o la differenza tra cronaca e verità.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
