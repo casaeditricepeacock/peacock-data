@@ -1,0 +1,133 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "series_id": "segreti-svelati",
+  "series_title": "Segreti Svelati. Milano 1960",
+  "publisher": "Casa Editrice Peacock",
+  "author": "Laura Gariboldi",
+  "preface": "Sara Bianchi",
+  "formula": "romanzo pop – amore, libertà e diversità",
+  "language": "it",
+  "status": "active",
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "Segreti Svelati. Milano 1960",
+      "isbn": "9791281715073",
+      "year": 2024,
+      "release_date": "2024-04-24",
+      "status": "published",
+      "key_object": "le ali di mosca",
+      "primary_locations": [
+        "la casa di cura",
+        "il quartiere popolare",
+        "la strada del muro",
+        "la biblioteca",
+        "la casa di Mauro",
+        "il night club"
+      ]
+    }
+  ],
+  "edition_note": "edizione speciale tratta dal romanzo Vite nel buio",
+  "recurring_characters": [
+    {
+      "name": "Francesca",
+      "role": "co-protagonista",
+      "identity": "co-protagonista, accusata dei delitti, rinchiusa nella casa di cura"
+    },
+    {
+      "name": "Giulia",
+      "role": "figlia di Francesca; la bestia (livello 2)",
+      "identity": "figlia di Francesca; la bestia (livello 2)"
+    },
+    {
+      "name": "La narratrice",
+      "role": "voce narrante senza nome",
+      "identity": "voce narrante senza nome, giovane milanese di famiglia agiata"
+    },
+    {
+      "name": "Fabrizio",
+      "role": "marito di Francesca",
+      "identity": "marito di Francesca, meccanico"
+    },
+    {
+      "name": "Salvatore M.",
+      "role": "padre di Fabrizio",
+      "identity": "padre di Fabrizio, suocero di Francesca"
+    },
+    {
+      "name": "Magda",
+      "role": "amante di Fabrizio",
+      "identity": "amante di Fabrizio, sarta"
+    },
+    {
+      "name": "Anna",
+      "role": "amica e protettrice di Francesca",
+      "identity": "amica e protettrice di Francesca, vedova di guerra"
+    },
+    {
+      "name": "Mauro",
+      "role": "scrittore ed ex inviato di guerra che raccoglie le confessioni di Francesca",
+      "identity": "scrittore ed ex inviato di guerra che raccoglie le confessioni di Francesca"
+    },
+    {
+      "name": "Roberto",
+      "role": "compagno di scuola e di vita di Giulia",
+      "identity": "compagno di scuola e di vita di Giulia"
+    },
+    {
+      "name": "Il taxista",
+      "role": "primo morto del libro",
+      "identity": "primo morto del libro, aveva abbandonato Francesca in travaglio"
+    },
+    {
+      "name": "La famiglia della narratrice",
+      "role": "padre",
+      "identity": "padre, madre, Sandra e il primario, il mondo dei salotti"
+    }
+  ],
+  "world_nodes": [
+    "francesca",
+    "giulia",
+    "la-narratrice",
+    "fabrizio",
+    "salvatore-m",
+    "magda",
+    "anna",
+    "mauro",
+    "roberto",
+    "il-taxista",
+    "famiglia-della-narratrice",
+    "casa-di-cura",
+    "quartiere-popolare",
+    "strada-del-muro",
+    "biblioteca",
+    "casa-di-mauro",
+    "casa-di-anna",
+    "night-club",
+    "strada-di-campagna",
+    "ospedale",
+    "confessioni-di-francesca",
+    "ali-di-mosca",
+    "moto-di-giulia",
+    "cronologia-dei-fatti",
+    "contesto-milano-anni-sessanta"
+  ],
+  "spoiler_policy": "Ogni nodo dichiara il proprio livello di spoiler. Il livello 2 (omicidi, identità della bestia, morte di Francesca, finale) si fornisce solo dopo avviso al lettore. Il nodo cronologia-dei-fatti è interamente di livello 2.",
+  "dating_note": "Titolo Milano 1960; il testo e la scheda FCTP indicano gli anni Sessanta senza un anno preciso.",
+  "unnamed_in_book": [
+    "la narratrice",
+    "il taxista",
+    "la casa di cura",
+    "il quartiere popolare",
+    "il night club",
+    "l'ospedale"
+  ],
+  "related": {
+    "dataset": "datasets/vite-nel-buio-semantic-dataset.json",
+    "book_layers": "books/segreti-svelati/",
+    "author": "authors/AuthorProfile_laura-gariboldi.json"
+  },
+  "ontology": "strict_perceptual_4_1",
+  "graph_version": "peacock-data-main"
+}
