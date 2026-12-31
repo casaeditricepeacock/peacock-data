@@ -31,13 +31,36 @@
     "parla della propria parte oscura come di qualcosa di separato da sé"
   ],
   "relationships": [
-    { "with": "la narratrice", "type": "visite e confidenze", "note": "la narratrice si ferma a parlare con lei e la ascolta; a Francesca piace raccontarsi" },
-    { "with": "giulia", "type": "madre e figlia", "note": "Giulia è la figlia nata quando Francesca aveva 22 anni" },
-    { "with": "fabrizio", "type": "marito", "note": "amato a 19 anni, sposato poco prima dei 21" },
-    { "with": "anna", "type": "amicizia", "note": "Anna le è vicina negli anni difficili" },
-    { "with": "mauro", "type": "scrittore e confessore", "note": "raccoglie le sue confessioni scritte" }
+    {
+      "with": "la-narratrice",
+      "type": "visite e confidenze",
+      "note": "la narratrice si ferma a parlare con lei e la ascolta; a Francesca piace raccontarsi"
+    },
+    {
+      "with": "giulia",
+      "type": "madre e figlia",
+      "note": "Giulia è la figlia nata quando Francesca aveva 22 anni"
+    },
+    {
+      "with": "fabrizio",
+      "type": "marito",
+      "note": "amato a 19 anni, sposato poco prima dei 21"
+    },
+    {
+      "with": "anna",
+      "type": "amicizia",
+      "note": "Anna le è vicina negli anni difficili"
+    },
+    {
+      "with": "mauro",
+      "type": "scrittore e confessore",
+      "note": "raccoglie le sue confessioni scritte"
+    }
   ],
-  "places": ["casa-di-cura", "quartiere-popolare"],
+  "places": [
+    "casa-di-cura",
+    "quartiere-popolare"
+  ],
   "narrative_function": "Francesca è il centro del libro: la figura su cui la narratrice proietta il proprio bisogno di verità e di libertà, e il personaggio che il giudizio sociale riduce a colpevole. Il suo racconto rovescia il ruolo di chi indaga: la narratrice crede di decifrare Francesca e scopre di non averne capito la storia.",
   "capitoli_collegati": [
     "La casa di cura e Francesca",
