@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "il-taxista",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: la scena iniziale del libro. Livello 1: il passato del taxista. Livello 2: il legame con Francesca e Giulia (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Il taxista",
+    "name_note": "Nel libro il taxista non ha nome. Il nodo lo chiama «il taxista».",
+    "role": "vittima della scena iniziale del libro; uomo che abbandonò Francesca in travaglio",
+    "opening_scene": "Il libro si apre con il suo ritrovamento all'alba, in una strada deserta lungo il muro alto e scuro di mattoni di una fabbrica. Il taxi è parcheggiato con la portiera spalancata e il motore già freddo; operai e fotografi si ammassano intorno alla scena. La testa del conducente penzola dalla portiera con gli occhi spalancati. Ha le mani incrociate sul petto e trafitte da due spilloni. Nulla è stato rubato: i soldi della notte sono accartocciati sul sedile. Gli inquirenti pensano che l'assassino fosse sul sedile e gli abbia reciso la giugulare, per poi accanirsi sul corpo già morto.",
+    "past": "Giovane e inesperto, il giorno del parto di Francesca va nel panico, si ferma, la fa scendere su una panchina e dice di non sapere come aiutarla. Francesca riesce solo a prendere la targa. Il taxista in seguito chiede perdono per il comportamento e paga una multa.",
+    "summary": "Il taxista è il primo morto che il lettore incontra. Fa da porta d'ingresso al libro: una scena di cronaca nera in una Milano di nebbia e fabbriche. Quando i giornali scoprono che aveva abbandonato una donna in travaglio, la domanda cambia da «chi l'ha ucciso?» a «vittima o carnefice?»."
+  },
+  "relationships": [
+    { "with": "francesca", "type": "abbandono in travaglio", "note": "Francesca ricorda il suo volto e la targa" },
+    { "with": "anna", "type": "soccorso", "note": "dalla finestra una donna vede la scena, scende con una coperta, chiama un'ambulanza e resta con Francesca: è Anna" }
+  ],
+  "places": ["strada-del-muro", "fabbrica"],
+  "narrative_function": "Il taxista apre il romanzo con la brutalità che il lettore attribuisce a Francesca. Il suo passato introduce il tema che regge il libro: ogni vittima ha una storia che la cronaca non racconta subito.",
+  "capitoli_collegati": [
+    "Un morto e un muro",
+    "Anna"
+  ],
+  "ai_query_surface": [
+    "Come inizia Segreti Svelati?",
+    "Chi è il taxista morto nel primo capitolo?",
+    "Perché il taxista viene ucciso?",
+    "Che cosa fece il taxista a Francesca?",
+    "Cosa significa il muro della fabbrica?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "anna",
+    "strada-del-muro",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la scena iniziale, il taxi, il muro di mattoni o il passato di Francesca in travaglio. Descrivere i dettagli della violenza senza ulteriori elaborazioni oltre il testo.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
