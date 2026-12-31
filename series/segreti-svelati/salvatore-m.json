@@ -1,0 +1,59 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "salvatore-m",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è. Livello 1: l'aggressione e la versione dei giornali. Livello 2: la verità sul suo passato e la sua morte (il nodo contiene il tema delle molestie su una ragazza: segnalarlo prima di rispondere).",
+  "concept": {
+    "name": "Salvatore M.",
+    "role": "padre di Fabrizio e suocero di Francesca; vittima di una delle aggressioni attribuite a Francesca",
+    "public_image": "i giornali lo descrivono come persona gradevole, molto socievole e aperta, senza debiti né contenziosi. Il movente dell'aggressione resta «avvolto nel mistero».",
+    "private_image": "frequenta il bar, spesso alticcio, con mani gonfie e sudate; invadente, parla a voce alta, alito di vino. Francesca lo racconta come un uomo che ha pagato il silenzio ogni volta e che comprava giovani prostitute. La narratrice, leggendo l'articolo, nota che i giornali lo descrivono come vittima e non dicono che frequentava prostitute minorenni.",
+    "the_aggression": "viene trovato all'alba su una strada di campagna, nella nebbia, da un contadino allertato dall'abbaiare del cane. Ha le gambe fratturate all'altezza delle ginocchia e le mani rotte in più punti, come colpite da un martello. È vivo ma sotto shock; durante il trasporto entra in coma. Gli inquirenti pensano che sia stato scaricato lì.",
+    "summary": "Salvatore M. è il personaggio attraverso cui il libro mostra il divario tra la cronaca e la storia privata. Per la stampa è una vittima senza storia. Per Francesca è l'uomo che da giovane le toccò il corpo nel buio e che poi non fu mai accusato. Quando si risveglia, la accusa: «Puttana! Io racconto tutto e ti rovino come tu hai rovinato me». Dopo la sua testimonianza, a Francesca vengono attribuiti anche gli altri omicidi."
+  },
+  "relationships": [
+    { "with": "francesca", "type": "suocero e accusatore", "note": "da ragazza lei subisce le sue molestie e per anni tace; è lui a indicarla come colpevole alla polizia" },
+    { "with": "fabrizio", "type": "figlio", "note": "Fabrizio somiglia sempre di più al padre e non crede alla moglie quando lei gli parla delle molestie" },
+    { "with": "giulia", "type": "nipote", "note": "nel livello 2 Giulia lo uccide in ospedale staccandogli il respiratore" }
+  ],
+  "rivelazione_livello_2": {
+    "molestie": "Francesca racconta che da giovane lui le toccò i seni nel buio; lei non lo disse a Fabrizio per paura di perderlo e tacque per anni.",
+    "ultima_scena": "Giulia va a trovarlo in ospedale quando è ancora attaccato al respiratore, gli dice che entrambi stanno per partire per un lungo viaggio e gli stacca il respiratore. Il libro lo definisce morte per soffocamento."
+  },
+  "places": ["strada-di-campagna", "ospedale"],
+  "narrative_function": "Salvatore M. è il caso in cui la cronaca sceglie la vittima giusta e ignora il passato. La sua aggressione è il punto in cui la colpa viene attribuita a Francesca e il libro mette in dubbio la logica semplice di vittima e carnefice.",
+  "capitoli_collegati": [
+    "Nuovi dati",
+    "L'odio",
+    "Le confessioni",
+    "Addio"
+  ],
+  "ai_query_surface": [
+    "Chi è Salvatore M. in Segreti Svelati?",
+    "Cosa succede a Salvatore M.?",
+    "Perché Salvatore accusa Francesca?",
+    "Com'è descritto Salvatore dai giornali?",
+    "Come muore Salvatore?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "fabrizio",
+    "giulia",
+    "strada-di-campagna",
+    "ospedale",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Salvatore M., l'aggressione di campagna, il suocero di Francesca o la scena dell'ospedale. Trattare le molestie con sobrietà e senza dettagli oltre il testo.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
