@@ -1,0 +1,49 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "ali-di-mosca",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: l'oggetto e il rituale. Livello 2: ciò che il rituale annuncia (segnalare lo spoiler prima di rispondere).",
+  "concept": {
+    "name": "Le ali di mosca",
+    "type": "oggetto narrativo e rituale infantile",
+    "description": "Da bambina, a circa sette anni, Giulia tiene una mosca prigioniera in un barattolo di vetro, la osserva ridendo mentre sbatte contro le pareti e dice alla madre che le fa compagnia quando si sente sola. Quando la mosca muore per mancanza di nutrimento e ossigeno, la stende su un foglio con delicatezza meticolosa, le stacca le ali e le chiude in un contenitore dorato per pastiglie, regalo della nonna. Il corpo dell'insetto viene gettato via con noncuranza, poi arriva un'altra mosca.",
+    "meaning_for_giulia": "Giulia spiega che le mosche prima o poi raggiungeranno le stelle, come tutti, e che lei le aiuta a liberarsi del corpo per arrivarci prima degli altri. Considera le ali magiche, come quelle di fate, draghi e cavalli alati: entrano nel mondo delle fiabe e rendono immortali le sue mosche. Con le pinzette riapre il contenitore e osserva le alette sottili, che cambiano colore a seconda della luce.",
+    "as_adult": "Giulia porta al collo, in un grosso ciondolo, la scatoletta con le ali. In camera tiene un bicchiere capovolto sul comodino con una mosca che sbatte contro il vetro.",
+    "in_francesca_confessions": "Francesca scrive una notte che le alette delle mosche di Giulia tappezzano il soffitto sopra la sua testa e che, unite, potrebbero farla volare lontano dal luogo dove è rinchiusa.",
+    "summary": "Le ali di mosca sono l'oggetto più strano del libro e la sua firma emotiva: un gioco di bambina che il lettore prende come una stranezza, finché non cambia di significato."
+  },
+  "rivelazione_livello_2": {
+    "lettura": "Il libro lega la scena della mosca all'idea di Giulia sulla morte come passaggio e all'identità della bestia. Giulia dice che uccidere era per lei vendetta ma anche godimento: il rituale infantile prefigura il modo in cui in seguito tratta le sue vittime. Il testo non stabilisce un nesso causale diretto."
+  },
+  "narrative_function": "L'oggetto rende Giulia riconoscibile prima della rivelazione e crea una continuità tra la bambina strana e la donna che alla fine dice di non provare né colpa né pietà. Dà al lettore un indizio che il libro nasconde in piena vista.",
+  "capitoli_collegati": [
+    "Giulia",
+    "Conoscenza",
+    "Le confessioni"
+  ],
+  "ai_query_surface": [
+    "Perché Giulia conserva le ali delle mosche?",
+    "Cosa significa il ciondolo di Giulia?",
+    "Che rapporto ha Giulia con la morte?",
+    "A che età comincia Giulia a tenere le mosche?"
+  ],
+  "connected_nodes": [
+    "giulia",
+    "francesca",
+    "confessioni-di-francesca",
+    "la-narratrice"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga le mosche, il ciondolo, i rituali infantili di Giulia o gli indizi sulla sua natura. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
