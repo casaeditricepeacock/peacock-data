@@ -1,0 +1,52 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "quartiere-popolare",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: nessuno spoiler. Il livello 1 cita il tema delle molestie in famiglia.",
+  "concept": {
+    "name": "Il quartiere popolare di Francesca",
+    "name_note": "Nel libro il quartiere non ha nome. Il nodo non lo lega a nessun quartiere reale di Milano.",
+    "description": "quartiere popolare di piccole case di mattoni, dove la gente non ha interesse per gli abiti eleganti. I ragazzi giocano insieme da bambini e in adolescenza corteggiano le ragazze. Qui Francesca cresce, incontra Fabrizio e partorisce Giulia, aiutata da Anna.",
+    "family_home": "famiglia ordinaria, non povera: il padre garantisce una casa decorosa, abiti per ogni giorno e un completo per la domenica, mantiene i figli a scuola e ogni tanto fa un regalo. La madre lavora quattro ore al mattino e poi rammenda abiti a casa per arrotondare. È rigida, per certi versi ottusa, ma decisa su come ci si comporta; da piccola veste Francesca a festa e vuole che si distingua dalla classe sociale in cui vivono.",
+    "officina": "L'officina di Fabrizio è un luogo di passaggio per Francesca adolescente, che ci passa davanti per vederlo riparare auto. Le ragazze vi vanno con pretesti banali per parlargli. Il primo vero avvicinamento avviene quando suo padre porta lì la loro auto scassata.",
+    "summary": "Il quartiere popolare è il mondo di partenza di Francesca e il suo contrasto con la Milano dei salotti della narratrice. Le persone si conoscono e si osservano dalle finestre; qualcuno, come Anna, interviene. Il libro lo descrive come un luogo con regole strette ma con una solidarietà possibile."
+  },
+  "events_here": [
+    "Francesca si innamora di Fabrizio guardandolo lavorare in officina.",
+    "Il suocero molesta Francesca da ragazza (livello 1, vedere salvatore-m).",
+    "Il taxista la abbandona su una panchina durante il travaglio; Anna la soccorre dalla finestra."
+  ],
+  "narrative_function": "Il quartiere popolare è la radice del giudizio sociale che il libro mette in questione: chi vi nasce non ha le parole né la protezione di chi vive nei salotti, e proprio per questo è creduta colpevole.",
+  "capitoli_collegati": [
+    "Notizia del fidanzamento",
+    "La madre",
+    "Anni del liceo"
+  ],
+  "ai_query_surface": [
+    "Dove cresce Francesca?",
+    "Com'è la famiglia di Francesca?",
+    "Cos'è l'officina di Fabrizio?",
+    "Che differenza c'è tra il mondo di Francesca e quello della narratrice?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "fabrizio",
+    "anna",
+    "salvatore-m",
+    "il-taxista",
+    "famiglia-della-narratrice"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga l'infanzia di Francesca, l'officina o le differenze di classe nel libro. I collegamenti a «officina» nei nodi precedenti puntano qui.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
