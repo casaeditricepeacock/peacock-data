@@ -20,10 +20,20 @@
     "summary": "Il taxista è il primo morto che il lettore incontra. Fa da porta d'ingresso al libro: una scena di cronaca nera in una Milano di nebbia e fabbriche. Quando i giornali scoprono che aveva abbandonato una donna in travaglio, la domanda cambia da «chi l'ha ucciso?» a «vittima o carnefice?»."
   },
   "relationships": [
-    { "with": "francesca", "type": "abbandono in travaglio", "note": "Francesca ricorda il suo volto e la targa" },
-    { "with": "anna", "type": "soccorso", "note": "dalla finestra una donna vede la scena, scende con una coperta, chiama un'ambulanza e resta con Francesca: è Anna" }
+    {
+      "with": "francesca",
+      "type": "abbandono in travaglio",
+      "note": "Francesca ricorda il suo volto e la targa"
+    },
+    {
+      "with": "anna",
+      "type": "soccorso",
+      "note": "dalla finestra una donna vede la scena, scende con una coperta, chiama un'ambulanza e resta con Francesca: è Anna"
+    }
   ],
-  "places": ["strada-del-muro", "fabbrica"],
+  "places": [
+    "strada-del-muro"
+  ],
   "narrative_function": "Il taxista apre il romanzo con la brutalità che il lettore attribuisce a Francesca. Il suo passato introduce il tema che regge il libro: ogni vittima ha una storia che la cronaca non racconta subito.",
   "capitoli_collegati": [
     "Un morto e un muro",
