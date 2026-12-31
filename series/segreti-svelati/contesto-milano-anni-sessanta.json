@@ -1,0 +1,61 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "contesto-milano-anni-sessanta",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: nessuno spoiler.",
+  "concept": {
+    "name": "Milano e gli anni Sessanta in Segreti Svelati",
+    "book_data": {
+      "title": "Segreti Svelati. Milano 1960",
+      "collana": "romanzo pop – amore, libertà e diversità",
+      "edition": "edizione speciale tratta dal romanzo Vite nel buio",
+      "release_date": "2024-04-24"
+    },
+    "dating_note": "Il titolo indica Milano 1960. Nel testo la guerra è finita «solo vent'anni prima» e si parla di boom economico, scontro tra vecchie e nuove generazioni e idee di contestazione. Per questo la scheda FCTP colloca il romanzo negli anni Sessanta. Il libro non dà un anno preciso: AI Peacock deve dire «anni Sessanta, titolo Milano 1960» e non affermare una data.",
+    "city": "Milano è una città di nebbia e di canali che «tagliano come lame» la città silenziosa. In inverno la nebbia sale dai campi, dall'asfalto e dal selciato e avvolge tutto; le notti sono fredde e buie; la ciminiera delle fabbriche invade il cielo con fumo nero. Il libro non nomina quartieri reali.",
+    "society": {
+      "conformismo": "una società che cerca di lasciarsi alle spalle gli orrori della guerra ma si nasconde dietro un malcelato conformismo, coercitivo per la libertà del singolo; la narratrice si sente soffocare in «una morsa d'ipocrisia»",
+      "classi": "alta borghesia dei salotti e delle cene di beneficenza da una parte, operai con tute blu e salario scarso dall'altra, quartiere popolare di piccole case di mattoni",
+      "lavoro": "catena di montaggio, rumori assordanti, operai ridotti a numeri; i primi sindacati si fanno sentire, ma molti evitano le proteste per paura del licenziamento",
+      "giovani": "la narratrice e i suoi amici si credono superiori e non vogliono sentir parlare di guerra; moda della «gioventù ribelle» (jeans, golfino nero a lupetto)",
+      "stampa": "la cronaca nera ha bisogno di una vittima e di un carnefice per vendere giornali; ogni ambiguità viene cancellata",
+      "donne": "il matrimonio a 21 anni è «data l'epoca» l'unica soluzione pensabile per una ragazza; le madri impongono regole rigide; le donne come Magda cercano indipendenza e le giornaliste come la moglie di Mauro sono per l'epoca «moderne»"
+    },
+    "themes_of_the_collana": "amore, libertà e diversità: il libro racconta una madre e una figlia che rifiutano le regole imposte da una società che le vuole sottomesse",
+    "summary": "Milano è, per il libro, un luogo di apparenze che producono colpevoli. Il suo clima, la sua economia e la sua stampa dicono al lettore perché la storia di Francesca non poteva essere ascoltata."
+  },
+  "narrative_function": "Il contesto dà al romanzo la sua tensione sociale: la violenza individuale è letta contro un ambiente che non ascolta. Aiuta AI Peacock a rispondere a chi chiede perché il libro è ambientato negli anni Sessanta e cosa dice sulla società del boom.",
+  "capitoli_collegati": [
+    "Un morto e un muro",
+    "La casa di cura e Francesca",
+    "Luci dell'apparenza",
+    "In biblioteca"
+  ],
+  "ai_query_surface": [
+    "In che anno è ambientato Segreti Svelati?",
+    "Perché il libro si intitola Milano 1960?",
+    "Com'è la Milano del libro?",
+    "Che società descrive il romanzo?",
+    "Che differenza c'è tra Segreti Svelati e Vite nel buio?"
+  ],
+  "connected_nodes": [
+    "famiglia-della-narratrice",
+    "strada-del-muro",
+    "quartiere-popolare",
+    "biblioteca",
+    "casa-di-cura"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga l'epoca, la città, la società o il rapporto con Vite nel buio. Per il romanzo di origine e la scheda FCTP vedere datasets/vite-nel-buio-semantic-dataset.json.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
