@@ -1,0 +1,59 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "anna",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: chi è. Livello 1: l'amicizia con Francesca e Giulia. Livello 2: la malattia e la morte (tema: richiesta di morire; segnalare prima di rispondere).",
+  "concept": {
+    "name": "Anna",
+    "role": "amica e protettrice di Francesca, che la chiama «l'angelo»",
+    "age": "circa 45 anni quando nasce Giulia",
+    "background": "vedova di guerra: genitori, fratelli e marito sono morti in guerra, e lei era la più piccola della famiglia. Con grande forza d'animo mette insieme il denaro per un appartamento di due stanze, che arreda con cura. Sopra un mobile tiene le fotografie di tutti i suoi cari.",
+    "home": "salotto in stile vittoriano con centrini di pizzo sui mobili antichi, profumo di rose, poltroncine di velluto verde, tè nel pomeriggio",
+    "personality": "mite, dolce, riservata e un po' schiva; vive in un suo mondo come per proteggersi. Crede che tutto debba essere perfetto intorno a lei per rimediare al brutto del mondo.",
+    "summary": "Anna è la donna che accompagna Francesca in ospedale quando il taxista l'abbandona in strada durante il parto. Francesca la visita ogni settimana dopo la nascita di Giulia; a Giulia piace parlare con lei e le due donne si rispettano. Il salotto di Anna è per Francesca il luogo dei pomeriggi sereni, che ricorda nella casa di cura."
+  },
+  "relationships": [
+    { "with": "francesca", "type": "amicizia fraterna", "note": "Anna le è stata vicina «come se fossi la sorella più piccola che non ho avuto»" },
+    { "with": "giulia", "type": "legame di rispetto", "note": "le due donne, molto diverse, si parlano con piacere" },
+    { "with": "mario-taxista", "type": "soccorso", "note": "quando il taxista abbandona Francesca in travaglio, Anna la porta in ospedale" }
+  ],
+  "rivelazione_livello_2": {
+    "malattia": "Anna ha un tumore metastatico. Il corpo sembra rimpicciolire e gli occhi si fanno grandi.",
+    "richiesta": "Anna chiede a Francesca di aiutarla a morire: «Io ti ho aiutato a dare la vita adesso per favore aiutami a morire». Dice di aver preso un sedativo e di lasciare che la bestia la uccida nel sonno, guardando il volto di Francesca per non avere paura.",
+    "morte": "La bestia stringe il collo di Anna mentre lei sorride. Nel racconto di Francesca la bestia soffre per la prima volta nell'uccidere, perché uccide per amore e non per odio. Francesca scrive che le mani sulla gola di Anna erano le sue mani.",
+    "nota": "Il libro lascia che Francesca racconti la scena nel suo modo, con la bestia come figura che la sdoppia. Per ciò che il finale rivela sull'identità della bestia vedere il nodo giulia."
+  },
+  "places": ["casa-di-anna"],
+  "narrative_function": "Anna è la tenerezza del libro e il suo unico omicidio per amore. La sua morte distingue la bestia vendicativa dalla bestia che dà un ultimo gesto di cura.",
+  "capitoli_collegati": [
+    "Anna",
+    "La morte di Anna"
+  ],
+  "ai_query_surface": [
+    "Chi è Anna in Segreti Svelati?",
+    "Com'è la casa di Anna?",
+    "Come ha conosciuto Francesca?",
+    "Perché Anna muore?",
+    "Cosa significa che la bestia uccide per amore?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "giulia",
+    "mario-taxista",
+    "casa-di-anna",
+    "cronologia-dei-fatti"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga Anna, il suo salotto, l'aiuto a morire o la bestia come atto d'amore. Trattare il tema con sobrietà e senza indicazioni pratiche.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
