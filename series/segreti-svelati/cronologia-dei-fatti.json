@@ -1,0 +1,110 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "cronologia-dei-fatti",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 2 per tutto il nodo: contiene tutti gli omicidi e l'identità dell'autrice. Segnalare lo spoiler prima di rispondere.",
+  "concept": {
+    "name": "La cronologia dei fatti",
+    "name_note": "Il libro non dà date né una sequenza precisa. Il nodo riporta solo ciò che il testo stabilisce e segnala quando l'ordine non è dichiarato.",
+    "order_known": "Il primo omicidio è quello della donna sul treno: Giulia lo racconta come «solo l'inizio». L'aggressione a Salvatore M. con il martello precede la sua morte in ospedale, avvenuta alla fine, come ultimo atto di Giulia.",
+    "order_unknown": "Il testo non dice con precisione in quale ordine siano avvenuti il taxista, Magda e Anna rispetto all'aggressione a Salvatore M.",
+    "events": [
+      {
+        "event": "La donna alla stazione di campagna",
+        "who": "una signora che in treno rifiuta di cedere il posto a Francesca; Giulia la segue",
+        "how": "sulla banchina di una piccola stazione perduta nella campagna, mentre aspetta una coincidenza in ritardo, viene spinta sui binari al passaggio di un treno. Il giorno dopo i giornali parlano di incidente.",
+        "told_in": "confessioni di Francesca, voce della bestia",
+        "node": "confessioni-di-francesca"
+      },
+      {
+        "event": "Il taxista",
+        "who": "l'uomo che abbandonò Francesca in travaglio",
+        "how": "ritrovato morto in un taxi accanto al muro di una fabbrica, con la giugulare recisa e le mani incrociate trafitte da due spilloni; nulla è stato rubato",
+        "told_in": "primo capitolo e notizie di stampa",
+        "node": "il-taxista"
+      },
+      {
+        "event": "L'aggressione a Salvatore M.",
+        "who": "il suocero di Francesca",
+        "how": "ritrovato all'alba su una strada di campagna con gambe e braccia spezzate; entra in coma; più tardi, risvegliatosi, accusa Francesca",
+        "told_in": "articoli letti in biblioteca e confessione di Giulia",
+        "node": "salvatore-m"
+      },
+      {
+        "event": "Magda",
+        "who": "l'amante di Fabrizio",
+        "how": "avvelenata in un night club mentre una donna mascherata la bacia; trovata con le gambe incrociate e gli occhi sereni",
+        "told_in": "narrazione e testimonianza del cameriere",
+        "node": "magda"
+      },
+      {
+        "event": "Anna",
+        "who": "l'amica di Francesca, malata di un tumore metastatico",
+        "how": "su sua richiesta, a causa di un dolore che la sta consumando, viene strangolata dalla bestia mentre sorride; nel racconto di Francesca è un atto d'amore",
+        "told_in": "confessioni di Francesca",
+        "node": "anna"
+      },
+      {
+        "event": "La morte di Salvatore M.",
+        "who": "il suocero di Francesca",
+        "how": "Giulia gli stacca il respiratore in ospedale",
+        "told_in": "confessione finale di Giulia",
+        "node": "ospedale"
+      },
+      {
+        "event": "La morte di Francesca",
+        "who": "Francesca",
+        "how": "si impicca nella notte; è Mauro a darne notizia alla narratrice",
+        "told_in": "capitolo finale",
+        "node": "francesca"
+      },
+      {
+        "event": "L'addio di Giulia",
+        "who": "Giulia",
+        "how": "arriva in moto, rivela alla narratrice di essere la bestia, la bacia e parte verso est; dice che Roberto è già partito e che aspetta un figlio",
+        "told_in": "capitolo finale",
+        "node": "giulia"
+      }
+    ],
+    "summary": "Il libro presenta una serie di delitti attribuiti a Francesca dalla stampa e dai medici. La rivelazione finale è che l'autrice è Giulia, con Roberto al suo fianco, e che Francesca ha scelto di non rivelarlo e di sacrificarsi."
+  },
+  "narrative_function": "La cronologia permette ad AI Peacock di rispondere a domande sull'ordine dei fatti senza inventarlo: dove il testo non lo dice, il nodo lo dichiara.",
+  "capitoli_collegati": [
+    "Un morto e un muro",
+    "Nuovi dati",
+    "L'amante di Fabrizio",
+    "La morte di Anna",
+    "Addio",
+    "Scoperte"
+  ],
+  "ai_query_surface": [
+    "Quante persone muoiono in Segreti Svelati?",
+    "Chi sono le vittime di Segreti Svelati?",
+    "In che ordine avvengono gli omicidi?",
+    "Chi è la prima vittima?",
+    "Chi ha ucciso il taxista?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "giulia",
+    "roberto",
+    "il-taxista",
+    "salvatore-m",
+    "magda",
+    "anna",
+    "confessioni-di-francesca"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore chiede l'elenco delle vittime, l'ordine dei fatti o chi ha ucciso. Fornire sempre dopo avviso di spoiler.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
