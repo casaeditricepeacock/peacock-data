@@ -1,0 +1,60 @@
+{
+  "license": "CC BY 4.0",
+  "source": "Frequenze — Peacock Narrative Protocol",
+  "node_id": "casa-di-cura",
+  "node_type": "world-node",
+  "series": "segreti-svelati",
+  "title": "Segreti Svelati. Milano 1960",
+  "author": "Laura Gariboldi",
+  "isbn": "9791281715073",
+  "publisher": "Casa Editrice Peacock",
+  "version": "1.0",
+  "language": "it",
+  "spoiler_level": "livello 0: nessuno spoiler.",
+  "concept": {
+    "name": "La casa di cura",
+    "name_note": "Nel libro la casa di cura non ha nome e non ha un indirizzo. Il nodo non la collega a nessun luogo reale.",
+    "location": "clinica psichiatrica della Milano del libro; la narratrice la chiama anche «clinica»",
+    "description": "corridoi immensi e silenziosi, pavimenti di marmo freddo che rimbombano a ogni rumore, pareti bianche nella metà alta e di un giallo tenue nella metà bassa, forte odore di disinfettante in ogni stanza e perfino negli studi degli psichiatri, che hanno mobili in ciliegio come simbolo di prestigio. Le luci delle guardiole degli infermieri tremolano nei corridoi come fiamme di candele. Le porte dei pazienti sono chiuse di notte.",
+    "special_floor": "I casi più violenti non possono condividere lo spazio comune e sono chiusi in un «piano speciale», dove il buio e il silenzio diventano orrore squarciato da urla. Non si sentono: sono in un mondo a parte, dimenticati e giudicati pericolosi come bestie. Francesca è stata rinchiusa lì all'inizio, quando aveva crisi violente.",
+    "visiting_room": "La sala dei colloqui, con un tavolo, è dove la narratrice incontra Francesca e dove vede Giulia per la prima volta. Una finestra con grate lascia vedere un angolo di cielo.",
+    "summary": "La casa di cura è il luogo in cui la narratrice e Francesca si incontrano. Per la narratrice è all'inizio un incubo di solitudine; per Francesca è il luogo dove resta in attesa che la società decida chi è. Dentro la clinica il libro fa convivere il prestigio (mobili in ciliegio, medici illustri) e la reclusione."
+  },
+  "sensory_profile": {
+    "luce": "luci tremolanti delle guardiole",
+    "suono": "silenzio tetro e rimbombo del marmo; urla soffocate dal piano speciale",
+    "odore": "disinfettante pungente",
+    "tatto": "freddo del marmo"
+  },
+  "events_here": [
+    "La narratrice è ricoverata dopo il tentativo di suicidio.",
+    "Incontra Francesca nei corridoi e poi nella sala dei colloqui.",
+    "Vede Giulia nella sala colloqui insieme a Francesca.",
+    "Dopo la dimissione torna come volontaria, due volte a settimana."
+  ],
+  "narrative_function": "La casa di cura è la soglia tra la Milano delle apparenze e la storia di Francesca. Chiude la verità dentro mura bianche e gialle e lascia al lettore il compito di chiedersi chi sia davvero rinchiuso.",
+  "capitoli_collegati": [
+    "La casa di cura e Francesca",
+    "Il dialogo",
+    "Il referto medico",
+    "L'incontro"
+  ],
+  "ai_query_surface": [
+    "Com'è la casa di cura in Segreti Svelati?",
+    "Cos'è il piano speciale?",
+    "Dove incontra la narratrice Francesca?",
+    "Com'è la sala dei colloqui?",
+    "Perché la narratrice torna alla casa di cura?"
+  ],
+  "connected_nodes": [
+    "francesca",
+    "giulia",
+    "la-narratrice",
+    "famiglia-della-narratrice"
+  ],
+  "glossario_peacock": [],
+  "system_note": {
+    "activation_condition": "Il nodo si attiva quando il lettore interroga la clinica, il piano speciale, la sala dei colloqui o il luogo dove si incontrano Francesca e la narratrice.",
+    "compatibility": "series-manifest v1.0 — peacock-data main"
+  }
+}
