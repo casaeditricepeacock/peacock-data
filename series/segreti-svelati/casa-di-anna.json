@@ -20,9 +20,9 @@
     "summary": "La casa di Anna è il luogo più protetto del libro: un salotto dove le persone si parlano senza difendersi. Francesca vi si raggomitola sulle poltroncine «per sentire il calore umano»."
   },
   "rivelazione_livello_2": {
-    "ultimo_pomeriggio": "Tornata da Anna dopo qualche giorno, Francesca la trova distesa sul letto, malata. Qui Anna le chiede di aiutarla a morire e qui avviene la scena che Francesca racconta nelle sue confessioni (vedere il nodo anna)."
+    "ultimo_pomeriggio": "Dopo qualche giorno Francesca «tornò da Anna» e la trovò stesa sul letto. Anna le chiede di aiutarla a morire e il libro racconta la scena nelle confessioni di Francesca (vedere il nodo anna). Il testo non dice esplicitamente in quale stanza o casa sia avvenuta la morte."
   },
-  "narrative_function": "La casa di Anna è il rovescio della casa di cura e della casa borghese: ordine come tenerezza, non come apparenza. Il libro la mette accanto alla morte di Anna perché l'ultimo gesto di cura avvenga dove la cura era sempre stata possibile.",
+  "narrative_function": "La casa di Anna è il rovescio della casa di cura e della casa borghese: ordine come tenerezza, non come apparenza. Il libro mette accanto a questo luogo di cura l'ultimo gesto di cura della bestia.",
   "capitoli_collegati": [
     "Anna",
     "La morte di Anna"
@@ -41,7 +41,7 @@
   ],
   "glossario_peacock": [],
   "system_note": {
-    "activation_condition": "Il nodo si attiva quando il lettore interroga l'ambiente di Anna, il salotto vittoriano, i pomeriggi di tè o il luogo della sua morte. Il livello 2 va fornito solo dopo avviso di spoiler.",
+    "activation_condition": "Il nodo si attiva quando il lettore interroga l'ambiente di Anna, il salotto vittoriano o i pomeriggi di tè. Per la morte di Anna rimandare al nodo anna; il livello 2 va fornito solo dopo avviso di spoiler.",
     "compatibility": "series-manifest v1.0 — peacock-data main"
   }
 }
